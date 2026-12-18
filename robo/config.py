@@ -55,9 +55,12 @@ HORAS_JANELA_REPETIDA = 48
 HORAS_IDADE_MAXIMA_NOTICIA = 12
 
 # Modelo do Gemini (pode trocar pela variável GEMINI_MODELO no GitHub).
-GEMINI_MODELO_PADRAO = "gemini-4-hydrogen"
+GEMINI_MODELO_PADRAO = "gemini-flash-latest"
 # Se o modelo acima não existir na sua conta, o robô tenta estes, em ordem.
-GEMINI_MODELOS_RESERVA = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+GEMINI_MODELOS_RESERVA = ["gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-4-hydrogen"]
+
+# Tempo máximo de uma rodada analisando notícias (o resto fica para a próxima).
+MINUTOS_MAX_POR_RODADA = 7
 
 # Versão da API do Instagram.
 INSTAGRAM_API_VERSAO = "v25.0"

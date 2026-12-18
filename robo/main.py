@@ -485,7 +485,7 @@ def reescrever(nova, texto):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
         for tentativa in range(2):
             try:
-                r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=corpo, timeout=120)
+                r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=corpo, timeout=45)
             except Exception as e:
                 ultimo_erro = str(e)
                 time.sleep(5)
@@ -587,7 +587,8 @@ def main():
     recentes += [p.get("titulo_original", "") for p in list(pendentes.values()) + publicados]
     processadas = 0
     for nova in novas:
-        if processadas >= config.MAX_NOVAS_POR_RODADA:
+        if processadas >= config.MAX_NOVAS_POR_RODADA or \
+                datetime.now(timezone.utc) - AGORA > timedelta(minutes=config.MINUTOS_MAX_POR_RODADA):
             # devolve para a próxima rodada
             vistos.pop(nova["id"], None)
             continue
