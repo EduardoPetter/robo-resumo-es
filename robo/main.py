@@ -120,10 +120,10 @@ def tg_texto(texto):
 
 
 def tg_enviar_post(item, caminho_img):
-    previa = item["legenda"]
-    if len(previa) > 900:
-        previa = previa[:900] + "…"
-    previa += f"\n\n🔗 Original: {item['link']}"
+    rodape = f"\n\n🔗 Original: {item['link']}"
+    limite = 1024 - len(rodape) - 5  # o Telegram aceita até 1024 caracteres na legenda da foto
+    previa = item["legenda"] if len(item["legenda"]) <= limite else item["legenda"][:limite] + "…"
+    previa += rodape
     botoes = {"inline_keyboard": [[
         {"text": "✅ Postar", "callback_data": f"ok:{item['id']}"},
         {"text": "❌ Descartar", "callback_data": f"no:{item['id']}"},
