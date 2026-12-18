@@ -21,7 +21,9 @@ FONTES = [
 # O robô lê os posts novos delas pela API oficial da Meta e reescreve a legenda.
 # A imagem delas NÃO é usada: o post sai no modelo só texto, com "Fonte: @pagina".
 INSTAGRAM_FONTES = [
-    # "exemplo_pagina",
+    "agazetaes",
+    "tribunaonline",
+    "folhavitoria",
 ]
 
 # Links que contêm qualquer um destes trechos são ignorados
@@ -55,7 +57,7 @@ HORAS_IDADE_MAXIMA_NOTICIA = 12
 # Modelo do Gemini (pode trocar pela variável GEMINI_MODELO no GitHub).
 GEMINI_MODELO_PADRAO = "gemini-4-hydrogen"
 # Se o modelo acima não existir na sua conta, o robô tenta estes, em ordem.
-GEMINI_MODELOS_RESERVA = ["gemini-flash-latest", "gemini-2.5-flash"]
+GEMINI_MODELOS_RESERVA = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
 
 # Versão da API do Instagram.
 INSTAGRAM_API_VERSAO = "v25.0"

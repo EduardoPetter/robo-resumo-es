@@ -99,8 +99,16 @@ def id_de(link):
 # ---------------------------------------------------------------- telegram
 def tg(metodo, **kwargs):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/{metodo}"
-    r = requests.post(url, timeout=60, **kwargs)
-    dados = r.json()
+    for tentativa in range(3):
+        try:
+            r = requests.post(url, timeout=60, **kwargs)
+            dados = r.json()
+            break
+        except Exception as e:  # conexão caiu: tenta de novo
+            print(f"  Telegram {metodo}: conexão falhou ({e}), tentando de novo")
+            time.sleep(5)
+    else:
+        return {"ok": False, "description": "sem conexão com o Telegram"}
     if not dados.get("ok"):
         print(f"  Telegram {metodo} falhou: {dados.get('description')}")
     return dados
@@ -139,10 +147,16 @@ def tg_marcar(msg_id, status):
 def ler_botoes(pendentes, aprovados):
     """Lê os toques nos botões desde a última rodada."""
     tg_estado = ler("telegram.json", {"offset": 0})
-    r = requests.get(f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/getUpdates",
-                     params={"offset": tg_estado["offset"], "timeout": 0,
-                             "allowed_updates": json.dumps(["callback_query", "message"])},
-                     timeout=60).json()
+    r = tg("getUpdates", data={"offset": tg_estado["offset"], "timeout": 0,
+                               "allowed_updates": json.dumps(["callback_query", "message"])})
+    if not r.get("ok"):
+        erro = r.get("description", "")
+        print(f"  ERRO ao ler botões do Telegram: {erro}")
+        if "webhook" in erro.lower():
+            tg_texto("⚠️ Seu robô do Telegram está com um 'webhook' ligado, por isso não consigo ler os botões. "
+                     "Me avise no Claude para eu desligar.")
+        return
+    print(f"  {len(r.get('result', []))} atualização(ões) do Telegram")
     for upd in r.get("result", []):
         tg_estado["offset"] = upd["update_id"] + 1
         cb = upd.get("callback_query")
@@ -466,24 +480,31 @@ def reescrever(nova, texto):
             veiculo=nova["veiculo"], titulo=nova["titulo_original"], texto=texto or "(só o título disponível)")}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.4},
     }
+    ultimo_erro = ""
     for modelo in [GEMINI_MODELO] + [m for m in config.GEMINI_MODELOS_RESERVA if m != GEMINI_MODELO]:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
-        for tentativa in range(3):
-            r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=corpo, timeout=120)
+        for tentativa in range(2):
+            try:
+                r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=corpo, timeout=120)
+            except Exception as e:
+                ultimo_erro = str(e)
+                time.sleep(5)
+                continue
             if r.status_code in (400, 403, 404):
-                print(f"  modelo {modelo} recusou ({r.status_code}): {r.text[:200]}")
+                ultimo_erro = f"{modelo} {r.status_code}: {r.text[:200]}"
+                print(f"  modelo {modelo} recusou ({r.status_code})")
                 break
             if r.status_code in (429, 500, 503):
-                time.sleep(20 * (tentativa + 1))
+                ultimo_erro = f"{modelo} {r.status_code} (limite de uso ou instabilidade)"
+                print(f"  modelo {modelo}: {r.status_code}, {'tentando de novo' if tentativa == 0 else 'indo para o próximo'}")
+                time.sleep(10)
                 continue
             r.raise_for_status()
             partes = r.json()["candidates"][0]["content"]["parts"]
             txt = "".join(p.get("text", "") for p in partes if not p.get("thought"))
             txt = txt.strip().removeprefix("```json").removesuffix("```").strip()
             return json.loads(txt)
-        else:
-            raise RuntimeError("Gemini sem resposta (limite de uso?)")
-    raise RuntimeError("nenhum modelo do Gemini disponível")
+    raise RuntimeError(f"nenhum modelo do Gemini respondeu. Último erro: {ultimo_erro}")
 
 
 def montar_legenda(ia, veiculo, com_foto=True):
