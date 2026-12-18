@@ -3,9 +3,25 @@
 # Sites de onde o robô puxa as notícias (feed RSS de cada um).
 # Para adicionar outro site, copie uma linha e troque nome e endereço do feed.
 FONTES = [
+    # Sites com feed RSS
     {"nome": "A Gazeta", "feed": "https://www.agazeta.com.br/rss"},
     {"nome": "Folha Vitória", "feed": "https://www.folhavitoria.com.br/feed/"},
-    {"nome": "Tribuna Online", "feed": "https://tribunaonline.com.br/feed"},
+    # Tribuna Online removido: o site recusa robôs (HTTP 403) desde dez/2026.
+    {"nome": "Século Diário", "feed": "https://www.seculodiario.com.br/feed/"},
+    # Sites sem feed: o robô lê a página de notícias e pega os links pelo padrão
+    {"nome": "g1 ES", "pagina": "https://g1.globo.com/es/espirito-santo/",
+     "padrao": r"https://g1\.globo\.com/es/espirito-santo/noticia/\d{4}/\d{2}/\d{2}/[^\"\s]+?\.ghtml"},
+    {"nome": "Governo do ES", "pagina": "https://www.es.gov.br/noticias",
+     "padrao": r'class="color-link-noticia" href="([^"]+)"', "base": "https://www.es.gov.br"},
+    {"nome": "Prefeitura de Vitória", "pagina": "https://www.vitoria.es.gov.br/imprensa/todas_noticias",
+     "padrao": r'href=["\'](/noticia/[^"\'#]+)["\']', "base": "https://www.vitoria.es.gov.br"},
+]
+
+# Páginas do Instagram usadas como fonte (contas profissionais, sem o @).
+# O robô lê os posts novos delas pela API oficial da Meta e reescreve a legenda.
+# A imagem delas NÃO é usada: o post sai no modelo só texto, com "Fonte: @pagina".
+INSTAGRAM_FONTES = [
+    # "exemplo_pagina",
 ]
 
 # Links que contêm qualquer um destes trechos são ignorados

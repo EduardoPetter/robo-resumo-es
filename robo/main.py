@@ -282,42 +282,140 @@ def foto_do_feed(entrada):
     return achou.group(1) if achou else None
 
 
-def buscar_novas(vistos):
-    novas = []
-    for fonte in config.FONTES:
+_ROBOTS = {}
+
+
+def robots_permite(url):
+    """Respeita o robots.txt de cada site."""
+    from urllib import robotparser
+    base = "/".join(url.split("/")[:3])
+    if base not in _ROBOTS:
+        rp = robotparser.RobotFileParser()
         try:
-            r = requests.get(fonte["feed"], headers=UA, timeout=40)
-            feed = feedparser.parse(r.content)
-        except Exception as e:
-            print(f"  feed {fonte['nome']} falhou: {e}")
+            rp.parse(requests.get(base + "/robots.txt", headers=UA, timeout=20).text.splitlines())
+        except Exception:
+            rp = None
+        _ROBOTS[base] = rp
+    rp = _ROBOTS[base]
+    return True if rp is None else rp.can_fetch(UA["User-Agent"], url)
+
+
+def itens_da_fonte(fonte):
+    """Devolve [(link, titulo, foto, data)] de um feed RSS ou de uma página de notícias."""
+    endereco = fonte.get("feed") or fonte.get("pagina")
+    if not robots_permite(endereco):
+        print(f"  {fonte['nome']}: o site não permite robôs, pulei")
+        return []
+    if "feed" in fonte:
+        r = requests.get(fonte["feed"], headers=UA, timeout=40)
+        feed = feedparser.parse(r.content)
+        return [(e.get("link", ""), html.unescape(e.get("title", "")).strip(), foto_do_feed(e), data_item(e))
+                for e in feed.entries[:30]]
+    r = requests.get(fonte["pagina"], headers=UA, timeout=40)
+    links, vistos_aqui = [], set()
+    for achado in re.findall(fonte["padrao"], r.text):
+        link = html.unescape(achado)
+        if link.startswith("/"):
+            link = fonte.get("base", "") + link
+        if link in vistos_aqui:
             continue
-        for ent in feed.entries[:30]:
-            link = ent.get("link", "")
+        vistos_aqui.add(link)
+        data = re.search(r"/(\d{4})/(\d{2})/(\d{2})/", link)
+        quando = (datetime(int(data.group(1)), int(data.group(2)), int(data.group(3)), 23, 59, tzinfo=FUSO_BR)
+                  .astimezone(timezone.utc) if data else AGORA)
+        links.append((link, "", None, min(quando, AGORA)))
+    return links[:20]
+
+
+def titulo_da_pagina(link):
+    try:
+        r = requests.get(link, headers=UA, timeout=40)
+        m = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', r.text)
+        if m:
+            return html.unescape(m.group(1)).strip()
+        m = re.search(r"<title>([^<]+)</title>", r.text)
+        return html.unescape(m.group(1)).strip() if m else ""
+    except Exception:
+        return ""
+
+
+def itens_instagram(usuario):
+    """Posts recentes de uma conta profissional do Instagram (Business Discovery)."""
+    if IG_HOST != "graph.facebook.com" or not IG_USER_ID:
+        print(f"  @{usuario}: precisa do token do login unificado e do INSTAGRAM_USER_ID")
+        return []
+    campos = (f"business_discovery.username({usuario})"
+              "{media.limit(12){caption,media_type,permalink,timestamp}}")
+    r = requests.get(ig_url(IG_USER_ID), params={"fields": campos, "access_token": IG_TOKEN}, timeout=60).json()
+    if "error" in r:
+        raise RuntimeError(r["error"].get("message", r["error"]))
+    itens = []
+    for p in r.get("business_discovery", {}).get("media", {}).get("data", []):
+        legenda = (p.get("caption") or "").strip()
+        if len(legenda) < 60:  # post sem texto suficiente para virar notícia
+            continue
+        quando = datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(timezone.utc)
+        titulo = legenda.split("\n")[0][:140]
+        itens.append((p["permalink"], titulo, None, quando, legenda[:6000]))
+    return itens
+
+
+def buscar_novas(vistos, fontes_iniciadas):
+    novas = []
+    todas = list(config.FONTES) + [{"nome": f"@{u.lstrip('@')}", "instagram": u.lstrip("@")}
+                                   for u in getattr(config, "INSTAGRAM_FONTES", [])]
+    for fonte in todas:
+        try:
+            if "instagram" in fonte:
+                itens = itens_instagram(fonte["instagram"])
+            else:
+                itens = [(*i, None) for i in itens_da_fonte(fonte)]
+        except Exception as e:
+            print(f"  {fonte['nome']} falhou: {e}")
+            if "instagram" in fonte:
+                est = ler("avisos.json", {})
+                chave = "ig_" + fonte["instagram"]
+                if not est.get(chave) or AGORA - de_iso(est[chave]) > timedelta(hours=6):
+                    tg_texto(f"⚠️ Não consegui ler {fonte['nome']}: {str(e)[:200]}\n"
+                             "(A página precisa ser conta profissional e pública.)")
+                    est[chave] = iso(AGORA)
+                    salvar("avisos.json", est)
+            continue
+        primeira_vez_fonte = fonte["nome"] not in fontes_iniciadas
+        if primeira_vez_fonte and itens:
+            # fonte nova: marca o que já existe como visto, para não inundar o Telegram
+            fontes_iniciadas.append(fonte["nome"])
+            for link, *_ in itens:
+                if link:
+                    vistos[id_de(link)] = iso(AGORA)
+            print(f"  {fonte['nome']}: fonte nova, marquei {len(itens)} notícias atuais como vistas")
+            continue
+        for link, titulo, foto, quando, texto in itens:
             if not link or id_de(link) in vistos:
                 continue
             vistos[id_de(link)] = iso(AGORA)
             if any(t in link.lower() for t in config.IGNORAR_LINKS):
                 continue
-            quando = data_item(ent)
             if AGORA - quando > timedelta(hours=config.HORAS_IDADE_MAXIMA_NOTICIA):
                 continue
-            novas.append({
-                "id": id_de(link), "link": link, "veiculo": fonte["nome"],
-                "titulo_original": html.unescape(ent.get("title", "")).strip(),
-                "foto": foto_do_feed(ent), "quando": iso(quando),
-            })
+            novas.append({"id": id_de(link), "link": link, "veiculo": fonte["nome"],
+                          "titulo_original": titulo, "foto": foto, "quando": iso(quando),
+                          "texto": texto, "do_instagram": "instagram" in fonte})
     novas.sort(key=lambda n: n["quando"], reverse=True)
     return novas
 
 
 def texto_da_materia(link):
+    if not robots_permite(link):
+        return "", None
     try:
-        bruto = trafilatura.fetch_url(link)
+        r = requests.get(link, headers=UA, timeout=40)
+        bruto = r.text if r.ok else ""
         texto = trafilatura.extract(bruto, include_comments=False, include_tables=False) if bruto else None
-        foto = None
-        if bruto:
-            m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', bruto)
-            foto = m.group(1) if m else None
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', bruto)
+        foto = html.unescape(m.group(1)) if m else None
+        if foto and foto.startswith("/"):
+            foto = "/".join(link.split("/")[:3]) + foto
         return (texto or "")[:6000], foto
     except Exception as e:
         print(f"  não li a matéria: {e}")
@@ -372,8 +470,8 @@ def reescrever(nova, texto):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
         for tentativa in range(3):
             r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=corpo, timeout=120)
-            if r.status_code == 404:
-                print(f"  modelo {modelo} não disponível, tentando o próximo")
+            if r.status_code in (400, 403, 404):
+                print(f"  modelo {modelo} recusou ({r.status_code}): {r.text[:200]}")
                 break
             if r.status_code in (429, 500, 503):
                 time.sleep(20 * (tentativa + 1))
@@ -388,12 +486,25 @@ def reescrever(nova, texto):
     raise RuntimeError("nenhum modelo do Gemini disponível")
 
 
-def montar_legenda(ia, veiculo):
+def montar_legenda(ia, veiculo, com_foto=True):
+    linha_foto = f"📷 Foto: Reprodução/{veiculo}\n" if com_foto else ""
     return (f"{ia['legenda'].strip()}\n\n"
             f"📰 Fonte: {veiculo}\n"
-            f"📷 Foto: Reprodução/{veiculo}\n\n"
+            f"{linha_foto}\n"
             f"Siga @resumo.es para ficar por dentro do ES.\n\n"
             f"{config.HASHTAGS}")
+
+
+def avisar_falha_ia(erro):
+    """Avisa no Telegram no máximo a cada 3 horas."""
+    est = ler("avisos.json", {})
+    ultimo = est.get("ia")
+    if ultimo and AGORA - de_iso(ultimo) < timedelta(hours=3):
+        return
+    tg_texto(f"⚠️ A IA (Gemini) não está respondendo, então as notícias estão paradas.\nErro: {erro[:300]}\n"
+             "Confira a chave GEMINI_API_KEY no GitHub.")
+    est["ia"] = iso(AGORA)
+    salvar("avisos.json", est)
 
 
 # ---------------------------------------------------------------- limpeza
@@ -431,7 +542,8 @@ def main():
     pendentes = ler("pendentes.json", {})
     aprovados = ler("aprovados.json", [])
     publicados = ler("publicados.json", [])
-    primeira_vez = not vistos
+    fontes_iniciadas = ler("fontes.json", [])
+    primeira_vez = not vistos and not fontes_iniciadas
 
     print("1) Lendo aprovações no Telegram")
     ler_botoes(pendentes, aprovados)
@@ -445,11 +557,10 @@ def main():
     publicar_aprovados(aprovados, publicados)
 
     print("3) Buscando notícias novas")
-    novas = buscar_novas(vistos)
+    novas = buscar_novas(vistos, fontes_iniciadas)
+    salvar("fontes.json", fontes_iniciadas)
     if primeira_vez:
-        print(f"  primeira rodada: marquei {len(vistos)} notícias atuais como vistas (para não te inundar)")
         tg_texto("🤖 Robô do Resumo ES ligado! A partir de agora te mando as notícias novas do ES para aprovar.")
-        novas = []
 
     recentes = [p["titulo"] for p in publicados] + [p["titulo"] for p in pendentes.values()] + [p["titulo"] for p in aprovados]
     recentes += [p.get("titulo_original", "") for p in list(pendentes.values()) + publicados]
@@ -459,29 +570,35 @@ def main():
             # devolve para a próxima rodada
             vistos.pop(nova["id"], None)
             continue
+        if not nova["titulo_original"]:
+            nova["titulo_original"] = titulo_da_pagina(nova["link"])
         if any(parecido(nova["titulo_original"], t) > 0.45 for t in recentes if t):
             print(f"  repetida, pulei: {nova['titulo_original']}")
             continue
         processadas += 1
         print(f"  analisando: {nova['titulo_original']} ({nova['veiculo']})")
-        texto, foto_og = texto_da_materia(nova["link"])
+        if nova.get("do_instagram"):
+            texto, foto_og = nova["texto"], None
+        else:
+            texto, foto_og = texto_da_materia(nova["link"])
         try:
             ia = reescrever(nova, texto)
         except Exception as e:
             print(f"  IA falhou: {e}")
             vistos.pop(nova["id"], None)  # tenta de novo na próxima
-            continue
+            avisar_falha_ia(str(e))
+            break  # se a IA caiu, não adianta tentar as outras agora
         if not ia.get("relevante", True):
             print(f"  não relevante: {ia.get('motivo')}")
             continue
-        foto = baixar_foto(foto_og) or baixar_foto(nova["foto"])
+        foto = None if nova.get("do_instagram") else (baixar_foto(foto_og) or baixar_foto(nova["foto"]))
         data_txt = datetime.fromisoformat(nova["quando"]).astimezone(FUSO_BR).strftime("%d.%m.%Y")
         local = ia.get("local") or "Espírito Santo"
         if "/" not in local and local.upper() not in ("ESPÍRITO SANTO", "ESPIRITO SANTO"):
             local = f"{local} / ES"
         caminho = os.path.join(PASTA_POSTS, f"{nova['id']}.jpg")
         gerar_arte(caminho, ia["titulo"], ia.get("resumo", ""), local, nova["veiculo"], data_txt, foto)
-        item = {**nova, "titulo": ia["titulo"], "legenda": montar_legenda(ia, nova["veiculo"]),
+        item = {**nova, "titulo": ia["titulo"], "legenda": montar_legenda(ia, nova["veiculo"], bool(foto)),
                 "criado_em": iso(AGORA), "com_foto": bool(foto)}
         item["msg_id"] = tg_enviar_post(item, caminho) if TELEGRAM_TOKEN else None
         pendentes[item["id"]] = item
