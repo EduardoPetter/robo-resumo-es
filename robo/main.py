@@ -241,9 +241,12 @@ def ig_renovar_token():
         print(f"  não renovou token: {r}")
 
 
+_PUBLICADOS_NESTA_RODADA = [0]
+
+
 def publicar_aprovados(aprovados, publicados):
     ultimas_24h = [p for p in publicados if AGORA - de_iso(p["publicado_em"]) < timedelta(hours=24)]
-    feitos = 0
+    feitos = _PUBLICADOS_NESTA_RODADA[0]
     while aprovados and feitos < config.POSTS_POR_RODADA:
         if len(ultimas_24h) >= config.LIMITE_POSTS_24H:
             print("  limite de posts em 24h atingido; fica na fila")
@@ -267,6 +270,7 @@ def publicar_aprovados(aprovados, publicados):
         publicados.append(item)
         ultimas_24h.append(item)
         feitos += 1
+        _PUBLICADOS_NESTA_RODADA[0] = feitos
         if item.get("msg_id"):
             tg_marcar(item["msg_id"], "✅ Postado")
         print(f"  POSTADO: {item['titulo']} {link}")
@@ -624,6 +628,10 @@ def main():
         pendentes[item["id"]] = item
         recentes.append(item["titulo"])
         recentes.append(nova["titulo_original"])
+
+    print("4) Conferindo aprovações de novo antes de terminar")
+    ler_botoes(pendentes, aprovados)
+    publicar_aprovados(aprovados, publicados)
 
     limpar(vistos, pendentes, publicados)
     salvar("vistos.json", vistos)

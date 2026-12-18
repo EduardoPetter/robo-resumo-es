@@ -36,11 +36,11 @@ IGNORAR_LINKS = [
 ]
 
 # Quantas notícias novas o robô analisa por rodada (cada uma gasta 1 chamada da IA).
-MAX_NOVAS_POR_RODADA = 6
+MAX_NOVAS_POR_RODADA = 4
 
 # Quantos posts aprovados ele publica por rodada (rodada a cada ~10 min).
 # 1 = espaça as postagens mesmo que você aprove várias de uma vez.
-POSTS_POR_RODADA = 1
+POSTS_POR_RODADA = 3
 
 # Limite de posts publicados em 24h (o Instagram permite 50 pela API).
 LIMITE_POSTS_24H = 25
@@ -60,7 +60,7 @@ GEMINI_MODELO_PADRAO = "gemini-flash-latest"
 GEMINI_MODELOS_RESERVA = ["gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-4-hydrogen"]
 
 # Tempo máximo de uma rodada analisando notícias (o resto fica para a próxima).
-MINUTOS_MAX_POR_RODADA = 7
+MINUTOS_MAX_POR_RODADA = 3
 
 # Versão da API do Instagram.
 INSTAGRAM_API_VERSAO = "v25.0"
