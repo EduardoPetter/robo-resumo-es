@@ -1,19 +1,4 @@
 {
- "0126c7dd5644": {
-  "id": "0126c7dd5644",
-  "link": "https://www.agazeta.com.br/es/economia/bbb-das-financas-saiba-quem-e-o-xerife-que-vai-vigiar-contas-da-apex-em-tempo-real-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "BBB das finanças: saiba quem é o \"xerife\" que vai vigiar contas da Apex em tempo real",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1774900489613_2021_08_04_marcelo_martins_altoe_nomeado_para_a_sefaz_ocupava_o_cargo_de_subsecretario_de_estado_de_integridade_governamental_e_empresarial_574776_article.jpeg",
-  "quando": "2026-12-18T18:38:27+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Justiça nomeia observador para monitorar contas da Apex em tempo real",
-  "legenda": "A Justiça estadual determinou o monitoramento contínuo das movimentações financeiras de 21 empresas ligadas ao Grupo Apex Partners em recuperação judicial.\n\nPara a função, o juiz Carlos Magno Moulin Lima nomeou o advogado e ex-secretário estadual da Fazenda Marcelo Martins Altoé. Ele atuará como observador judicial independente por 180 dias, tendo acesso em tempo real aos sistemas e extratos bancários das companhias envolvidas no processo.\n\nA intervenção foi motivada por inconsistências detectadas nas contas do grupo, incluindo transferências atípicas entre empresas e projeções financeiras desfavoráveis. O profissional não terá poder de gestão ou veto sobre pagamentos, mas precisará ser comunicado previamente sobre repasses relevantes e enviar relatórios quinzenais ao Judiciário.\n\nEm nota, a Apex Partners avaliou a decisão como correta para reorganizar suas obrigações e atribuiu as divergências a administrações passadas. Já o ex-presidente afastado do grupo, Fernando Cinelli, declarou que as medidas reforçam a transparência e a proteção aos credores.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-18T18:43:30.661033+00:00",
-  "com_foto": true,
-  "msg_id": null
- },
  "c356be03de17": {
   "id": "c356be03de17",
   "link": "https://www.vitoria.es.gov.br/noticia/prefeita-anuncia-nova-titular-da-controladoria-geral-do-municipio-58026",
@@ -1213,5 +1198,20 @@
   "criado_em": "2026-12-19T18:40:31.659650+00:00",
   "com_foto": true,
   "msg_id": 117
+ },
+ "a108298c0b40": {
+  "id": "a108298c0b40",
+  "link": "https://www.folhavitoria.com.br/economia/agronegocio/controladora-da-heringer-obtem-protecao-judicial-por-60-dias-operacao-no-es-segue-sem-respostas/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Controladora da Heringer obtém proteção judicial por 60 dias; operação no ES segue sem respostas",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Heringer.jpg",
+  "quando": "2026-12-19T18:41:21+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Controladora da Heringer ganha proteção judicial por 60 dias",
+  "legenda": "A Justiça de São Paulo concedeu à EuroChem, controladora indireta da Fertilizantes Heringer, o prazo de 60 dias de proteção contra execuções judiciais.\n\nA decisão foi divulgada por meio de um comunicado ao mercado para permitir que a empresa negocie com seus credores.\n\nApesar da medida, a situação da fábrica localizada no município de Viana e a manutenção dos empregos na unidade capixaba seguem sem respostas oficiais.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-19T18:50:30.122269+00:00",
+  "com_foto": true,
+  "msg_id": 118
  }
 }
