@@ -1,19 +1,4 @@
 {
- "d6396bc8e35b": {
-  "id": "d6396bc8e35b",
-  "link": "https://www.vitoria.es.gov.br/noticia/confraternizacao-de-natal-garante-convivencia-comunitaria-e-fortalece-vinculos-no-abrigo-2-58024",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Confraternização de Natal garante convivência comunitária e fortalece vínculos no Abrigo 2",
-  "foto": null,
-  "quando": "2026-12-18T18:30:35.027169+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Abrigo 2 realiza confraternização de Natal para 14 acolhidos em Vitória",
-  "legenda": "Um almoço especial de Natal reuniu 14 homens atendidos pelo Abrigo 2 nesta quinta-feira (17), em Vitória.\n\nA programação teve comidas típicas, sobremesas, músicas natalinas e entrega de chocolates aos participantes. O espaço é mantido pela Secretaria de Assistência Social e oferece até 15 vagas para homens em situação de rua.\n\nSegundo a equipe da unidade e a gestão municipal, atividades como essa reforçam a autoestima, estimulam a convivência comunitária e ampliam o cuidado com os acolhidos.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-18T18:30:35.027169+00:00",
-  "com_foto": false,
-  "msg_id": 9
- },
  "0126c7dd5644": {
   "id": "0126c7dd5644",
   "link": "https://www.agazeta.com.br/es/economia/bbb-das-financas-saiba-quem-e-o-xerife-que-vai-vigiar-contas-da-apex-em-tempo-real-1226",
@@ -1213,5 +1198,20 @@
   "criado_em": "2026-12-19T18:30:32.752880+00:00",
   "com_foto": true,
   "msg_id": 116
+ },
+ "2ff53bd96abf": {
+  "id": "2ff53bd96abf",
+  "link": "https://www.agazeta.com.br/es/cotidiano/vila-velha-inaugura-nova-orla-de-ponta-da-fruta-e-parque-do-canal-bigossi-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Vila Velha inaugura nova orla de Ponta da Fruta e parque do Canal Bigossi",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797701809166_design_sem_nome_28.png",
+  "quando": "2026-12-19T18:35:08+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Vila Velha inaugura nova orla e parque linear",
+  "legenda": "Vila Velha ganhou novos espaços de lazer e convivência neste final de semana.\n\nNa sexta-feira, foi inaugurado o Parque Linear do Canal Bigossi, localizado entre os bairros Cristóvão Colombo e Ilha dos Ayres, com investimento de R$ 1,39 milhão.\n\nJá no sábado, a prefeitura entregou a urbanização de 7,5 quilômetros da orla, abrangendo Nova Ponta da Fruta, Ponta da Fruta e Interlagos, após um aporte de R$ 36,6 milhões.\n\nA região litorânea agora conta com ciclovia, calçadão, calçadas acessíveis e uma praça equipada com quadras, playground e espaço pet.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-19T18:40:31.659650+00:00",
+  "com_foto": true,
+  "msg_id": 117
  }
 }
