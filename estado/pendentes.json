@@ -1,34 +1,4 @@
 {
- "5d570ced0951": {
-  "id": "5d570ced0951",
-  "link": "https://www.folhavitoria.com.br/economia/servidores-do-es-vao-receber-salario-e-abono-de-r-1-mil-no-mesmo-dia/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Servidores do ES vão receber salário e abono de R$ 1 mil no mesmo dia",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/05/Dinheiro.jpg",
-  "quando": "2026-12-19T15:28:05+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Servidores estaduais recebem salário e abono no dia 24",
-  "legenda": "O governo do Estado confirmou o pagamento do salário de dezembro e do abono de R$ 1 mil para a próxima quinta-feira (24), véspera de Natal.\n\nA medida vai beneficiar mais de 94 mil servidores públicos, contemplando trabalhadores ativos, aposentados e pensionistas do Poder Executivo estadual.\n\nNa mesma data, parte dos profissionais também receberá a parcela do 13º salário, incluindo quem faz aniversário em dezembro, celetistas e contratados em regime temporário.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T15:30:38.054504+00:00",
-  "com_foto": true,
-  "msg_id": 105
- },
- "225e2d0ecdb8": {
-  "id": "225e2d0ecdb8",
-  "link": "https://www.agazeta.com.br/es/transito/servidora-de-jaguare-morre-em-acidente-na-br-101-em-sao-mateus-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Servidora de Jaguaré morre em acidente na BR 101 em São Mateus",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797689180441_template_radar_a_gazeta_5.png",
-  "quando": "2026-12-19T15:12:29+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Servidora de Jaguaré morre em acidente na BR 101",
-  "legenda": "Uma servidora pública de Jaguaré morreu após um grave acidente na BR 101, em São Mateus, na noite de sexta-feira (18).\n\nViviane Santos Monteiro, de 29 anos, conduzia um Fiat Palio que invadiu a contramão e bateu de frente com uma caminhonete. Com o impacto, os dois filhos dela, de 3 e 13 anos, e o motorista da caminhonete, de 63 anos, ficaram feridos e foram socorridos para hospitais da região.\n\nA Prefeitura de Jaguaré emitiu uma nota de pesar lamentando o falecimento da auxiliar de serviços gerais.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T15:30:38.054504+00:00",
-  "com_foto": true,
-  "msg_id": 106
- },
  "705d1f7590a4": {
   "id": "705d1f7590a4",
   "link": "https://www.folhavitoria.com.br/economia/agronegocio/linhares-quer-ampliar-oferta-de-organicos-na-merenda-escolar-e-reduzir-uso-de-agrotoxicos/",
@@ -478,5 +448,20 @@
   "criado_em": "2026-12-20T15:20:43.499270+00:00",
   "com_foto": true,
   "msg_id": 148
+ },
+ "2e7905b46c42": {
+  "id": "2e7905b46c42",
+  "link": "https://www.agazeta.com.br/futebol/capixaba-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Capixaba do Mamelodi Sundowns sofre lesão grave na cabeça e passa por cirurgia",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797781019573_capixaba_arthur_sales_sofreu_grave_lesao_durante_treino.jpg",
+  "quando": "2026-12-20T15:38:42+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Atacante capixaba sofre lesão na cabeça e passa por cirurgia na África",
+  "legenda": "O atacante capixaba Arthur Sales passou por uma cirurgia de emergência após sofrer uma lesão grave na cabeça durante um treinamento na África do Sul.\n\nA informação foi confirmada pelo Mamelodi Sundowns, clube que o atleta defende no país, em comunicado oficial divulgado neste domingo.\n\nO clube e os familiares pediram privacidade neste momento e solicitaram orações pela recuperação rápida do jogador, que segue sob cuidados médicos na Cidade do Cabo.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-20T15:40:28.401076+00:00",
+  "com_foto": true,
+  "msg_id": 150
  }
 }
