@@ -1,19 +1,4 @@
 {
- "0ae46c399e8e": {
-  "id": "0ae46c399e8e",
-  "link": "https://www.agazeta.com.br/es/policia/suspeito-de-estuprar-filha-de-14-anos-confessa-crime-ao-ser-preso-no-es-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Suspeito de estuprar filha de 14 anos confessa crime ao ser preso no ES",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797635864950_template_radar_a_gazeta_2026_12_18t201732.png",
-  "quando": "2026-12-18T23:53:58+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Trabalhador rural é preso suspeito de estuprar a própria filha no ES",
-  "legenda": "Um homem foi preso preventivamente em Vila Valério, no Noroeste capixaba, suspeito de cometer abusos contra a própria filha de 14 anos.\n\nDe acordo com a Polícia Civil, o caso veio à tona em dezembro, quando a madrasta da jovem notou alterações físicas e a levou para atendimento médico, onde a gravidez foi descoberta.\n\nA adolescente precisou ser internada em um hospital de Colatina para receber acompanhamento especializado devido aos riscos associados à gestação. O suspeito admitiu a autoria do crime durante a abordagem policial e o inquérito já foi enviado à Justiça.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T00:00:41.393085+00:00",
-  "com_foto": true,
-  "msg_id": 74
- },
  "6db5734b3c0b": {
   "id": "6db5734b3c0b",
   "link": "https://www.agazeta.com.br/es/cotidiano/show-de-shakira-no-es-sesp-da-48h-para-empresa-esclarecer-preparativos-de-seguranca-1226",
@@ -658,5 +643,20 @@
   "criado_em": "2026-12-19T23:20:28.839489+00:00",
   "com_foto": true,
   "msg_id": 130
+ },
+ "e9c46e2b8295": {
+  "id": "e9c46e2b8295",
+  "link": "https://www.agazeta.com.br/agora/corpo-em-estado-de-decomposicao-e-encontrado-em-plantacao-em-aracruz-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Corpo em estado de decomposição é encontrado em plantação em Aracruz",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790610854171_midias_jpg_2016_08_08_delegacia_aracruz_4516574.jpg",
+  "quando": "2026-12-20T00:00:09+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Mais de 6 mil porções de drogas são apreendidas em Vila Velha",
+  "legenda": "Mais de 6 mil porções de drogas foram apreendidas pela Polícia Militar em um condomínio no bairro Residencial Coqueiral, em Vila Velha, na tarde deste sábado (19).\n\nA ação começou após informações de que um suspeito transportava entorpecentes em uma sacola na Avenida Capixaba. As equipes localizaram o indivíduo em um apartamento.\n\nNo local, os policiais encontraram pinos de cocaína, pedras de crack, papelotes de escama, dinheiro e um celular. Dois homens foram encaminhados à delegacia.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-20T00:00:42.596836+00:00",
+  "com_foto": true,
+  "msg_id": 131
  }
 }
