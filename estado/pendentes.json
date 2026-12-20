@@ -1,34 +1,4 @@
 {
- "becec2f06dc3": {
-  "id": "becec2f06dc3",
-  "link": "https://www.agazeta.com.br/es/economia/procon-es-vai-ao-ministerio-da-justica-discutir-impasse-sobre-show-de-shakira-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Impasse sobre show de Shakira no ES chega ao Ministério da Justiça",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1777475635677_shakira_anuncia_album_apos_hit_em_que_alfineta_pique_2014613.jpeg",
-  "quando": "2026-12-19T10:29:29+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Incerteza sobre show de Shakira no ES é levada ao Ministério da Justiça",
-  "legenda": "O impasse em torno da apresentação da cantora Shakira no Espírito Santo mobilizou órgãos de defesa do consumidor em Brasília.\n\nNa última sexta-feira (18), a diretora do Procon-ES participou de um encontro no Ministério da Justiça ao lado de representantes de outros estados. A Secretaria Nacional do Consumidor deu prazo de 24 horas para que três empresas organizadoras prestem esclarecimentos sobre a realização das apresentações e as regras de reembolso de ingressos.\n\nA apresentação no Estado estava agendada para 3 de janeiro de 2027, no Estádio Kleber Andrade, em Cariacica. No entanto, produtoras locais deixaram o projeto apontando descumprimento de contrato, o que levou à interrupção das vendas e ao cancelamento da reserva do espaço esportivo.\n\nAlém da ação federal, o Ministério Público do Espírito Santo também notificou sete empresas envolvidas, determinando prazo de 48 horas para respostas sobre as garantias aos consumidores capixabas.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T10:30:40.741994+00:00",
-  "com_foto": true,
-  "msg_id": 87
- },
- "2451cd89f285": {
-  "id": "2451cd89f285",
-  "link": "https://www.agazeta.com.br/ta-no-lucro/clinica-usa-plataforma-capixaba-e-acelera-tempo-de-resposta-de-3h-para-17-segundos-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Clínicas apostam em IA capixaba para atender pacientes em 17 segundos",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797265907954_copia_de_j4a2009.jpeg",
-  "quando": "2026-12-19T10:21:23+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Clínicas adotam inteligência artificial capixaba para atendimento",
-  "legenda": "Uma startup capixaba de inteligência artificial está revolucionando a rotina de consultórios médicos e clínicas no Estado.\n\nDesenvolvida por dois jovens empreendedores, a plataforma Ailum assumiu tarefas administrativas, financeiras e o atendimento inicial pelo WhatsApp em uma clínica dermatológica capixaba.\n\nCom o uso do sistema, o tempo médio de espera por uma resposta no aplicativo caiu de 19 minutos para 19 segundos. A ferramenta também auxilia na gestão de pagamentos, organização de equipes e triagem de mensagens, mantendo o médico como único responsável por decisões clínicas.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T10:30:40.741994+00:00",
-  "com_foto": true,
-  "msg_id": 88
- },
  "e86701c95775": {
   "id": "e86701c95775",
   "link": "https://www.folhavitoria.com.br/folha-motor/vale-a-pena-comprar-carro-em-dezembro-veja-o-que-avaliar/",
@@ -568,5 +538,20 @@
   "criado_em": "2026-12-20T00:00:42.596836+00:00",
   "com_foto": true,
   "msg_id": 131
+ },
+ "fc281a00542f": {
+  "id": "fc281a00542f",
+  "link": "https://www.folhavitoria.com.br/cotidiano/quem-pilotar-barco-e-lancha-bebado-no-es-pode-perder-habilitacao-veja-como-sera-teste-do-bafometro/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Quem pilotar barco e lancha bêbado no ES pode perder habilitação; veja como será teste do bafômetro",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/lanchas-marina.jpg",
+  "quando": "2026-12-20T10:31:00+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Marinha vai usar bafômetro em barcos e lanchas no ES",
+  "legenda": "Condutores de barcos e lanchas que beberem antes de pilotar poderão enfrentar o teste do bafômetro no litoral, rios e lagoas do Estado.\n\nA fiscalização faz parte da Operação Navegue Seguro da Marinha do Brasil, que seguirá em atuação com 121 militares até março de 2027.\n\nQuem for flagrado pilotando sob efeito de álcool poderá ter a habilitação suspensa por até 120 dias, correndo risco de cancelamento em caso de reincidência.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-20T10:40:25.866701+00:00",
+  "com_foto": true,
+  "msg_id": 138
  }
 }
