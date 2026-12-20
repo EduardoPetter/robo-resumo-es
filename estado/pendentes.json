@@ -1,34 +1,4 @@
 {
- "d00820ac086d": {
-  "id": "d00820ac086d",
-  "link": "https://www.agazeta.com.br/agora/Homemde28anosmortoatirosemreademataemColatina-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Homem é morto a tiros em área de mata em Colatina",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797707116677_delagacia_colatina.jpeg",
-  "quando": "2026-12-19T19:10:20+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem é assassinado a tiros em região de mata no interior do Estado",
-  "legenda": "Um homem foi morto a tiros em uma área de vegetação na cidade de Colatina, no interior do Espírito Santo.\n\nA ocorrência mobilizou as forças de segurança locais, que agora trabalham para esclarecer as circunstâncias do crime.\n\nAté o momento, não há informações detalhadas sobre a autoria ou a motivação do homicídio na região.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T19:10:31.243131+00:00",
-  "com_foto": true,
-  "msg_id": 122
- },
- "c461907ee672": {
-  "id": "c461907ee672",
-  "link": "https://www.folhavitoria.com.br/policia/ao-tentar-evitar-briga-perto-de-criancas-mulher-e-baleada-na-serra/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Ao tentar evitar briga perto de crianças, mulher é baleada na Serra",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Mulher-e-baleada-no-joelho-apos-intervir-em-discussao-na-Serra.jpg",
-  "quando": "2026-12-19T18:47:41+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Mulher é baleada ao tentar parar discussão na Serra",
-  "legenda": "Uma moradora foi baleada no joelho após tentar separar uma discussão na madrugada deste sábado (19), no bairro Porto Dourado, na Serra.\n\nDe acordo com a Polícia Militar, a vítima pediu que os envolvidos deixassem a região porque havia crianças por perto. Um dos homens se irritou com a intervenção, atirou contra ela e ainda ameaçou a mãe da vítima.\n\nA mulher foi socorrida inicialmente na UPA de Castelândia e depois transferida para o Hospital Estadual Jayme Santos Neves. O suspeito conseguiu fugir e o caso será investigado pela Polícia Civil.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T19:10:31.243131+00:00",
-  "com_foto": true,
-  "msg_id": 123
- },
  "4286f7a8f41b": {
   "id": "4286f7a8f41b",
   "link": "https://www.agazeta.com.br/agora/transito-na-av-republica-e-liberado-apos-incendio-de-caminhao-no-centro-de-vitoria-1226",
@@ -418,5 +388,20 @@
   "criado_em": "2026-12-20T18:30:36.007604+00:00",
   "com_foto": true,
   "msg_id": 159
+ },
+ "d80816cd9db9": {
+  "id": "d80816cd9db9",
+  "link": "https://www.agazeta.com.br/es/cotidiano/brigadistas-do-es-vao-reforcar-combate-a-incendios-florestais-na-amazonia-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Brigadistas do ES vão reforçar combate a incêndios florestais na Amazônia",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797792112704_copia_de_novo_template_para_fotos_2026_12_20t153903.jpg",
+  "quando": "2026-12-20T19:08:56+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Brigadistas do ES viajam para ajudar a combater incêndios na Amazônia",
+  "legenda": "Quatro profissionais que atuam em unidades de conservação no Espírito Santo foram enviados neste domingo para reforçar o combate aos incêndios florestais na região amazônica.\n\nA primeira turma conta com três brigadistas do Núcleo Foz do Rio Doce e um da Floresta Nacional de Pacotuba, em Cachoeiro de Itapemirim. Eles viajaram de carro em direção a Santarém, no Pará, levando equipamentos de proteção e materiais de combate ao fogo.\n\nA missão tem previsão de duração inicial de 20 dias, com possibilidade de revezamento de equipes. O Pará tem registrado índices elevados de queimadas, o que levou órgãos ambientais a intensificarem as operações na área.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-20T19:10:37.197236+00:00",
+  "com_foto": true,
+  "msg_id": 160
  }
 }
