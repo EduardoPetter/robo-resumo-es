@@ -1,19 +1,4 @@
 {
- "b98b4cfe8e8c": {
-  "id": "b98b4cfe8e8c",
-  "link": "https://www.agazeta.com.br/es/policia/homem-e-esfaqueado-dentro-de-mercado-em-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Homem é esfaqueado dentro de mercado em Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797696664955_whatsapp_image_2026_12_19_at_11.jpeg",
-  "quando": "2026-12-19T18:29:24+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem é esfaqueado em mercado de Vitória",
-  "legenda": "Um homem foi esfaqueado na manhã deste sábado (19) dentro do Mercado São Sebastião, localizado no bairro Jucutuquara, em Vitória.\n\nA vítima, de 44 anos, foi atingida na região do abdômen e recebeu os primeiros socorros do Samu antes de ser encaminhada ao Hospital Estadual de Urgência e Emergência.\n\nO suspeito de cometer a agressão tem 51 anos e foi localizado rapidamente por agentes da Guarda Municipal, sendo conduzido em seguida para a Delegacia Regional de Vitória.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T18:30:32.752880+00:00",
-  "com_foto": true,
-  "msg_id": 116
- },
  "2ff53bd96abf": {
   "id": "2ff53bd96abf",
   "link": "https://www.agazeta.com.br/es/cotidiano/vila-velha-inaugura-nova-orla-de-ponta-da-fruta-e-parque-do-canal-bigossi-1226",
@@ -448,5 +433,20 @@
   "criado_em": "2026-12-20T17:20:29.640102+00:00",
   "com_foto": true,
   "msg_id": 158
+ },
+ "966e45b57d6f": {
+  "id": "966e45b57d6f",
+  "link": "https://www.folhavitoria.com.br/policia/filha-agride-a-mae-e-ameaca-o-pai-de-morte-em-condominio-de-luxo-de-vila-velha/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Filha agride a mãe e ameaça o pai de morte em condomínio de luxo de Vila Velha",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/PM.jpg",
+  "quando": "2026-12-20T18:19:31+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Filha é presa após agredir pais em condomínio de luxo",
+  "legenda": "Uma mulher foi presa após agredir os próprios pais e ameaçar o pai de morte com uma tesoura em um condomínio de luxo no bairro Itapuã, em Vila Velha, na última sexta-feira (18).\n\nDe acordo com a Polícia Militar, a ocorrência teve início após o síndico encontrar a moradora deitada no hall do prédio com sinais de embriaguez e aparentando estar sob efeito de entorpecentes.\n\nO pai relatou aos policiais que a filha faz uso de medicamentos controlados e enfrenta dependência química. A mãe foi atingida no rosto por um controle de ar-condicionado, enquanto o pai sofreu agressões e ameaças com uma tesoura.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-20T18:30:36.007604+00:00",
+  "com_foto": true,
+  "msg_id": 159
  }
 }
