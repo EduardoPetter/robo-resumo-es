@@ -1,19 +1,4 @@
 {
- "706b425cf5a3": {
-  "id": "706b425cf5a3",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/19/cozinheiro-diz-ter-sido-mantido-em-carcere-e-torturado-pelo-patrao-em-quiosque-de-vila-velha.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Cozinheiro diz ter sido mantido em cárcere e torturado pelo dono do quiosque onde trabalha em Vila Velha",
-  "foto": null,
-  "quando": "2026-12-19T15:00:40.142470+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cozinheiro acusa patrão de cárcere privado e tortura em Vila Velha",
-  "legenda": "Um cozinheiro que trabalhava em um quiosque na Praia de Itapuã, em Vila Velha, procurou a polícia para denunciar que foi mantido em cárcere privado e agredido pelo próprio patrão. O caso foi registrado como tortura.\n\nSegundo o relato da vítima, o ataque aconteceu após ele ser acusado de furto pelo dono do estabelecimento. O funcionário contou que foi amarrado, agredido com pedaços de madeira e ameaçado com um facão para que assinasse uma carta de demissão.\n\nO trabalhador relatou ainda que teve o celular tomado e conseguiu escapar após conseguir se soltar das amarras. A Polícia Civil investiga o caso.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-19T15:00:40.142470+00:00",
-  "com_foto": true,
-  "msg_id": 104
- },
  "5d570ced0951": {
   "id": "5d570ced0951",
   "link": "https://www.folhavitoria.com.br/economia/servidores-do-es-vao-receber-salario-e-abono-de-r-1-mil-no-mesmo-dia/",
@@ -463,5 +448,20 @@
   "criado_em": "2026-12-20T13:50:25.219766+00:00",
   "com_foto": true,
   "msg_id": 146
+ },
+ "1a938e1f53d7": {
+  "id": "1a938e1f53d7",
+  "link": "https://www.folhavitoria.com.br/trabalho/evento-em-guarapari-abre-500-vagas-temporarias-com-diarias-de-ate-r-300-veja-oportunidades/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Evento em Guarapari abre 500 vagas temporárias com diárias de até R$ 300; veja oportunidades",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Primeira-edicao-do-Eufforia-Outlet-realizada-em-Vila-Velha-reuniu-mais-de-30-mil-visitantes-em-novembro.jpg",
+  "quando": "2026-12-20T14:58:21+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Festival de compras em Guarapari abre 500 vagas temporárias",
+  "legenda": "O festival Eufforia Outlet vai abrir 500 vagas de emprego temporário para sua próxima edição, marcada para janeiro de 2027, em Guarapari.\n\nAs oportunidades são voltadas para funções como vendedor, operador de caixa, repositor, estoquista, atendente, auxiliar de produção e montador. O evento acontecerá no Clube Siribeira.\n\nAs diárias podem chegar a R$ 300, dependendo da empresa contratante, com prioridade para moradores locais e da Grande Vitória. Os interessados devem se inscrever por meio de um formulário on-line disponibilizado pela organização.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-20T15:00:49.411415+00:00",
+  "com_foto": true,
+  "msg_id": 147
  }
 }
