@@ -1,49 +1,4 @@
 {
- "392b45339e9c": {
-  "id": "392b45339e9c",
-  "link": "https://www.folhavitoria.com.br/economia/mesmo-com-a-chegada-do-natal-geracao-de-empregos-despenca-mais-de-50-no-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Mesmo com a chegada do Natal, geração de empregos despenca mais de 50% no ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Carteira-de-Trabalho-digital.jpg",
-  "quando": "2026-12-20T17:00:30+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Geração de empregos com carteira assinada desaba no Espírito Santo",
-  "legenda": "A criação de vagas com carteira assinada despencou no Espírito Santo mesmo com a proximidade das festas de fim de ano.\n\nO saldo de outubro caiu 53,5% em relação ao mês anterior, segundo dados do Observatório do Comércio do Connect Fecomércio-ES baseados no Caged.\n\nSetores como indústria, construção e agropecuária registraram saldo negativo de empregos, e o estado foi o único do país com alta na taxa de desemprego no terceiro trimestre.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T17:10:30.346037+00:00",
-  "com_foto": true,
-  "msg_id": 156
- },
- "f02d83cda150": {
-  "id": "f02d83cda150",
-  "link": "https://www.agazeta.com.br/agora/motociclista-morre-apos-bater-em-caminhao-em-rodovia-de-castelo-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Motociclista morre após bater em caminhão em rodovia de Castelo",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1772188405428_2021_05_11_delegacia_de_castelo_491699.jpg",
-  "quando": "2026-12-20T16:55:38+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Motociclista de 45 anos morre em batida com caminhão na ES 166",
-  "legenda": "Um motociclista de 45 anos morreu na tarde de sábado após bater em um caminhão na rodovia Pedro Cola, a ES 166, na comunidade de Santa Isabel, zona rural de Castelo.\n\nA suspeita preliminar é de que ele tenha perdido o controle da direção ao fazer uma curva. O motorista do caminhão foi conduzido à delegacia, prestou depoimento e foi liberado.\n\nA Polícia Civil informou que não havia indícios de crime para prisão em flagrante. O caso agora segue sob investigação da delegacia do município.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T17:10:30.346037+00:00",
-  "com_foto": true,
-  "msg_id": 157
- },
- "facd68c2cb11": {
-  "id": "facd68c2cb11",
-  "link": "https://www.agazeta.com.br/agora/servico-de-manutencao-deixa-transito-lento-na-terceira-ponte-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Serviço de manutenção deixa trânsito lento na Terceira Ponte",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797786358543_download_23.jpg",
-  "quando": "2026-12-20T17:16:20+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Manutenção deixa trânsito lento na Terceira Ponte",
-  "legenda": "Motoristas que passaram pela Terceira Ponte enfrentaram trânsito lento na manhã deste domingo (20).\n\nO fluxo de veículos ficou comprometido por conta de um serviço de manutenção que interditou parcialmente a via.\n\nA Ceturb-ES, responsável pela administração da ponte, informou que a intervenção no sentido Sul começou na noite anterior e seguiu até o início da tarde.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T17:20:29.640102+00:00",
-  "com_foto": true,
-  "msg_id": 158
- },
  "966e45b57d6f": {
   "id": "966e45b57d6f",
   "link": "https://www.folhavitoria.com.br/policia/filha-agride-a-mae-e-ameaca-o-pai-de-morte-em-condominio-de-luxo-de-vila-velha/",
@@ -673,5 +628,35 @@
   "criado_em": "2026-12-21T17:10:29.998036+00:00",
   "com_foto": true,
   "msg_id": 214
+ },
+ "11fee1fefde1": {
+  "id": "11fee1fefde1",
+  "link": "https://www.agazeta.com.br/agora/transito-na-avenida-eldes-scherrer-na-serra-tera-bloqueios-ate-terca-22-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Trânsito na Avenida Eldes Scherrer, na Serra, terá bloqueios até terça (22)",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1776860247185_dji_0068.jpg",
+  "quando": "2026-12-21T17:18:19+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Avenida Eldes Scherrer tem interdições no trânsito até terça",
+  "legenda": "Motoristas que passam pelo bairro Laranjeiras devem redobrar a atenção nesta semana.\n\nA Avenida Eldes Scherrer de Souza registra interdições parciais e possíveis bloqueios totais até terça-feira (22). Os trabalhos são realizados pela EDP para a instalação de postes no cruzamento com a Avenida Norte Sul.\n\nA prefeitura alerta que o serviço também pode afetar o funcionamento dos semáforos da região devido ao desligamento de energia programado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T17:20:29.954022+00:00",
+  "com_foto": true,
+  "msg_id": 215
+ },
+ "fe4ac573c237": {
+  "id": "fe4ac573c237",
+  "link": "https://www.folhavitoria.com.br/economia/governador-diz-que-recursos-para-o-parklog-estao-garantidos-e-defende-continuidade/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Governador diz que recursos para o Parklog estão garantidos e defende continuidade",
+  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2026/01/Vista-dos-portos-em-Aracruz.jpg",
+  "quando": "2026-12-21T17:11:28+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Governo garante recursos para obras de infraestrutura do Parklog",
+  "legenda": "O governo estadual garantiu que os recursos financeiros para a continuidade das obras do projeto Parklog estão assegurados.\n\nA declaração foi feita pelo governador Ricardo Ferraço, que destacou a existência de R$ 2,54 bilhões disponíveis para financiamentos de intervenções rodoviárias em todo o Estado.\n\nO projeto do Parklog visa integrar corredores de desenvolvimento econômico, beneficiando doze municípios capixabas e impulsionando a chegada de grandes empresas, como a montadora GWM em Aracruz.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T17:20:29.954022+00:00",
+  "com_foto": true,
+  "msg_id": 216
  }
 }
