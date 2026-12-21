@@ -1,34 +1,4 @@
 {
- "b95e69963bb4": {
-  "id": "b95e69963bb4",
-  "link": "https://www.folhavitoria.com.br/cotidiano/banho-de-chuveiro-e-uso-de-banheiro-custam-ate-r-4-nas-praias-de-guarapari/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Banho de chuveiro e uso de banheiro custam até R$ 4 nas praias de Guarapari",
-  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2026/01/Praia-do-Morro-em-Guarapari.jpg",
-  "quando": "2026-12-20T20:34:04+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banheiros e chuveiros públicos cobram até R$ 4 em praias de Guarapari",
-  "legenda": "Quem visita as praias de Guarapari precisa desembolsar dinheiro trocado para utilizar os serviços básicos na orla.\n\nNa Praia do Morro, a combinação de banheiro e chuveiro chega a custar R$ 4, enquanto na Praia das Castanheiras o valor total é de R$ 3.\n\nAlém dos preços, banhistas reclamam da escassez de pontos de atendimento, da dificuldade para pagar sem moedas e de problemas na estrutura, como chuveiros quebrados e banheiros sujos.\n\nA Prefeitura de Guarapari foi procurada pela reportagem para comentar as reclamações, mas ainda não deu retorno.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T20:40:29.134056+00:00",
-  "com_foto": true,
-  "msg_id": 165
- },
- "8732dd184bf6": {
-  "id": "8732dd184bf6",
-  "link": "https://www.agazeta.com.br/es/economia/supermercados-reabrem-aos-domingos-no-es-e-dividem-opinioes-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Supermercados reabrem aos domingos no ES e dividem opiniões",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1774908086390_2020_09_24_supermercardo_hortifruti_325302_article.jpg",
-  "quando": "2026-12-20T20:32:21+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Supermercados voltam a abrir aos domingos no Espírito Santo",
-  "legenda": "Supermercados capixabas voltam a abrir aos domingos.\n\nApós nove meses com portas fechadas no último dia da semana, os estabelecimentos retomaram o atendimento neste domingo (20). A medida é facultativa e foi autorizada durante a temporada de verão, seguindo até 7 de fevereiro de 2027.\n\nA novidade gerou diferentes reações entre os consumidores. Parte do público aprovou a facilidade para fazer compras, enquanto outros moradores levantaram preocupações sobre o impacto na rotina de descanso dos funcionários.\n\nA abertura dominical foi definida em convenção coletiva entre sindicatos e entidades empresariais do setor. A expectativa é de que unidades situadas em municípios litorâneos aproveitem o regime especial para atender turistas e moradores.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T20:40:29.134056+00:00",
-  "com_foto": true,
-  "msg_id": 166
- },
  "bff5019043e2": {
   "id": "bff5019043e2",
   "link": "https://www.agazeta.com.br/es/economia/findes-ve-avanco-em-proposta-de-adiamento-da-reforma-tributaria-1226",
@@ -1048,5 +1018,50 @@
   "criado_em": "2026-12-21T20:30:37.155846+00:00",
   "com_foto": true,
   "msg_id": 248
+ },
+ "4e24fe891fad": {
+  "id": "4e24fe891fad",
+  "link": "https://www.folhavitoria.com.br/economia/eventos-no-es-atraem-mais-de-100-mil-visitantes-e-setor-mira-a-argentina/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Eventos no ES atraem mais de 100 mil visitantes e setor mira a Argentina",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/05/Feira-dos-Municipios-2025-5.jpg",
+  "quando": "2026-12-21T20:34:04+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Turismo do ES atrai 100 mil pessoas e busca visitantes da Argentina",
+  "legenda": "O turismo capixaba registrou números expressivos em grandes eventos e intensificou a promoção do Estado no exterior.\n\nBalanço divulgado aponta que iniciativas voltadas para atrair visitantes e capacitar agentes de viagens foram realizadas ao longo do período.\n\nAções comerciais e voos experimentais também marcaram a estratégia para ampliar a presença do Espírito Santo no mercado argentino.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T20:40:35.375601+00:00",
+  "com_foto": true,
+  "msg_id": 249
+ },
+ "4d7845a1fd0c": {
+  "id": "4d7845a1fd0c",
+  "link": "https://www.agazeta.com.br/es/cotidiano/passagem-de-onibus-em-linhares-vai-subir-com-fim-do-subsidio-municipal-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Passagem de ônibus em Linhares vai subir com fim do subsídio municipal",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797883393460_template_radar_a_gazeta_2026_12_21t170305.jpg",
+  "quando": "2026-12-21T20:30:35+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Passagem de ônibus em Linhares vai subir para R$ 5,60",
+  "legenda": "O transporte público em Linhares vai ficar mais caro a partir de janeiro de 2027.\n\nA mudança acontece devido ao fim do subsídio pago pela Prefeitura, que atualmente ajuda a baratear o custo da passagem para os passageiros.\n\nCom a alteração, o valor pago pelo usuário passará de R$ 5,30 para R$ 5,60. A empresa responsável pelo serviço informou que a tarifa ainda poderá passar por novas avaliações nos próximos dias.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T20:40:35.375601+00:00",
+  "com_foto": true,
+  "msg_id": 250
+ },
+ "5111ca0a2d94": {
+  "id": "5111ca0a2d94",
+  "link": "https://www.folhavitoria.com.br/transito/ventania-derruba-arvores-e-bloqueia-rodovia-no-caparao-transito-e-liberado/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Ventania derruba árvores e bloqueia rodovia no Caparaó; trânsito é liberado",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Queda-de-arvore-em-Guacui-Foto-batalhao03cbmes-Instagram-.jpg",
+  "quando": "2026-12-21T20:27:18+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Ventania bloqueia rodovia entre Guaçuí e Dores do Rio Preto",
+  "legenda": "Uma ventania intensa provocou a queda de árvores e bloqueou totalmente a BR-482 no domingo (20).\n\nO trecho afetado fica entre Guaçuí e Dores do Rio Preto, na região do Caparaó.\n\nEquipes do Corpo de Bombeiros foram acionadas para retirar os galhos da pista e o trânsito foi normalizado ainda no mesmo dia.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T20:40:35.375601+00:00",
+  "com_foto": true,
+  "msg_id": 251
  }
 }
