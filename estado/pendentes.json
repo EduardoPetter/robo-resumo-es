@@ -643,5 +643,35 @@
   "criado_em": "2026-12-21T15:00:39.856571+00:00",
   "com_foto": true,
   "msg_id": 204
+ },
+ "010dcd857377": {
+  "id": "010dcd857377",
+  "link": "https://www.vitoria.es.gov.br/noticia/natal-de-encantos-programacao-cheia-de-luz-alegria-e-emocao-toma-conta-da-capital-58036",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Natal de Encantos: programação cheia de luz, alegria e emoção toma conta da capital",
+  "foto": null,
+  "quando": "2026-12-21T15:20:32.468353+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Prefeitura de Vitória divulga programação completa do Natal de Encantos",
+  "legenda": "A programação natalina em Vitória conta com diversas atrações gratuitas para moradores e turistas.\n\nNesta quarta-feira (23), o Parque Pianista Manolo Cabral, em Barro Vermelho, recebe a chegada do Papai Noel às 18h, seguido pela Praça Regina Frigeri Furno, em Jardim da Penha, às 19h30. O evento inclui oficinas, música da Banda da Guarda e distribuição de guloseimas.\n\nAlém disso, as Vilas de Natal na Praça do Papa, Parque Moscoso e Nilze Mendes funcionam diariamente até 6 de janeiro, exceto nos dias 24 e 31. A Catedral Metropolitana também recebe projeções em 3D com inteligência artificial entre os dias 24 e 27 de dezembro, das 19h às 21h30.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T15:20:32.468353+00:00",
+  "com_foto": false,
+  "msg_id": 205
+ },
+ "9ecbbea1d44d": {
+  "id": "9ecbbea1d44d",
+  "link": "https://www.agazeta.com.br/agora/motociclista-morre-apos-colidir-contra-muro-em-colatina-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Motociclista morre após colidir contra muro em Colatina",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797860888759_template_radar_a_gazeta_2026_12_21t104804.jpg",
+  "quando": "2026-12-21T15:18:23+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Motociclista de 50 anos morre após bater moto contra muro em Colatina",
+  "legenda": "Um motociclista morreu após colidir contra um muro de concreto no Noroeste capixabano.\n\nO acidente aconteceu na noite de domingo (20), no bairro Columbia, em Colatina. A vítima, identificada como Décio Bausen, de 50 anos, não resistiu aos ferimentos e faleceu no local.\n\nA Polícia Científica foi acionada para realizar a perícia e encaminhou o corpo para o Serviço Médico Legal do município. As causas da batida serão investigadas pela Polícia Civil.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T15:20:32.468353+00:00",
+  "com_foto": true,
+  "msg_id": 206
  }
 }
