@@ -1,19 +1,4 @@
 {
- "d80816cd9db9": {
-  "id": "d80816cd9db9",
-  "link": "https://www.agazeta.com.br/es/cotidiano/brigadistas-do-es-vao-reforcar-combate-a-incendios-florestais-na-amazonia-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Brigadistas do ES vão reforçar combate a incêndios florestais na Amazônia",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797792112704_copia_de_novo_template_para_fotos_2026_12_20t153903.jpg",
-  "quando": "2026-12-20T19:08:56+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Brigadistas do ES viajam para ajudar a combater incêndios na Amazônia",
-  "legenda": "Quatro profissionais que atuam em unidades de conservação no Espírito Santo foram enviados neste domingo para reforçar o combate aos incêndios florestais na região amazônica.\n\nA primeira turma conta com três brigadistas do Núcleo Foz do Rio Doce e um da Floresta Nacional de Pacotuba, em Cachoeiro de Itapemirim. Eles viajaram de carro em direção a Santarém, no Pará, levando equipamentos de proteção e materiais de combate ao fogo.\n\nA missão tem previsão de duração inicial de 20 dias, com possibilidade de revezamento de equipes. O Pará tem registrado índices elevados de queimadas, o que levou órgãos ambientais a intensificarem as operações na área.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T19:10:37.197236+00:00",
-  "com_foto": true,
-  "msg_id": 160
- },
  "4de94062a23c": {
   "id": "4de94062a23c",
   "link": "https://www.agazeta.com.br/es/cotidiano/homem-e-encontrado-morto-em-rio-de-conceicao-da-barra-1226",
@@ -883,5 +868,20 @@
   "criado_em": "2026-12-21T19:10:27.497718+00:00",
   "com_foto": true,
   "msg_id": 232
+ },
+ "56c5509c5c66": {
+  "id": "56c5509c5c66",
+  "link": "https://www.folhavitoria.com.br/cotidiano/foi-na-puxada-de-rede-quantidade-de-peixes-impressiona-banhistas-na-praia-de-itapua-assista/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "“Foi na puxada de rede”: quantidade de peixes impressiona banhistas na Praia de Itapuã; assista",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Puxada-de-rede-reune-grande-quantidade-de-peixes-na-Praia-de-Itapua-em-Vila-Velha.jpg",
+  "quando": "2026-12-21T19:18:15+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Pesca artesanal surpreende banhistas na Praia de Itapuã",
+  "legenda": "Uma tradicional pesca artesanal chamou a atenção de quem estava na Praia de Itapuã, em Vila Velha, neste domingo (20).\n\nPescadores realizaram uma puxada de rede e retiraram do mar uma grande quantidade de peixes da espécie xaréu. O momento atraiu curiosos e movimentou a faixa de areia.\n\nA prática exige força coletiva e faz parte da cultura das comunidades pesqueiras do Estado. Quem ajudou a puxar a rede recebeu peixes como forma de agradecimento, enquanto o restante foi colocado à venda.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T19:20:29.985274+00:00",
+  "com_foto": true,
+  "msg_id": 233
  }
 }
