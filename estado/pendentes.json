@@ -1,34 +1,4 @@
 {
- "327dd9c771fe": {
-  "id": "327dd9c771fe",
-  "link": "https://www.agazeta.com.br/agora/motociclista-morre-ao-colidir-com-carreta-na-br-101-em-itapemirim-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Motociclista morre ao colidir com carreta na BR 101, em Itapemirim",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790607498907_2019_10_05_corpo_da_vitima_foi_encaminhado_para_o_servico_medico_legal_sml_de_cachoeiro_de_itapemirim_48040_article.jpg",
-  "quando": "2026-12-20T16:35:49+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Motociclista morre em colisão com carreta na BR 101",
-  "legenda": "Um motociclista morreu após bater em uma carreta na BR 101, em Itapemirim, no Sul do Estado.\n\nO acidente aconteceu na altura do km 400, na noite de sábado.\n\nA vítima não teve a identidade divulgada e o corpo foi encaminhado para o SML de Cachoeiro de Itapemirim.\n\nA Polícia Civil vai investigar as circunstâncias da batida.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T16:40:28.341385+00:00",
-  "com_foto": true,
-  "msg_id": 153
- },
- "552827d50456": {
-  "id": "552827d50456",
-  "link": "https://www.folhavitoria.com.br/cotidiano/evento-em-venda-nova-vai-arrecadar-recursos-para-quatro-hospitais-do-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Evento em Venda Nova vai arrecadar recursos para quatro hospitais do ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Evento-em-prol-de-hospitais.jpg",
-  "quando": "2026-12-20T16:27:44+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Evento beneficente em Venda Nova vai ajudar quatro hospitais do ES",
-  "legenda": "Venda Nova do Imigrante vai sediar um grande evento solidário em 2027 para arrecadar recursos em prol de quatro hospitais capixabas.\n\nA iniciativa começou a ser estruturada neste sábado (19) durante uma reunião em Pindobas, que reuniu lideranças políticas, empresários e diretores hospitalares.\n\nA programação prevista inclui show nacional, festival gastronômico, leilão e sorteio, tendo como base modelos de eventos beneficentes já realizados em outras cidades do Estado.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T16:40:28.341385+00:00",
-  "com_foto": true,
-  "msg_id": 154
- },
  "8ff7479a7907": {
   "id": "8ff7479a7907",
   "link": "https://www.folhavitoria.com.br/politica/lula-anuncia-mais-4-ministros-jack-rocha-se-manifesta-sobre-ministerio-da-igualdade-racial/",
@@ -658,5 +628,20 @@
   "criado_em": "2026-12-21T16:20:31.038666+00:00",
   "com_foto": true,
   "msg_id": 210
+ },
+ "a49c6b87acdd": {
+  "id": "a49c6b87acdd",
+  "link": "https://www.folhavitoria.com.br/economia/agronegocio/de-cada-r-100-que-o-agro-gera-no-es-r-63-vem-de-fora-da-porteira/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "De cada R$ 100 que o agro gera no ES, R$ 63 vêm de fora da porteira",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Agronegocio.jpg",
+  "quando": "2026-12-21T16:31:33+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cadeia fora da porteira responde por 63% do PIB do agro no ES",
+  "legenda": "O agronegócio capixaba movimentou R$ 29,75 bilhões em 2023 e alcançou 14,2% de participação na economia estadual.\n\nDados divulgados nesta segunda-feira mostram que a maior parte dessa riqueza, cerca de 63,20%, veio de atividades externas às propriedades rurais, como indústrias, comércio e transportes.\n\nO estudo aponta ainda que o Estado gerou R$ 9,4 mil por hectare em 2023, superando o índice de Minas Gerais e ficando próximo da média nacional.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T16:40:30.551782+00:00",
+  "com_foto": true,
+  "msg_id": 211
  }
 }
