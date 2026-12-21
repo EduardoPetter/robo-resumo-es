@@ -1,19 +1,4 @@
 {
- "e881e525e3cb": {
-  "id": "e881e525e3cb",
-  "link": "https://www.folhavitoria.com.br/transito/motoristas-levam-mais-de-uma-hora-para-atravessar-a-terceira-ponte-veja-motivo/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Motoristas levam mais de uma hora para atravessar a Terceira Ponte; veja motivo",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/transito-terceira-ponte-.jpg",
-  "quando": "2026-12-20T15:16:30+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Trânsito lento na Terceira Ponte neste domingo",
-  "legenda": "Motoristas que seguem em direção a Vila Velha enfrentam lentidão intensa na Terceira Ponte neste domingo (20).\n\nO motivo é uma intervenção parcial na pista iniciada ainda no sábado (19) pela Ceturb-ES, com previsão de término às 14 horas.\n\nCondutores relatam demora superior a uma hora para completar o trajeto. Como alternativa, a recomendação é utilizar a Segunda Ponte ou a Ponte Florentino Ávidos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-20T15:20:43.499270+00:00",
-  "com_foto": true,
-  "msg_id": 148
- },
  "2e7905b46c42": {
   "id": "2e7905b46c42",
   "link": "https://www.agazeta.com.br/futebol/capixaba-do-mamelodi-sundowns-sofre-lesao-grave-na-cabeca-e-passa-por-cirurgia-1226",
@@ -673,5 +658,20 @@
   "criado_em": "2026-12-21T15:20:32.468353+00:00",
   "com_foto": true,
   "msg_id": 206
+ },
+ "ac4b3c6119fe": {
+  "id": "ac4b3c6119fe",
+  "link": "https://www.folhavitoria.com.br/cultura/eventos/xuxa-em-vitoria-post-misterioso-de-produtora-da-pistas-sobre-possivel-show/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Xuxa em Vitória? Post misterioso de produtora dá pistas sobre possível show",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/xuxa-es.jpg",
+  "quando": "2026-12-21T15:20:10+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Post misterioso indica possível show de Xuxa em Vitória",
+  "legenda": "A nave vai pousar em terras capixabas? \n\nUma publicação misteriosa feita por uma produtora de eventos nesta segunda-feira (21) agitou as redes sociais em Vitória.\n\nA empresa compartilhou a imagem de um X gigante no Parque Pedra da Cebola, na capital, acompanhada de um emoji de nave.\n\nA postagem levantou suspeitas de que a turnê de despedida de Xuxa possa passar pelo Espírito Santo.\n\nApesar dos boatos, a produtora responsável pelos shows da artista ainda não confirmou oficialmente a realização de nenhuma apresentação na região.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-21T15:30:34.220485+00:00",
+  "com_foto": true,
+  "msg_id": 207
  }
 }
