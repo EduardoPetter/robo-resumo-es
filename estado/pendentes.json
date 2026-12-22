@@ -1,19 +1,4 @@
 {
- "256ef7d2b2a6": {
-  "id": "256ef7d2b2a6",
-  "link": "https://www.folhavitoria.com.br/tempo/onda-de-calor-vai-atingir-o-espirito-santo-e-pode-durar-ate-o-ano-novo/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Onda de calor vai atingir o Espírito Santo e pode durar até o Ano Novo",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Praia-da-Costa-6-Foto_-Thiago-Soares_-Folha-Vitoria-.jpg",
-  "quando": "2026-12-21T21:39:11+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Onda de calor atinge o Espírito Santo com previsão até o Ano Novo",
-  "legenda": "O Espírito Santo e outros estados brasileiros vão enfrentar uma intensa onda de calor nos próximos dias.\n\nDe acordo com o Climatempo, o fenômeno começa nesta quarta-feira e a previsão é de que persista pelo menos até o dia 1º de janeiro. As temperaturas poderão ficar de 5°C a 7°C acima da média histórica.\n\nA alta nas temperaturas é provocada pelo fortalecimento de um sistema de alta pressão na atmosfera, que dificulta a formação de nuvens carregadas. Apesar do calor, ainda podem ocorrer pancadas de chuva típicas de verão no período da tarde.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T22:00:38.401227+00:00",
-  "com_foto": true,
-  "msg_id": 261
- },
  "3ad411da8f50": {
   "id": "3ad411da8f50",
   "link": "https://www.folhavitoria.com.br/esportes/vitoria-entrega-plano-atleta-2026-a-83-esportistas-de-21-modalidades/",
@@ -1513,5 +1498,20 @@
   "criado_em": "2026-12-22T21:40:32.446047+00:00",
   "com_foto": true,
   "msg_id": 373
+ },
+ "c2e553693e93": {
+  "id": "c2e553693e93",
+  "link": "https://www.folhavitoria.com.br/transito/acidente-entre-caminhao-e-carro-deixa-feridos-na-br-101-em-fundao/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Acidente entre caminhão e carro deixa feridos na BR-101, em Fundão",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Acidente-caminhao-Foto_-Rede-social_-Reproducao.jpg",
+  "quando": "2026-12-22T21:54:11+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Colisão entre carro e caminhão deixa quatro feridos na BR-101",
+  "legenda": "Uma batida entre um carro e um caminhão deixou quatro feridos na tarde desta terça-feira (22) no quilômetro 228,2 da BR-101, em Fundão.\n\nO acidente aconteceu por volta das 14h50, quando os dois veículos colidiram e o carro acabou atingindo uma árvore à margem da rodovia.\n\nUma pessoa ficou gravemente ferida e outras três sofreram ferimentos leves, sendo socorridas por equipes da concessionária Ecovias Capixaba, do Samu e do Corpo de Bombeiros. A pista foi totalmente liberada para o tráfego às 16h58.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T22:00:42.153685+00:00",
+  "com_foto": true,
+  "msg_id": 374
  }
 }
