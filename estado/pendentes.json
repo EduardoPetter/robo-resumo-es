@@ -1,34 +1,4 @@
 {
- "c0090c836aac": {
-  "id": "c0090c836aac",
-  "link": "https://www.folhavitoria.com.br/policia/homem-e-esfaqueado-em-praca-da-praia-do-sua-em-vitoria/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Homem é esfaqueado em praça da Praia do Suá, em Vitória",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/2-Homem-e-esfaqueado-em-praca-na-Praia-do-Sua-em-Vitoria.jpg",
-  "quando": "2026-12-21T19:08:17+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem é esfaqueado em praça na Praia do Suá",
-  "legenda": "Um homem foi esfaqueado na noite de domingo na Praia do Suá, em Vitória.\n\nA vítima recebeu os primeiros socorros da equipe do Samu ainda no local e foi levada em seguida para o Hospital Estadual de Urgência e Emergência São Lucas.\n\nA Polícia Militar foi acionada, mas ainda não há informações sobre a motivação ou a autoria do crime. O caso agora é investigado pela Polícia Civil.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T19:10:27.497718+00:00",
-  "com_foto": true,
-  "msg_id": 231
- },
- "631be00812c7": {
-  "id": "631be00812c7",
-  "link": "https://www.agazeta.com.br/governo-do-es-garante-ter-recurso-suficiente-para-manter-grandes-obras-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Governo do ES garante ter recurso suficiente para manter grandes obras",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796669691788_midias_jpg_2019_02_08_palacio_anchieta_5995309.jpg",
-  "quando": "2026-12-21T19:04:40+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Governo garante recursos para manter grandes obras no Estado",
-  "legenda": "O governo do Espírito Santo garantiu que o Estado possui recursos suficientes em caixa para manter o andamento de grandes obras de infraestrutura e logística já contratadas.\n\nDurante coletiva realizada nesta segunda-feira no Palácio Anchieta, a gestão estadual destacou que haverá verba disponível para a próxima administração, incluindo previsões orçamentárias e fundos.\n\nEntre os projetos contemplados com investimentos estão intervenções viárias e o projeto Parklog ES, que abrange 12 municípios voltados para o desenvolvimento estratégico e logístico.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T19:10:27.497718+00:00",
-  "com_foto": true,
-  "msg_id": 232
- },
  "56c5509c5c66": {
   "id": "56c5509c5c66",
   "link": "https://www.folhavitoria.com.br/cotidiano/foi-na-puxada-de-rede-quantidade-de-peixes-impressiona-banhistas-na-praia-de-itapua-assista/",
@@ -1573,5 +1543,20 @@
   "criado_em": "2026-12-22T19:00:42.634590+00:00",
   "com_foto": true,
   "msg_id": 347
+ },
+ "eeaa4e888932": {
+  "id": "eeaa4e888932",
+  "link": "https://www.agazeta.com.br/es/cotidiano/video-queda-de-rochas-assusta-moradores-em-distrito-de-pancas-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Vídeo: deslizamento de rochas assusta moradores em distrito de Pancas",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797965700260_template_radar_a_gazeta_2026_12_22t155441.jpg",
+  "quando": "2026-12-22T19:04:21+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Deslizamento de rochas assusta moradores em distrito de Pancas",
+  "legenda": "Moradores do distrito de Lajinha, em Pancas, se assustaram com o desprendimento de blocos de rocha na tarde de segunda-feira (21).\n\nSegundo a Defesa Civil municipal, episódios assim podem acontecer em dias de calor extremo, quando o terreno fica mais instável.\n\nO órgão orienta a população a evitar construções em áreas de risco e a respeitar as faixas de segurança ambiental.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T19:10:32.843365+00:00",
+  "com_foto": true,
+  "msg_id": 348
  }
 }
