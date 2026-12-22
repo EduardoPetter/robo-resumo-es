@@ -1,19 +1,4 @@
 {
- "e218a6e7a49d": {
-  "id": "e218a6e7a49d",
-  "link": "https://www.folhavitoria.com.br/cotidiano/helena-miguel-ou-cecilia-veja-os-nomes-de-bebes-mais-escolhidos-no-es-em-2026/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Helena, Miguel ou Cecília? Veja os nomes de bebês mais escolhidos no ES em 2026",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Bebe-1.jpg",
-  "quando": "2026-12-21T13:54:14+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Helena e Miguel lideram nomes de bebês mais registrados no ES",
-  "legenda": "A escolha dos nomes dos recém-nascidos capixabas no início deste ano já tem preferências definidas.\n\nHelena foi o nome feminino mais registrado no Estado, somando 880 certidões, seguido por Cecília e Aurora. Já entre os meninos, Miguel lidera o ranking estadual com 608 registros, acompanhado por Ravi e Theo nas posições seguintes.\n\nA tendência acompanha o cenário nacional, onde Helena também ocupa a primeira colocação pelo terceiro ano consecutivo. Os números foram levantados pela Associação Nacional dos Registradores de Pessoas Naturais.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T14:00:42.396798+00:00",
-  "com_foto": true,
-  "msg_id": 199
- },
  "ff02e73bd7af": {
   "id": "ff02e73bd7af",
   "link": "https://www.vitoria.es.gov.br/noticia/prefeita-cris-samorini-entrega-nova-quadra-e-espaco-de-convivencia-para-moradores-de-grande-vitoria-58035",
@@ -1363,5 +1348,35 @@
   "criado_em": "2026-12-22T13:50:30.226974+00:00",
   "com_foto": true,
   "msg_id": 300
+ },
+ "fb5ccad968c8": {
+  "id": "fb5ccad968c8",
+  "link": "https://www.agazeta.com.br/es/cotidiano/justica-determina-que-edp-crie-plano-contra-interrupcoes-de-energia-em-viana-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Justiça determina que EDP crie plano contra interrupções de energia em Viana",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790607774164_midias_jpg_2018_01_23_rede_de_energia_5477231.jpg",
+  "quando": "2026-12-22T13:59:13+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Justiça manda EDP apresentar plano contra quedas de luz em Viana",
+  "legenda": "A Justiça determinou que a concessionária EDP apresente um plano para combater as constantes quedas de energia no município de Viana.\n\nA decisão atende a uma Ação Civil Pública movida pela prefeitura após reclamações de moradores e empresários sobre prejuízos causados pelas oscilações na rede elétrica.\n\nAlém de exigir melhorias estruturais e cronogramas de obras, a determinação prevê uma indenização de R$ 1 milhão e multas diárias caso a empresa não cumpra as exigências.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T14:00:42.908293+00:00",
+  "com_foto": true,
+  "msg_id": 304
+ },
+ "77dbc1373e32": {
+  "id": "77dbc1373e32",
+  "link": "https://www.agazeta.com.br/agora/operacao-da-pm-apreende-18-kg-de-crack-em-cachoeiro-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Operação da PM apreende 18 kg de crack em Cachoeiro",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797945710091_template_radar_a_gazeta_2026_12_22t101347.jpg",
+  "quando": "2026-12-22T13:50:26+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Operação da Polícia Militar apreende 18 kg de crack em Cachoeiro",
+  "legenda": "Uma operação da Polícia Militar resultou na apreensão de cerca de 18 kg de crack no bairro Alto União, em Cachoeiro de Itapemirim, na noite de segunda-feira (21).\n\nA ação teve como objetivo desarticular um local utilizado como central de armazenamento e distribuição de entorpecentes na região.\n\nAlém dos entorpecentes, os policiais apreenderam armas, munições, dinheiro e materiais associados ao tráfico. Duas pessoas foram detidas e encaminhadas para a delegacia do município.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T14:00:42.908293+00:00",
+  "com_foto": true,
+  "msg_id": 305
  }
 }
