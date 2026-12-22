@@ -1,34 +1,4 @@
 {
- "c2650ca292d7": {
-  "id": "c2650ca292d7",
-  "link": "https://www.vitoria.es.gov.br/noticia/festa-das-familias-reune-moradores-e-fortalece-vinculos-no-cras-jucutuquara-58041",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Festa das Famílias reúne moradores e fortalece vínculos no Cras Jucutuquara",
-  "foto": null,
-  "quando": "2026-12-21T18:30:34.805797+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cras Jucutuquara promove Festa das Famílias para celebrar o ano",
-  "legenda": "Moradores atendidos pelo Cras Jucutuquara participaram de uma festa de encerramento nesta quinta e sexta-feira.\n\nA programação especial contou com retrospectiva em vídeo, dinâmica reflexiva e almoço comunitário preparado pela equipe da unidade.\n\nO encontro teve como objetivo celebrar o ano e fortalecer os laços entre os moradores e os profissionais da assistência social.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T18:30:34.805797+00:00",
-  "com_foto": false,
-  "msg_id": 223
- },
- "d12c8b49d60a": {
-  "id": "d12c8b49d60a",
-  "link": "https://www.folhavitoria.com.br/trabalho/procurando-emprego-sines-da-grande-vitoria-tem-2-731-vagas-nesta-semana/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Procurando emprego? Sines da Grande Vitória têm 2.731 vagas nesta semana",
-  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2026/02/Carteira-de-trabalho-digital-1.jpg",
-  "quando": "2026-12-21T18:19:34+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Sines da Grande Vitória oferecem mais de 2700 vagas de emprego",
-  "legenda": "Quem está em busca de uma oportunidade no mercado de trabalho tem boas opções disponíveis na Grande Vitória nesta semana.\n\nOs postos do Sine contabilizam 2.731 vagas abertas, com oportunidades para diversos níveis de escolaridade e funções variadas, incluindo 176 vagas reservadas para pessoas com deficiência.\n\nA Serra lidera o ranking com o maior número de postos de trabalho, seguida por Cariacica, Vila Velha e Vitória. Os interessados devem procurar as unidades para mais informações sobre os requisitos e cadastro.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T18:30:34.805797+00:00",
-  "com_foto": true,
-  "msg_id": 224
- },
  "e09d3ab118e5": {
   "id": "e09d3ab118e5",
   "link": "https://www.es.gov.br/capixaba-denis-jr-vence-tailandes-e-conquista-segunda-vitoria-consecutiva-na-one-championship",
@@ -1588,5 +1558,20 @@
   "criado_em": "2026-12-22T18:10:32.224683+00:00",
   "com_foto": true,
   "msg_id": 340
+ },
+ "1af4e57c3f7e": {
+  "id": "1af4e57c3f7e",
+  "link": "https://www.agazeta.com.br/es/cotidiano/robo-humanoide-passeia-por-ruas-de-vitoria-e-viraliza-na-web-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Robô humanoide passeia por ruas de Vitória e viraliza na web",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797962580669_design_sem_nome_29.png",
+  "quando": "2026-12-22T18:26:36+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Robô humanoide chama atenção e viraliza em ruas de Vitória",
+  "legenda": "Cenas inusitadas chamaram a atenção de quem passava pelas ruas de Jardim Camburi, na Capital, nos últimos dias.\n\nUm robô humanoide foi visto caminhando pelo bairro e rapidamente viralizou nas redes sociais após ser filmado por uma empresária.\n\nA máquina, batizada de Josué, pertence a uma empresa capixaba de tecnologia para eventos e estava realizando um teste de autonomia de bateria na ocasião.\n\nApesar de causar surpresa e até receio em alguns pedestres devido à semelhança com filmes de ficção científica, a aparição foi uma oportunidade para que moradores tirassem fotos e interagissem com o equipamento.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T18:30:41.082035+00:00",
+  "com_foto": true,
+  "msg_id": 341
  }
 }
