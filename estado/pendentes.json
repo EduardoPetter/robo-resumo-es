@@ -1,19 +1,4 @@
 {
- "3e5842a40e73": {
-  "id": "3e5842a40e73",
-  "link": "https://www.agazeta.com.br/es/politica/confira-destino-de-r-435-milhoes-em-emendas-parlamentares-no-es-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Confira destino de R$ 435 milhões em emendas parlamentares no ES",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796669648241_midias_jpg_2019_06_22_assembleia_6200531.jpg",
-  "quando": "2026-12-21T12:05:06+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Assembleia define destino de R$ 435 milhões em emendas no ES",
-  "legenda": "O Orçamento do Espírito Santo para 2027 vai destinar R$ 435 milhões para emendas parlamentares, com cada deputado tendo uma média de R$ 14,5 milhões para distribuir.\n\nO texto foi aprovado na última quinta-feira (17) pela Assembleia Legislativa. Pela primeira vez, a execução das emendas individuais dos parlamentares é obrigatória.\n\nQuase metade de todo o recurso será aplicada na saúde capixaba. A maior emenda individual, no valor de R$ 7,2 milhões, foi destinada pelo deputado Denninho Silva para a atenção básica de Cariacica.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T12:10:33.709548+00:00",
-  "com_foto": true,
-  "msg_id": 189
- },
  "7ed028fdec7a": {
   "id": "7ed028fdec7a",
   "link": "https://www.folhavitoria.com.br/tempo/verao-comeca-nesta-segunda-com-previsao-de-mais-calor-e-chuva-no-es/",
@@ -1288,5 +1273,20 @@
   "criado_em": "2026-12-22T11:30:37.969724+00:00",
   "com_foto": true,
   "msg_id": 288
+ },
+ "ef1ef70a9606": {
+  "id": "ef1ef70a9606",
+  "link": "https://www.folhavitoria.com.br/cotidiano/correr-ou-andar-na-chuva-estudantes-do-es-testam-duvida-que-atravessa-geracoes/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Correr ou andar na chuva? Estudantes do ES testam dúvida que atravessa gerações",
+  "foto": "https://geo.dailymotion.com/player.html?video=xc6eeoi",
+  "quando": "2026-12-22T11:57:11+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Estudantes do Ifes testam se correr na chuva molha menos",
+  "legenda": "Correr na chuva realmente deixa a pessoa menos molhada? Alunos do Ifes resolveram testar essa dúvida clássica e chegaram a uma conclusão.\n\nPara o experimento, os estudantes usaram moletons e mediram o peso das peças antes e depois de dar uma volta em um gramado sob diferentes intensidades de chuva.\n\nO resultado mostrou que as roupas de quem caminhou ficaram mais pesadas em todas as situações testadas, seja com chuva fina, moderada ou forte.\n\nA explicação está no tempo de exposição aos pingos, já que passar menos tempo debaixo d'água reduz a absorção de umidade pelas vestimentas.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T12:20:32.365496+00:00",
+  "com_foto": true,
+  "msg_id": 289
  }
 }
