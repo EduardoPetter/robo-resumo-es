@@ -1,19 +1,4 @@
 {
- "4dc0951c40ed": {
-  "id": "4dc0951c40ed",
-  "link": "https://www.agazeta.com.br/es/economia/medsenior-nega-que-esteja-a-venda-e-anuncia-planos-de-expansao-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "MedSênior nega que esteja à venda e anuncia planos de expansão",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1774902429353_2021_04_15_a_medsenior_operadora_de_saude_exclusiva_da_terceira_idade_ira_abrir_um_pronto_socorro_em_belo_horizonte_minas_gerais_474222_article.jpeg",
-  "quando": "2026-12-21T21:10:23+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "MedSênior nega venda e anuncia novos investimentos",
-  "legenda": "A operadora de planos de saúde MedSênior voltou a negar, nesta segunda-feira (21), que esteja à venda.\n\nEm nota oficial, a empresa afirmou que o empresário Maely Coelho segue como o principal acionista e reforçou que o foco é o crescimento a longo prazo.\n\nA manifestação ocorre após rumores do mercado financeiro apontarem uma suposta busca por compradores. Para os próximos anos, a companhia planeja ampliar sua atuação em outros estados e investir em sua estrutura.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T21:13:35.729258+00:00",
-  "com_foto": true,
-  "msg_id": 256
- },
  "e2a1c056969a": {
   "id": "e2a1c056969a",
   "link": "https://www.vitoria.es.gov.br/noticia/encontro-no-cras-itarare-celebra-historias-de-superacao-e-afeto-entre-geracoes-58045",
@@ -1513,5 +1498,35 @@
   "criado_em": "2026-12-22T21:00:38.988861+00:00",
   "com_foto": true,
   "msg_id": 368
+ },
+ "06ebf1414765": {
+  "id": "06ebf1414765",
+  "link": "https://www.folhavitoria.com.br/policia/ataques-e-mortes-o-que-esta-acontecendo-na-regiao-de-nova-almeida/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Ataques e mortes: o que está acontecendo na região de Nova Almeida?",
+  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2025/02/Design-sem-nome-83.jpg",
+  "quando": "2026-12-22T21:08:35+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Nova Almeida registra onda de violência e confronto com a PM",
+  "legenda": "A região de Nova Almeida, na Serra, vive dias de tensão após uma série de homicídios e episódios de violência armada registrados desde o final de novembro.\n\nNa noite de última segunda-feira, um suspeito atirou contra policiais militares durante uma abordagem em Parque das Gaivotas e conseguiu escapar pulando muros de residências.\n\nA onda de violência, motivada por disputas entre facções rivais pelo controle do tráfico de drogas, também afetou o transporte público, com alteração temporária nos itinerários dos ônibus do Transcol.\n\nA Polícia Civil segue investigando os quatro assassinatos ocorridos na região nas últimas semanas para identificar e prender os envolvidos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T21:20:30.506570+00:00",
+  "com_foto": true,
+  "msg_id": 369
+ },
+ "70a6377c621d": {
+  "id": "70a6377c621d",
+  "link": "https://www.folhavitoria.com.br/politica/advogado-sera-o-secretario-de-governo-de-pazolini-veja-quem-e/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Advogado será o secretário de Governo de Pazolini; veja quem é",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Lorenzo-Pazolini-e-Rafael-Teixeira-de-Freitas.jpg",
+  "quando": "2026-12-22T21:00:37+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Novo secretário de Governo do ES é anunciado por Lorenzo Pazolini",
+  "legenda": "O advogado e professor Rafael Teixeira de Freitas vai comandar a Secretaria de Estado do Governo a partir de janeiro de 2027.\n\nA nomeação foi divulgada nesta terça-feira pelo governador eleito Lorenzo Pazolini.\n\nA pasta é responsável pela articulação política, diálogo institucional e integração entre os poderes do Executivo estadual.\n\nRafael é mestre em Direito, possui passagens por procuradorias legislativas e atua em comissões da OAB-ES.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T21:20:30.506570+00:00",
+  "com_foto": true,
+  "msg_id": 370
  }
 }
