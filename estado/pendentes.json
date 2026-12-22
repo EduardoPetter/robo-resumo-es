@@ -1,34 +1,4 @@
 {
- "11fee1fefde1": {
-  "id": "11fee1fefde1",
-  "link": "https://www.agazeta.com.br/agora/transito-na-avenida-eldes-scherrer-na-serra-tera-bloqueios-ate-terca-22-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Trânsito na Avenida Eldes Scherrer, na Serra, terá bloqueios até terça (22)",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1776860247185_dji_0068.jpg",
-  "quando": "2026-12-21T17:18:19+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Avenida Eldes Scherrer tem interdições no trânsito até terça",
-  "legenda": "Motoristas que passam pelo bairro Laranjeiras devem redobrar a atenção nesta semana.\n\nA Avenida Eldes Scherrer de Souza registra interdições parciais e possíveis bloqueios totais até terça-feira (22). Os trabalhos são realizados pela EDP para a instalação de postes no cruzamento com a Avenida Norte Sul.\n\nA prefeitura alerta que o serviço também pode afetar o funcionamento dos semáforos da região devido ao desligamento de energia programado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T17:20:29.954022+00:00",
-  "com_foto": true,
-  "msg_id": 215
- },
- "fe4ac573c237": {
-  "id": "fe4ac573c237",
-  "link": "https://www.folhavitoria.com.br/economia/governador-diz-que-recursos-para-o-parklog-estao-garantidos-e-defende-continuidade/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Governador diz que recursos para o Parklog estão garantidos e defende continuidade",
-  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2026/01/Vista-dos-portos-em-Aracruz.jpg",
-  "quando": "2026-12-21T17:11:28+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Governo garante recursos para obras de infraestrutura do Parklog",
-  "legenda": "O governo estadual garantiu que os recursos financeiros para a continuidade das obras do projeto Parklog estão assegurados.\n\nA declaração foi feita pelo governador Ricardo Ferraço, que destacou a existência de R$ 2,54 bilhões disponíveis para financiamentos de intervenções rodoviárias em todo o Estado.\n\nO projeto do Parklog visa integrar corredores de desenvolvimento econômico, beneficiando doze municípios capixabas e impulsionando a chegada de grandes empresas, como a montadora GWM em Aracruz.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T17:20:29.954022+00:00",
-  "com_foto": true,
-  "msg_id": 216
- },
  "79bd263edc04": {
   "id": "79bd263edc04",
   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/21/irmao-de-jovem-que-confessou-assassinato-de-padre-no-es-tem-prisao-decretada-pela-justica.ghtml",
@@ -1558,5 +1528,20 @@
   "criado_em": "2026-12-22T17:13:56.281346+00:00",
   "com_foto": true,
   "msg_id": 330
+ },
+ "4f92b7c33a9b": {
+  "id": "4f92b7c33a9b",
+  "link": "https://www.folhavitoria.com.br/cotidiano/idoso-morre-afogado-em-represa-na-zona-rural-de-rio-bananal/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Idoso morre afogado em represa na zona rural de Rio Bananal",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Foto_Panoramica_drone_Municipio_Rio_Bananal_ES_Brasil.jpg",
+  "quando": "2026-12-22T17:16:29+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Idoso de 62 anos morre afogado em represa na zona rural de Rio Bananal",
+  "legenda": "Um idoso de 62 anos morreu após se afogar em uma represa na zona rural de Rio Bananal, no Norte capixaba.\n\nA ocorrência foi registrada na tarde desta segunda-feira na localidade de Córrego Farroupilha. A Polícia Militar foi acionada pelo neto da vítima.\n\nO corpo foi encaminhado para a Seção Regional de Medicina Legal em Linhares para passar por exames antes da liberação.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T17:20:31.542175+00:00",
+  "com_foto": true,
+  "msg_id": 331
  }
 }
