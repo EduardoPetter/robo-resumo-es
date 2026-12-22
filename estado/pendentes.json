@@ -1,19 +1,4 @@
 {
- "7e06e82b957b": {
-  "id": "7e06e82b957b",
-  "link": "https://www.agazeta.com.br/agora/casa-de-policial-militar-e-alvo-de-tiros-em-linhares-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Casa de policial militar é alvo de tiros em Linhares",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797866663820_template_radar_a_gazeta_2026_12_21t122415.jpg",
-  "quando": "2026-12-21T16:13:19+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Casa de policial militar é alvo de tiros em Linhares",
-  "legenda": "A casa de um policial militar foi alvo de disparos durante a madrugada de domingo (20), no bairro Novo Horizonte, em Linhares.\n\nDe acordo com a corporação, a esposa do agente estava no imóvel e ouviu os tiros. Imagens de segurança registraram um veículo branco passando pelo local no momento da ação.\n\nBuscas foram realizadas na região, mas nenhum suspeito foi localizado até o momento. A Polícia Civil informou que o caso será investigado pela Delegacia Especializada de Infrações Penais e Outras (Dipo) do município.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T16:20:31.038666+00:00",
-  "com_foto": true,
-  "msg_id": 210
- },
  "a49c6b87acdd": {
   "id": "a49c6b87acdd",
   "link": "https://www.folhavitoria.com.br/economia/agronegocio/de-cada-r-100-que-o-agro-gera-no-es-r-63-vem-de-fora-da-porteira/",
@@ -1498,5 +1483,20 @@
   "criado_em": "2026-12-22T16:10:32.915771+00:00",
   "com_foto": true,
   "msg_id": 322
+ },
+ "d3679f577494": {
+  "id": "d3679f577494",
+  "link": "https://www.es.gov.br/governador-ricardo-ferraco-apresenta-programa-estado-presente-ao-futuro-ministro-da-seguranca-publica",
+  "veiculo": "Governo do ES",
+  "titulo_original": "Governador Ricardo Ferraço apresenta Programa Estado Presente ao futuro ministro da Segurança Pública",
+  "foto": null,
+  "quando": "2026-12-22T16:20:31.140805+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Estado Presente é apresentado ao futuro ministro da Segurança",
+  "legenda": "O modelo de segurança pública do Espírito Santo foi destaque em uma reunião oficial nesta semana.\n\nO governador Ricardo Ferraço apresentou o Programa Estado Presente em Defesa da Vida ao vice-presidente Geraldo Alckmin, cotado para assumir o Ministério da Segurança Pública em janeiro.\n\nO encontro ocorreu nesta terça-feira (22), em Brasília, e contou com a participação do senador eleito Renato Casagrande e do secretário Álvaro Duboc.\n\nDurante a apresentação, o governo estadual destacou a queda nos índices de violência letal e defendeu que a estratégia capixaba sirva de exemplo para todo o país.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T16:20:31.140805+00:00",
+  "com_foto": true,
+  "msg_id": 323
  }
 }
