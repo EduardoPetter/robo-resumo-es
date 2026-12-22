@@ -1,19 +1,4 @@
 {
- "e2a1c056969a": {
-  "id": "e2a1c056969a",
-  "link": "https://www.vitoria.es.gov.br/noticia/encontro-no-cras-itarare-celebra-historias-de-superacao-e-afeto-entre-geracoes-58045",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Encontro no Cras Itararé celebra histórias de superação e afeto entre gerações",
-  "foto": null,
-  "quando": "2026-12-21T21:30:34.529300+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cras Itararé promove encontro intergeracional de famílias em Vitória",
-  "legenda": "O Cras Itararé, em Vitória, promoveu um encontro especial para celebrar histórias de superação, afeto e troca de experiências entre diferentes gerações.\n\nA iniciativa reuniu o Serviço de Proteção e Atendimento Integral à Família e o Serviço de Convivência e Fortalecimento de Vínculos de Engenharia.\n\nParticipantes destacaram que as atividades oferecem apoio em momentos difíceis, além de promover passeios, oficinas e novas oportunidades de lazer na capital.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T21:30:34.529300+00:00",
-  "com_foto": false,
-  "msg_id": 257
- },
  "26731a9aa263": {
   "id": "26731a9aa263",
   "link": "https://www.agazeta.com.br/es/cotidiano/casos-de-mpox-mais-que-dobram-no-es-desde-outubro-1226",
@@ -1528,5 +1513,20 @@
   "criado_em": "2026-12-22T21:20:30.506570+00:00",
   "com_foto": true,
   "msg_id": 370
+ },
+ "4aab13a24902": {
+  "id": "4aab13a24902",
+  "link": "https://www.folhavitoria.com.br/policia/operacao-prende-idoso-de-85-anos-condenado-por-crime-sexual-cometido-ha-29-anos-no-es/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Operação prende idoso de 85 anos condenado por crime sexual cometido há 29 anos no ES",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Operacao-prende-60-por-crimes-sexuais-em-8-estados-idoso-de-85-anos-e-condenado-por-crime-de-1997.jpg",
+  "quando": "2026-12-22T21:26:17+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Operação prende 60 foragidos por crimes sexuais no Estado e fora dele",
+  "legenda": "Sessenta pessoas procuradas pela Justiça do Espírito Santo por crimes sexuais foram capturadas em uma operação policial recente.\n\nAs prisões ocorreram tanto no território capixaba quanto em outros sete estados do país, incluindo um idoso de 85 anos que estava foragido havia décadas.\n\nA ação foi coordenada pela Secretaria de Estado da Segurança Pública e envolveu a análise de centenas de mandados de prisão.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T21:30:36.247211+00:00",
+  "com_foto": true,
+  "msg_id": 371
  }
 }
