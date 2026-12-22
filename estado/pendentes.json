@@ -1,34 +1,4 @@
 {
- "13efd8b3dc2e": {
-  "id": "13efd8b3dc2e",
-  "link": "https://www.folhavitoria.com.br/policia/segundo-suspeito-de-matar-padre-em-guarapari-tem-prisao-decretada-investigados-sao-irmaos/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Segundo suspeito de matar padre em Guarapari tem prisão decretada; investigados são irmãos",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/padre-paulo-regis-suspeito-romulo-teixeira.jpg",
-  "quando": "2026-12-21T13:27:48+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Justiça decreta prisão de segundo suspeito de matar padre em Guarapari",
-  "legenda": "A Justiça decretou a prisão temporária de um segundo suspeito de envolvimento na morte do padre Paulo Régis Silvestre, em Guarapari.\n\nO homem com mandado expedido é irmão de Rômulo Teixeira Pinto, de 26 anos, que já se encontra preso após confessar o assassinato do religioso a pauladas e apontar onde o corpo foi enterrado.\n\nDurante buscas na residência dos suspeitos, a polícia apreendeu roupas e uma enxada para análise pericial. O caso segue sob investigação da Polícia Civil.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T13:40:30.866532+00:00",
-  "com_foto": true,
-  "msg_id": 197
- },
- "386693216bea": {
-  "id": "386693216bea",
-  "link": "https://www.folhavitoria.com.br/esportes/flamengo-com-forca-maxima-no-kleber-andrade-entenda-regra-do-campeonato-carioca/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Flamengo com força máxima no Kleber Andrade? Entenda regra do Campeonato Carioca",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Flamengo-x-AthleticoPR_Kleber-Andrade.jpg",
-  "quando": "2026-12-21T13:26:33+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Flamengo jogará no Kleber Andrade em janeiro pelo Carioca",
-  "legenda": "O Flamengo já tem data confirmada para retornar ao Espírito Santo no início do próximo ano.\n\nA equipe carioca vai enfrentar o Americano no estádio Kleber Andrade, em Cariacica, no dia 20 de janeiro de 2027, pela terceira rodada do Campeonato Carioca.\n\nO regulamento da competição obriga os clubes a escalarem o time principal a partir da terceira rodada, sob pena de perda da cota mínima de transmissão.\n\nA venda de ingressos ainda não foi iniciada, mas a empresa organizadora abriu um pré-cadastro online para o público interessado.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T13:40:30.866532+00:00",
-  "com_foto": true,
-  "msg_id": 198
- },
  "e218a6e7a49d": {
   "id": "e218a6e7a49d",
   "link": "https://www.folhavitoria.com.br/cotidiano/helena-miguel-ou-cecilia-veja-os-nomes-de-bebes-mais-escolhidos-no-es-em-2026/",
@@ -1348,5 +1318,35 @@
   "criado_em": "2026-12-22T13:30:38.133526+00:00",
   "com_foto": true,
   "msg_id": 297
+ },
+ "6e55e99c8157": {
+  "id": "6e55e99c8157",
+  "link": "https://www.es.gov.br/espirito-santo-encerra-2026-com-contas-equilibradas-r-7-bilhoes-em-caixa-e-recorde-em-investimentos",
+  "veiculo": "Governo do ES",
+  "titulo_original": "Espírito Santo encerra 2026 com contas equilibradas, R$ 7 bilhões em caixa e recorde em investimentos",
+  "foto": null,
+  "quando": "2026-12-22T13:40:31.568806+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "ES fecha 2026 com contas equilibradas e R$ 7 bilhões em caixa",
+  "legenda": "O Espírito Santo encerra o ano de 2026 com resultados expressivos na gestão fiscal, marcados pelo equilíbrio das contas públicas e investimentos recordes.\n\nApresentado pelo governador Ricardo Ferraço nesta segunda-feira (21), o balanço aponta a previsão de fechar o ano com R$ 7 bilhões em caixa, além de manter o menor endividamento líquido entre os estados brasileiros.\n\nO Estado também acumulou nota A na Capacidade de Pagamento por 15 anos consecutivos e conta com um Fundo Soberano de R$ 3,1 bilhões, reforçando a segurança financeira para os próximos anos.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T13:40:31.568806+00:00",
+  "com_foto": true,
+  "msg_id": 298
+ },
+ "b7886bd5cd6a": {
+  "id": "b7886bd5cd6a",
+  "link": "https://www.agazeta.com.br/es/politica/educacao-saude-e-seguranca-sao-os-desafios-do-es-para-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "ES avança em capital humano, mas cai em saúde e infraestrutura, aponta estudo",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1781024102473_dsc03786.jpg",
+  "quando": "2026-12-22T13:32:38+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Estudo aponta avanço em capital humano e queda na saúde do ES",
+  "legenda": "O Espírito Santo ocupa a nona posição no ranking nacional Desafios da Gestão Estadual 2027, elaborado pela Macroplan.\n\nO estudo avaliou 32 indicadores divididos em dez dimensões da gestão pública. O Estado se destacou positivamente em capital humano, ficando na segunda colocação no país, e em sustentabilidade, na quarta.\n\nPor outro lado, houve queda em setores essenciais ao longo de dez anos. Na saúde, o Estado recuou da quinta para a 15ª posição, enquanto na infraestrutura caiu para a décima colocação e na educação ficou em oitavo.\n\nO diretor-geral do Instituto Jones dos Santos Neves, Antônio Rocha, pontuou que alguns dados da pesquisa estão defasados e ressaltou que o governo estadual tem mantido volumes recordes de investimentos em diversas áreas.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T13:40:31.568806+00:00",
+  "com_foto": true,
+  "msg_id": 299
  }
 }
