@@ -1,19 +1,4 @@
 {
- "911944c898aa": {
-  "id": "911944c898aa",
-  "link": "https://www.es.gov.br/vacinacao-contra-brucelose-vai-ate-31-de-dezembro",
-  "veiculo": "Governo do ES",
-  "titulo_original": "Vacinação contra brucelose vai até 31 de dezembro",
-  "foto": null,
-  "quando": "2026-12-21T15:00:39.856571+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Prazo para vacinação contra brucelose em bovinos termina em dezembro",
-  "legenda": "O prazo para vacinar bezerras bovinas e bubalinas contra a brucelose no Espírito Santo segue aberto até o final de dezembro.\n\nA imunização é obrigatória para fêmeas com idade entre 3 e 8 meses e deve ser aplicada exclusivamente por médicos-veterinários cadastrados no Idaf ou por profissionais autorizados.\n\nApós a aplicação da dose única, o produtor precisa comprovar a vacinação no sistema oficial até o dia 10 de janeiro de 2027.\n\nQuem perder o prazo ou deixar de comprovar a imunização poderá sofrer penalidades, incluindo multas e o bloqueio na emissão da Guia de Trânsito Animal para o transporte do rebanho.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-21T15:00:39.856571+00:00",
-  "com_foto": true,
-  "msg_id": 204
- },
  "010dcd857377": {
   "id": "010dcd857377",
   "link": "https://www.vitoria.es.gov.br/noticia/natal-de-encantos-programacao-cheia-de-luz-alegria-e-emocao-toma-conta-da-capital-58036",
@@ -1438,5 +1423,20 @@
   "criado_em": "2026-12-22T14:50:30.311026+00:00",
   "com_foto": true,
   "msg_id": 313
+ },
+ "471a6a8df074": {
+  "id": "471a6a8df074",
+  "link": "https://www.vitoria.es.gov.br/noticia/noite-na-vila-natalina-garante-diversao-e-afeto-para-criancas-do-centro-de-vivencia-2-58047",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Noite na Vila Natalina garante diversão e afeto para crianças do Centro de Vivência 2",
+  "foto": null,
+  "quando": "2026-12-22T15:00:42.852711+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Crianças acolhidas em Vitória visitam a Vila Natalina",
+  "legenda": "Crianças acolhidas pelo Centro de Vivência 2, em Vitória, tiveram uma noite de lazer na Vila Natalina na última sexta-feira (18).\n\nAcompanhados por educadores sociais, os pequenos brincaram em atrações como carrossel, roda-gigante e pista de patinação, além de participarem de um lanche coletivo.\n\nSegundo a Prefeitura de Vitória, a iniciativa busca ampliar o repertório cultural dos acolhidos, criar memórias positivas e garantir o direito ao lazer e à convivência na cidade.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-22T15:00:42.852711+00:00",
+  "com_foto": false,
+  "msg_id": 314
  }
 }
