@@ -1,34 +1,4 @@
 {
- "25bdb3966467": {
-  "id": "25bdb3966467",
-  "link": "https://www.vitoria.es.gov.br/noticia/natal-de-encantos-musica-e-encanto-marcam-fim-de-semana-da-vila-natalina-na-praca-do-papa-58040",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Natal de Encantos: música e encanto marcam fim de semana da Vila natalina na Praça do Papa",
-  "foto": null,
-  "quando": "2026-12-22T15:30:37.907481+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Praça do Papa recebe shows gratuitos no último fim de semana da Vila de Natal",
-  "legenda": "A Vila de Natal montada na Praça do Papa, na Enseada do Suá, em Vitória, se prepara para receber os seus últimos dias de programação cultural com apresentações musicais gratuitas.\n\nEntre sexta-feira (25) e domingo (27), sempre às 20 horas, o espaço recebe três grandes shows para embalar o público com repertórios festivos, clássicos da MPB e arranjos instrumentais variados.\n\nA agenda começa na noite de Natal (25) com o Ensemble Sonatha. No sábado (26), é a vez da Orquestra Jovem Capixaba subir ao palco com participações especiais, e o encerramento, no domingo (27), fica por conta da Orquestra Cordas & Acordes.\n\nAs apresentações acontecem em meio à decoração temática e iluminada, oferecendo uma última oportunidade para moradores e visitantes aproveitarem o espaço de convivência e celebração na capital.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T15:30:37.907481+00:00",
-  "com_foto": false,
-  "msg_id": 318
- },
- "2f223dd3daf1": {
-  "id": "2f223dd3daf1",
-  "link": "https://www.agazeta.com.br/clima/natal-de-fornalha-onda-de-calor-chega-ao-es-e-deve-durar-ate-o-ano-novo-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Natal de fornalha: onda de calor chega ao ES e deve durar até o Ano-Novo",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790610753346_midias_jpg_2018_12_16_cda151218gz1409_5921130.jpg",
-  "quando": "2026-12-22T14:59:04+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Onda de calor atinge o ES e deve durar até o Ano-Novo",
-  "legenda": "Uma forte onda de calor vai marcar o fim de ano dos capixabas.\n\nA partir desta quarta-feira (23), as temperaturas devem ficar até 7ºC acima da média no Espírito Santo.\n\nO fenômeno é provocado por um sistema de alta pressão que atua como uma tampa na atmosfera, dificultando a formação de nuvens e garantindo mais horas de sol.\n\nA previsão da Climatempo indica que o calor intenso deve persistir até o dia 1º de janeiro.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T15:30:37.907481+00:00",
-  "com_foto": true,
-  "msg_id": 319
- },
  "729f18765b43": {
   "id": "729f18765b43",
   "link": "https://www.agazeta.com.br/es/cotidiano/moradores-acionam-mpes-e-mpf-contra-obras-em-area-verde-do-aeroporto-de-vitoria-1226",
@@ -1558,5 +1528,35 @@
   "criado_em": "2026-12-23T15:30:34.213839+00:00",
   "com_foto": true,
   "msg_id": 433
+ },
+ "7e0175dee04c": {
+  "id": "7e0175dee04c",
+  "link": "https://www.agazeta.com.br/mais-esportes/sem-eventos-no-es-em-2026-jungle-fight-pode-voltar-ao-estado-em-marco-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Sem eventos no ES em 2026, Jungle Fight pode voltar ao estado em março",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798039955243_img_7910_1.jpg",
+  "quando": "2026-12-23T15:33:46+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Jungle Fight pode voltar ao Espírito Santo em 2027",
+  "legenda": "O Espírito Santo pode voltar a receber o Jungle Fight, maior evento de MMA da América Latina, entre março e abril de 2027.\n\nA promessa foi feita por Wallid Ismail, presidente da organização, em entrevista ao site A Gazeta. O dirigente assumiu a culpa pela ausência de eventos no território capixaba em 2026, citando falhas na agenda.\n\nPara viabilizar o retorno, Ismail pretende iniciar conversas com a gestão estadual após a posse do novo governador, Lorenzo Pazolini, e a definição do secretário de Esportes.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T15:40:49.557907+00:00",
+  "com_foto": true,
+  "msg_id": 434
+ },
+ "744ea1bfedbd": {
+  "id": "744ea1bfedbd",
+  "link": "https://www.agazeta.com.br/es/policia/adolescente-e-flagrado-com-submetralhadora-em-cachoeiro-de-itapemirim-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Adolescente é flagrado com submetralhadora em Cachoeiro de Itapemirim",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798038577510_whatsapp_image_2026_12_23_at_07.jpeg",
+  "quando": "2026-12-23T15:30:56+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Adolescente apreendido com submetralhadora em Cachoeiro",
+  "legenda": "Um jovem de 16 anos foi apreendido pela Polícia Militar na noite de última terça-feira (22), no bairro Recanto, em Cachoeiro de Itapemirim.\n\nCom ele, os agentes encontraram uma submetralhadora calibre .380 municiada. Na mesma operação, a polícia recuperou uma motocicleta com restrição de furto e apreendeu dez celulares.\n\nO suspeito foi levado para a Delegacia Regional do município, onde assinou um Boletim de Ocorrência Circunstanciado por atos infracionais análogos a receptação e porte ilegal de arma. Após a apresentação de um responsável, ele foi liberado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T15:40:49.557907+00:00",
+  "com_foto": true,
+  "msg_id": 435
  }
 }
