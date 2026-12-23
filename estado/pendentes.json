@@ -1,19 +1,4 @@
 {
- "af853b29507d": {
-  "id": "af853b29507d",
-  "link": "https://www.agazeta.com.br/es/cotidiano/grande-vitoria-tem-o-2-pior-tempo-de-deslocamento-de-onibus-do-pais-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Grande Vitória tem o 2º pior tempo de deslocamento de ônibus do país",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796825553680_dsc_6993.jpg",
-  "quando": "2026-12-22T20:13:16+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Grande Vitória tem o segundo pior tempo de viagem de ônibus do país",
-  "legenda": "Andar de ônibus na Grande Vitória exige paciência e muito tempo de viagem.\n\nUm estudo nacional divulgado recentemente revelou que a região metropolitana registra a segunda pior média de tempo de deslocamento em transporte coletivo no país, com 90,32 minutos por trajeto.\n\nO levantamento, realizado pelo Ministério das Cidades em parceria com o BNDES com base em dados de 2024, aponta que o fluxo intenso de trabalhadores em direção à Capital e os gargalos nos corredores viários influenciam diretamente nesse índice.\n\nMesmo com projeções de melhoria para as próximas décadas e investimentos estaduais em andamento, como o Expresso GV e novos modais, a região deve permanecer na mesma posição no ranking nacional.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T20:20:32.146371+00:00",
-  "com_foto": true,
-  "msg_id": 361
- },
  "cab587c686a2": {
   "id": "cab587c686a2",
   "link": "https://www.vitoria.es.gov.br/noticia/guarda-de-vitoria-monitora-e-detem-dupla-suspeita-de-furtar-motos-58059",
@@ -1513,5 +1498,35 @@
   "criado_em": "2026-12-23T20:20:31.360993+00:00",
   "com_foto": true,
   "msg_id": 474
+ },
+ "4c0387bc68a1": {
+  "id": "4c0387bc68a1",
+  "link": "https://www.vitoria.es.gov.br/noticia/acoes-de-natal-levam-musica-alegria-e-integracao-aos-servicos-de-saude-de-vitoria-58070",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Ações de Natal levam música, alegria e integração aos serviços de Saúde de Vitória",
+  "foto": null,
+  "quando": "2026-12-23T20:30:37.815130+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Unidades de saúde e Caps de Vitória realizam festas de fim de ano",
+  "legenda": "Unidades de saúde e Centros de Atenção Psicossocial (Caps) de Vitória promoveram celebrações especiais de fim de ano para pacientes e profissionais.\n\nA programação incluiu cantatas de Natal, apresentações musicais com flauta e violino, leitura de poemas e entrega de panetones. No Caps São Pedro, os próprios usuários escolheram os detalhes da festa e quem representaria o Papai Noel.\n\nA Secretaria de Saúde destacou que as atividades reforçam o atendimento humanizado, promovendo o acolhimento e a convivência além dos consultórios.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T20:30:37.815130+00:00",
+  "com_foto": false,
+  "msg_id": 475
+ },
+ "7032e18f633f": {
+  "id": "7032e18f633f",
+  "link": "https://www.folhavitoria.com.br/tempo/banhistas-aproveitam-praia-na-curva-da-jurema-veja-ate-quando-vai-o-calorao/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Banhistas aproveitam praia na Curva da Jurema; veja até quando vai o calorão",
+  "foto": "https://geo.dailymotion.com/player.html?video=xc7tsia",
+  "quando": "2026-12-23T20:14:13+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Alerta de onda de calor no ES segue até janeiro de 2027",
+  "legenda": "O calor intenso vai continuar predominando em solo capixabas durante as festas de fim de ano e o início de 2027.\n\nUm bloqueio atmosférico está impedindo a chegada de frentes frias, mantendo as temperaturas elevadas e provocando dias de muito sol.\n\nApesar do calor, a previsão indica possibilidade de pancadas de chuva e tempestades isoladas entre a tarde e a noite.\n\nAs autoridades recomendam atenção redobrada com a hidratação e evitam a exposição prolongada ao sol nos horários mais quentes.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T20:30:37.815130+00:00",
+  "com_foto": true,
+  "msg_id": 476
  }
 }
