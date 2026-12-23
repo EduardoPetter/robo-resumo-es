@@ -1,34 +1,4 @@
 {
- "19d02443fdf0": {
-  "id": "19d02443fdf0",
-  "link": "https://www.folhavitoria.com.br/policia/homem-e-detido-apos-agredir-companheira-em-pa-de-vitoria/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Homem é detido após agredir companheira em PA de Vitória",
-  "foto": "https://geo.dailymotion.com/player.html?video=xc7h14q",
-  "quando": "2026-12-22T14:01:58+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem é detido após agredir companheira em PA de Vitória",
-  "legenda": "Um homem foi detido pela Guarda Municipal na noite de segunda-feira (21) após agredir a companheira dentro do Pronto Atendimento da Praia do Suá, em Vitória.\n\nDe acordo com relatos, a mulher buscou atendimento médico na unidade, mas o companheiro a puxou pelos braços e cabelos na tentativa de tirá-la do local à força. O Botão Alerta Saúde foi acionado por funcionários para pedir ajuda.\n\nO suspeito resistiu à abordagem dos agentes e também danificou uma porta e o corrimão do pronto atendimento. Durante a confusão, a vítima desmaiou e precisou de atendimento médico, enquanto o homem foi levado para a Delegacia Regional de Vitória.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T14:10:30.381819+00:00",
-  "com_foto": true,
-  "msg_id": 306
- },
- "36026c0fbb79": {
-  "id": "36026c0fbb79",
-  "link": "https://www.agazeta.com.br/agora/homem-morre-eletrocutado-durante-servico-em-rede-eletrica-em-marilandia-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Homem morre eletrocutado durante serviço em rede elétrica em Marilândia",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1783925138853_sml.jpg",
-  "quando": "2026-12-22T14:01:26+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Trabalhador morre eletrocutado em propriedade rural de Marilândia",
-  "legenda": "Um trabalhador de 52 anos morreu eletrocutado nesta segunda-feira (21) enquanto realizava um serviço em uma rede elétrica na localidade de Alto Liberdade, zona rural de Marilândia.\n\nDe acordo com a Polícia Militar, a vítima havia sido contratada para fazer o trabalho na propriedade e foi encontrada sem vida no local. Uma ambulância chegou a ser acionada, mas o homem não resistiu aos ferimentos.\n\nO corpo foi encaminhado para a Seção Regional de Medicina Legal em Colatina. A Polícia Civil informou que as circunstâncias do caso serão investigadas pela delegacia do município.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T14:10:30.381819+00:00",
-  "com_foto": true,
-  "msg_id": 307
- },
  "ac17de6a5182": {
   "id": "ac17de6a5182",
   "link": "https://www.vitoria.es.gov.br/noticia/show-da-shakira-procon-vitoria-da-48-horas-para-empresas-esclarecerem-situacao-do-evento-58049",
@@ -1573,5 +1543,20 @@
   "criado_em": "2026-12-23T14:10:29.078397+00:00",
   "com_foto": true,
   "msg_id": 419
+ },
+ "95b43e796b45": {
+  "id": "95b43e796b45",
+  "link": "https://www.agazeta.com.br/es/cotidiano/incendio-atinge-casa-usada-como-deposito-em-vitoria-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Incêndio atinge casa usada como depósito em Vitória",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798032751145_template_radar_a_gazeta_29.jpg",
+  "quando": "2026-12-23T14:19:25+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Incêndio destrói casa usada como depósito no bairro Bonfim",
+  "legenda": "Um incêndio destruiu uma casa usada como depósito na manhã desta quarta-feira (23), no bairro Bonfim, em Vitória.\n\nAs chamas começaram por volta das 6h30 e foram percebidas pelo proprietário, Matheus Fraga. Vizinhos tentaram conter o fogo inicialmente, mas o Corpo de Bombeiros foi acionado para apagar o incêndio.\n\nA estrutura foi totalmente comprometida, mas não houve feridos. Um veículo que costuma ficar estacionado ao lado do local não foi atingido porque o dono havia viajado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T14:20:30.434866+00:00",
+  "com_foto": true,
+  "msg_id": 423
  }
 }
