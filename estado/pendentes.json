@@ -1,19 +1,4 @@
 {
- "729f18765b43": {
-  "id": "729f18765b43",
-  "link": "https://www.agazeta.com.br/es/cotidiano/moradores-acionam-mpes-e-mpf-contra-obras-em-area-verde-do-aeroporto-de-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Moradores acionam MPES e MPF contra obras em área verde do Aeroporto de Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1794495113928_open_mall.jpeg",
-  "quando": "2026-12-22T15:35:17+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Moradores questionam obras imobiliárias no Aeroporto de Vitória",
-  "legenda": "Um grupo de moradores quer paralisar os projetos de expansão imobiliária previstos para a região do Aeroporto de Vitória.\n\nRepresentantes do movimento protocolaram pedidos no Ministério Público estadual, federal e no Tribunal de Contas da União para questionar as obras.\n\nEntre os principais problemas apontados estão a retirada de vegetação de restinga, falhas na convocação de audiências públicas e riscos à segurança aérea.\n\nProjetos como o complexo hospitalar e o centro comercial na área do terminal também geram dúvidas sobre o uso de terrenos da União e a capacidade do saneamento local.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T15:50:30.090142+00:00",
-  "com_foto": true,
-  "msg_id": 320
- },
  "207ea45270a0": {
   "id": "207ea45270a0",
   "link": "https://www.folhavitoria.com.br/cotidiano/empresas-terao-48-horas-para-explicar-situacao-de-show-de-shakira-no-es/",
@@ -1558,5 +1543,35 @@
   "criado_em": "2026-12-23T15:40:49.557907+00:00",
   "com_foto": true,
   "msg_id": 435
+ },
+ "814a74ed523c": {
+  "id": "814a74ed523c",
+  "link": "https://www.agazeta.com.br/es/politica/pazolini-diz-que-e-fa-de-forro-e-que-vai-passar-o-reveillon-em-fabrica-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Pazolini diz que é fã de forró e que vai passar o Réveillon em fábrica",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798034838123_whatsapp_image_2026_12_23_at_10.jpeg",
+  "quando": "2026-12-23T15:42:08+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Governador eleito passará Réveillon em Aracruz e anuncia posse popular",
+  "legenda": "O governador eleito do Espírito Santo, Lorenzo Pazolini, vai celebrar a virada do ano junto aos trabalhadores da Imetame e suas famílias, em Aracruz.\n\nA revelação foi feita durante entrevista à Rádio CBN Vitória nesta quarta-feira (23).\n\nNa mesma ocasião, ele divulgou detalhes da cerimônia de posse, marcada para 6 de janeiro de 2027, que terá um show do cantor Alemão do Forró no Centro de Vitória e eventos abertos ao público.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T15:50:32.007467+00:00",
+  "com_foto": true,
+  "msg_id": 436
+ },
+ "6ef93994ed42": {
+  "id": "6ef93994ed42",
+  "link": "https://www.folhavitoria.com.br/cotidiano/incendio-atinge-residencia-em-vitoria-e-assusta-moradores-veja-video/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Incêndio atinge residência em Vitória e assusta moradores; veja vídeo",
+  "foto": "https://geo.dailymotion.com/player.html?video=xc7rv5i",
+  "quando": "2026-12-23T15:37:19+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Incêndio destrói casa e mobiliza bombeiros no bairro Bonfim",
+  "legenda": "Uma casa foi atingida por um incêndio na manhã desta quarta-feira (23) no bairro Bonfim, em Vitória. A ocorrência assustou moradores da região devido à intensidade das chamas e à grande quantidade de fumaça.\n\nEquipes do Corpo de Bombeiros foram mobilizadas e atuam no combate ao fogo no local. Até o momento, não há informações confirmadas sobre feridos ou sobre a causa do incidente.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T15:50:32.007467+00:00",
+  "com_foto": true,
+  "msg_id": 437
  }
 }
