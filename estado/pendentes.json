@@ -1,34 +1,4 @@
 {
- "fb5ccad968c8": {
-  "id": "fb5ccad968c8",
-  "link": "https://www.agazeta.com.br/es/cotidiano/justica-determina-que-edp-crie-plano-contra-interrupcoes-de-energia-em-viana-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Justiça determina que EDP crie plano contra interrupções de energia em Viana",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790607774164_midias_jpg_2018_01_23_rede_de_energia_5477231.jpg",
-  "quando": "2026-12-22T13:59:13+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Justiça manda EDP apresentar plano contra quedas de luz em Viana",
-  "legenda": "A Justiça determinou que a concessionária EDP apresente um plano para combater as constantes quedas de energia no município de Viana.\n\nA decisão atende a uma Ação Civil Pública movida pela prefeitura após reclamações de moradores e empresários sobre prejuízos causados pelas oscilações na rede elétrica.\n\nAlém de exigir melhorias estruturais e cronogramas de obras, a determinação prevê uma indenização de R$ 1 milhão e multas diárias caso a empresa não cumpra as exigências.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T14:00:42.908293+00:00",
-  "com_foto": true,
-  "msg_id": 304
- },
- "77dbc1373e32": {
-  "id": "77dbc1373e32",
-  "link": "https://www.agazeta.com.br/agora/operacao-da-pm-apreende-18-kg-de-crack-em-cachoeiro-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Operação da PM apreende 18 kg de crack em Cachoeiro",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797945710091_template_radar_a_gazeta_2026_12_22t101347.jpg",
-  "quando": "2026-12-22T13:50:26+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Operação da Polícia Militar apreende 18 kg de crack em Cachoeiro",
-  "legenda": "Uma operação da Polícia Militar resultou na apreensão de cerca de 18 kg de crack no bairro Alto União, em Cachoeiro de Itapemirim, na noite de segunda-feira (21).\n\nA ação teve como objetivo desarticular um local utilizado como central de armazenamento e distribuição de entorpecentes na região.\n\nAlém dos entorpecentes, os policiais apreenderam armas, munições, dinheiro e materiais associados ao tráfico. Duas pessoas foram detidas e encaminhadas para a delegacia do município.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T14:00:42.908293+00:00",
-  "com_foto": true,
-  "msg_id": 305
- },
  "19d02443fdf0": {
   "id": "19d02443fdf0",
   "link": "https://www.folhavitoria.com.br/policia/homem-e-detido-apos-agredir-companheira-em-pa-de-vitoria/",
@@ -1558,5 +1528,20 @@
   "criado_em": "2026-12-23T13:50:33.765302+00:00",
   "com_foto": true,
   "msg_id": 416
+ },
+ "80111ec18444": {
+  "id": "80111ec18444",
+  "link": "https://www.folhavitoria.com.br/tempo/inmet-alerta-para-grande-perigo-de-onda-de-calor-no-es-veja-cidades/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Inmet alerta para grande perigo de onda de calor no ES; veja cidades",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Alerta-de-onda-de-calor-ES.jpg",
+  "quando": "2026-12-23T13:56:12+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Inmet emite alerta vermelho de grande perigo para onda de calor no ES",
+  "legenda": "O Espírito Santo entrou em alerta máximo para o risco de forte onda de calor nesta semana.\n\nO aviso foi emitido pelo Instituto Nacional de Meteorologia e atinge 52 municípios capixabas.\n\nAs temperaturas podem ficar até 5°C acima da média por mais de cinco dias consecutivos. A Defesa Civil orienta redobrar os cuidados com crianças e idosos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T14:00:43.921113+00:00",
+  "com_foto": true,
+  "msg_id": 417
  }
 }
