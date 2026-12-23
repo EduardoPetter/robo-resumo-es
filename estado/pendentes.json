@@ -1,19 +1,4 @@
 {
- "ac17de6a5182": {
-  "id": "ac17de6a5182",
-  "link": "https://www.vitoria.es.gov.br/noticia/show-da-shakira-procon-vitoria-da-48-horas-para-empresas-esclarecerem-situacao-do-evento-58049",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Show da Shakira: Procon Vitória dá 48 horas para empresas esclarecerem situação do evento",
-  "foto": null,
-  "quando": "2026-12-22T14:30:39.660027+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Procon Vitória notifica sete empresas sobre show da Shakira no ES",
-  "legenda": "O Procon Vitória notificou sete empresas ligadas ao show de Shakira no Espírito Santo, que terão 48 horas para esclarecer o futuro do evento.\n\nA cobrança ocorre após a interrupção na venda de ingressos, a saída de produtoras locais e o pedido de cancelamento da autorização para uso do Estádio Kleber Andrade. A apresentação está prevista para 3 de janeiro de 2027.\n\nOs responsáveis devem confirmar data e local, informar quantos bilhetes foram vendidos a moradores da capital e detalhar o plano de reembolso integral caso o show seja cancelado.\n\nQuem já comprou entrada deve guardar comprovantes, ingressos e registros de contato com as empresas. Moradores de Vitória que precisarem de ajuda podem acionar o Procon Municipal pelo site procon.vitoria.es.gov.br ou pelo telefone 156.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T14:30:39.660027+00:00",
-  "com_foto": false,
-  "msg_id": 308
- },
  "a266c7d2e31e": {
   "id": "a266c7d2e31e",
   "link": "https://www.es.gov.br/procon-es-e-sesa-firmam-parceria-para-ampliar-fiscalizacao-de-alimentos-com-analises-laboratoriais",
@@ -1558,5 +1543,35 @@
   "criado_em": "2026-12-23T14:20:30.434866+00:00",
   "com_foto": true,
   "msg_id": 423
+ },
+ "91fe4c3e6a73": {
+  "id": "91fe4c3e6a73",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/jovem-e-morto-com-um-tiro-na-cabeca-apos-ser-identificado-por-suspeito-no-meio-da-rua-em-cariacica.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Jovem é morto com um tiro na cabeça após ser identificado por suspeito no meio da rua em Cariacica",
+  "foto": null,
+  "quando": "2026-12-23T14:40:27.719268+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Jovem de 20 anos é assassinado a tiros em Cariacica",
+  "legenda": "Um jovem de 20 anos foi assassinado com um tiro na cabeça no bairro Rio Marinho, em Cariacica, na noite da última terça-feira (22).\n\nCharlei Lisboa Filho estava em uma calçada acompanhado de um amigo, após passarem a tarde juntos, quando um homem se aproximou e perguntou pela vítima.\n\nAssim que o jovem foi identificado, o suspeito efetuou o disparo e fugiu a pé. A Polícia Civil investiga o caso, mas até o momento nenhum suspeito foi localizado.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T14:40:27.719268+00:00",
+  "com_foto": true,
+  "msg_id": 424
+ },
+ "81b5e4656c04": {
+  "id": "81b5e4656c04",
+  "link": "https://www.agazeta.com.br/agora/jovem-e-surpreendido-e-executado-com-tiro-na-cabeca-em-cariacica-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Jovem é surpreendido e executado com tiro na cabeça em Cariacica",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798035702752_copia_de_template_radar_a_gazeta_30.jpg",
+  "quando": "2026-12-23T14:37:08+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Jovem de 20 anos é executado a tiros em Cariacica",
+  "legenda": "Um jovem de 20 anos foi morto a tiros na noite de terça-feira (22) no bairro Rio Marinho, em Cariacica.\n\nCharlei Lisboa Filho estava em uma calçada ao lado de um amigo quando foi surpreendido por um criminoso armado, que perguntou a sua identidade antes de disparar contra sua cabeça.\n\nA família informou não saber a motivação do crime. O caso é investigado pela Divisão Especializada de Homicídios e Proteção à Pessoa de Cariacica.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T14:40:27.719268+00:00",
+  "com_foto": true,
+  "msg_id": 425
  }
 }
