@@ -1,19 +1,4 @@
 {
- "dc404455eff6": {
-  "id": "dc404455eff6",
-  "link": "https://www.folhavitoria.com.br/agenda-de-eventos/jorge-vercillo-canta-monalisa-e-outros-sucessos-em-show-no-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Jorge Vercillo canta “Monalisa” e outros sucessos em show no ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/jorge-vercillo.jpg",
-  "quando": "2026-12-22T12:41:06+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Jorge Vercillo traz turnê Todo Sempre para show em Vitória",
-  "legenda": "O cantor Jorge Vercillo vai se apresentar em Vitória no início do próximo ano.\n\nO show da turnê \"Todo Sempre\" está marcado para o dia 29 de janeiro de 2027, no Espaço Patrick Ribeiro, localizado no bairro Goiabeiras.\n\nNo repertório, o artista vai relembrar grandes sucessos de sua carreira, como \"Monalisa\" e \"Que Nem Maré\". Os ingressos já estão à venda pela plataforma Blueticket e os valores variam entre R$ 115 e R$ 1.400.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T12:50:29.495377+00:00",
-  "com_foto": true,
-  "msg_id": 291
- },
  "3aeb70fd0718": {
   "id": "3aeb70fd0718",
   "link": "https://www.agazeta.com.br/es/cotidiano/pela-1-vez-governo-federal-vai-pesquisar-saude-de-atingidos-pela-lama-da-tragedia-de-mariana-1226",
@@ -1558,5 +1543,35 @@
   "criado_em": "2026-12-23T12:50:28.694337+00:00",
   "com_foto": true,
   "msg_id": 406
+ },
+ "946f5920fc6a": {
+  "id": "946f5920fc6a",
+  "link": "https://www.folhavitoria.com.br/cultura/eventos/festa-de-reveillon-muda-para-camburi-e-reabre-vendas-nesta-quarta/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Festa de Réveillon muda para Camburi e reabre vendas nesta quarta",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/reveillon-1.jpg",
+  "quando": "2026-12-23T12:50:01+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Festa de Réveillon muda para a Praia de Camburi e retoma vendas",
+  "legenda": "A tradicional festa de Réveillon organizada pelo Cafe de La Musique mudou de endereço e agora será realizada na Praia de Camburi, em Vitória.\n\nO evento acontece no dia 31 de dezembro, a partir das 22h, no Oásis Beach Club. A programação conta com apresentações dos DJs KVSH e Fatsync, além de serviços de open bar, open food, café da manhã e queima de fogos.\n\nAs vendas de ingressos serão reabertas nesta quarta-feira (23), ao meio-dia, pela plataforma Zig.Tickets. Os organizadores informam que os bilhetes adquiridos anteriormente continuam válidos para o novo local, sem necessidade de troca.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T13:00:38.305350+00:00",
+  "com_foto": true,
+  "msg_id": 408
+ },
+ "cfd372c7b59f": {
+  "id": "cfd372c7b59f",
+  "link": "https://www.folhavitoria.com.br/tempo/vai-chover-no-natal-veja-previsao-do-tempo-para-o-espirito-santo/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Vai chover no Natal? Veja previsão do tempo para o Espírito Santo",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Praia-de-Manguinhos-Foto_-Thiago-Soares_-Folha-Vitoria-4.jpg",
+  "quando": "2026-12-23T12:47:09+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Onda de calor e tempo firme marcam o Natal no Espírito Santo",
+  "legenda": "O Natal no Espírito Santo será marcado por forte calor e tempo firme em todas as regiões do Estado.\n\nDe acordo com o Incaper e o Climatempo, a previsão indica predomínio de sol entre poucas nuvens e ausência de chuva nos próximos dias.\n\nAs temperaturas podem alcançar até 36 °C nas regiões Sul e Noroeste. Na Grande Vitória, os termômetros devem registrar máximas de até 35 °C devido a uma onda de calor influenciada por um sistema de alta pressão.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T13:00:38.305350+00:00",
+  "com_foto": true,
+  "msg_id": 409
  }
 }
