@@ -1,19 +1,4 @@
 {
- "0f81863fb358": {
-  "id": "0f81863fb358",
-  "link": "https://www.folhavitoria.com.br/cotidiano/vai-a-praia-veja-onde-o-mar-esta-proprio-para-banho-na-grande-vitoria/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Vai à praia? Veja onde o mar está próprio para banho na Grande Vitória",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Praia-da-Costa-6-Foto_-Thiago-Soares_-Folha-Vitoria-.jpg",
-  "quando": "2026-12-22T10:00:00+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Maioria das praias da Grande Vitória está própria para banho",
-  "legenda": "A maioria dos pontos monitorados na Grande Vitória está própria para banho.\n\nNovos boletins divulgados pelas prefeituras indicam as condições das praias em Vitória, Vila Velha e Serra. A recomendação é consultar os relatórios antes de ir à praia para evitar trechos impróprios ou interditados.\n\nFique atento aos locais sinalizados para aproveitar o litoral com segurança.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T10:10:30.983049+00:00",
-  "com_foto": true,
-  "msg_id": 283
- },
  "3eff4cc6944c": {
   "id": "3eff4cc6944c",
   "link": "https://www.agazeta.com.br/es/cotidiano/os-nomes-de-bebes-mais-registrados-no-espirito-santo-em-2026-veja-lista-1226",
@@ -1558,5 +1543,20 @@
   "criado_em": "2026-12-23T09:50:29.733136+00:00",
   "com_foto": true,
   "msg_id": 397
+ },
+ "7bc70caa41a4": {
+  "id": "7bc70caa41a4",
+  "link": "https://www.folhavitoria.com.br/cotidiano/homem-e-preso-apos-ameacar-incendiar-a-casa-da-mae-em-cariacica/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Homem é preso após ameaçar incendiar a casa da mãe em Cariacica",
+  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2025/01/0xnqYiBx-viatura-da-policia-militar.png",
+  "quando": "2026-12-23T09:59:02+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Homem é preso após ameaçar incendiar a casa da mãe em Cariacica",
+  "legenda": "Um homem de 30 anos foi preso na manhã de terça-feira (22) após ameaçar incendiar a residência da própria mãe, localizada no bairro Presidente Médici, em Cariacica.\n\nDe acordo com a Polícia Militar, a vítima relatou que o filho voltou para casa e, ao saber de uma medida protetiva contra ele, fez ameaças de morte. O suspeito se trancou em um cômodo e bloqueou a entrada com uma geladeira.\n\nApos negociar por cerca de 15 minutos, os agentes entraram no local com autorização da mãe. O homem resistiu à prisão e precisou ser contido com o uso de uma arma de choque.\n\nO suspeito foi encaminhado à Delegacia Regional de Cariacica, onde foi autuado em flagrante por violência doméstica, e posteriormente levado para o presídio.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T10:10:32.966284+00:00",
+  "com_foto": true,
+  "msg_id": 398
  }
 }
