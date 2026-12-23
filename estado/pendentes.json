@@ -1,19 +1,4 @@
 {
- "d3679f577494": {
-  "id": "d3679f577494",
-  "link": "https://www.es.gov.br/governador-ricardo-ferraco-apresenta-programa-estado-presente-ao-futuro-ministro-da-seguranca-publica",
-  "veiculo": "Governo do ES",
-  "titulo_original": "Governador Ricardo Ferraço apresenta Programa Estado Presente ao futuro ministro da Segurança Pública",
-  "foto": null,
-  "quando": "2026-12-22T16:20:31.140805+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Estado Presente é apresentado ao futuro ministro da Segurança",
-  "legenda": "O modelo de segurança pública do Espírito Santo foi destaque em uma reunião oficial nesta semana.\n\nO governador Ricardo Ferraço apresentou o Programa Estado Presente em Defesa da Vida ao vice-presidente Geraldo Alckmin, cotado para assumir o Ministério da Segurança Pública em janeiro.\n\nO encontro ocorreu nesta terça-feira (22), em Brasília, e contou com a participação do senador eleito Renato Casagrande e do secretário Álvaro Duboc.\n\nDurante a apresentação, o governo estadual destacou a queda nos índices de violência letal e defendeu que a estratégia capixaba sirva de exemplo para todo o país.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T16:20:31.140805+00:00",
-  "com_foto": true,
-  "msg_id": 323
- },
  "b32024c137f8": {
   "id": "b32024c137f8",
   "link": "https://www.folhavitoria.com.br/economia/agronegocio/verao-mais-chuvoso-pode-favorecer-safra-de-cafe-no-es-mas-cenario-exige-atencao/",
@@ -1558,5 +1543,35 @@
   "criado_em": "2026-12-23T16:16:25.543126+00:00",
   "com_foto": true,
   "msg_id": 438
+ },
+ "d0fc792bf565": {
+  "id": "d0fc792bf565",
+  "link": "https://www.vitoria.es.gov.br/noticia/vitoria-nomeia-200-professores-e-renova-1398-contratos-na-rede-municipal-de-ensino-58057",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Vitória nomeia 200 professores e renova 1.398 contratos na rede municipal de ensino",
+  "foto": null,
+  "quando": "2026-12-23T16:20:34.220056+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Prefeitura de Vitória nomeia 200 professores e renova contratos",
+  "legenda": "A Prefeitura de Vitória anunciou a convocação de duzentos novos profissionais da educação para atuar na rede municipal.\n\nForam nomeados candidatos aprovados no concurso público de dois mil e vinte e quatro, somando mais de mil duzentos professores chamados nos últimos cinco anos.\n\nAlém das nomeações, a gestão municipal também renovou um total de mil trezentos e noventa e oito contratos temporários para as unidades de ensino da capital.\n\nA lista completa com os nomes dos profissionais contemplados foi publicada no Diário Oficial do Município do último dia dezessete de dezembro.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T16:20:34.220056+00:00",
+  "com_foto": false,
+  "msg_id": 439
+ },
+ "7e46a0cfde7b": {
+  "id": "7e46a0cfde7b",
+  "link": "https://www.folhavitoria.com.br/educacao/escolas-cooperativas-conheca-o-modelo-que-reune-pais-na-gestao/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Escolas cooperativas: conheça o modelo que reúne pais na gestão",
+  "foto": "https://www.youtube.com/embed/yM-DdPOJubk",
+  "quando": "2026-12-23T16:01:01+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Escolas cooperativas reúnem pais na gestão de ensino no Estado",
+  "legenda": "O modelo de escolas cooperativas ganha espaço e já atende milhares de estudantes no Espírito Santo.\n\nNesse formato, os próprios pais e responsáveis atuam como donos do negócio, participando ativamente das decisões de gestão e dos rumos pedagógicos das instituições.\n\nSegundo dados do Sistema OCB/ES, o Estado conta com sete unidades de ensino cooperativo, que somam cerca de 2,8 mil alunos e contam com centenas de colaboradores.\n\nA proposta busca oferecer educação de qualidade a preços justos, direcionando recursos para melhorias e incentivando valores como cidadania e trabalho em equipe desde a infância.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T16:20:34.220056+00:00",
+  "com_foto": true,
+  "msg_id": 440
  }
 }
