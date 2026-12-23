@@ -1,34 +1,4 @@
 {
- "92000c951dc6": {
-  "id": "92000c951dc6",
-  "link": "https://www.vitoria.es.gov.br/noticia/encontro-no-creas-maruipe-transforma-a-rotina-de-familias-58048",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Encontro no Creas Maruípe transforma a rotina de famílias",
-  "foto": null,
-  "quando": "2026-12-22T17:50:31.204346+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Creas Maruípe promove encontro de lazer para famílias",
-  "legenda": "Famílias atendidas pelo Creas Maruípe viveram um dia diferente na última sexta-feira (18) com uma atividade voltada para o lazer e a convivência.\n\nO encontro reuniu crianças, adultos e idosos para fortalecer vínculos e afastar o isolamento cotidiano.\n\nA iniciativa integra o trabalho de assistência social do município para garantir proteção e cuidado emocional.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T17:50:31.204346+00:00",
-  "com_foto": false,
-  "msg_id": 335
- },
- "6d1f7520b6dc": {
-  "id": "6d1f7520b6dc",
-  "link": "https://www.folhavitoria.com.br/economia/dnit-lanca-edital-de-r-14-bilhao-para-duplicar-parte-da-br-262-na-regiao-de-montanhas-do-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "DNIT lança edital de R$ 1,4 bilhão para duplicar parte da BR-262 na região de montanhas do ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Ferraco-em-Brasilia-scaled.jpg",
-  "quando": "2026-12-22T17:40:58+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Edital de R$ 1,4 bilhão para duplicar trecho da BR-262 é lançado",
-  "legenda": "O Governo federal deu um passo importante para destravar um dos principais gargalos logísticos do Estado.\n\nO Departamento Nacional de Infraestrutura de Transportes lançou nesta quarta-feira o edital para a duplicação do Lote 2 da BR-262, na Região Serrana.\n\nO projeto abrange 36,1 quilômetros entre Marechal Floriano e Aracê, em Domingos Martins, com aporte previsto de R$ 1,409 bilhão e prazo de execução de 66 meses.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T17:50:31.204346+00:00",
-  "com_foto": true,
-  "msg_id": 336
- },
  "a4764c06eab6": {
   "id": "a4764c06eab6",
   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/22/irmao-de-jovem-que-confessou-assassinato-de-padre-no-es-e-preso-no-rio-de-janeiro.ghtml",
@@ -1558,5 +1528,20 @@
   "criado_em": "2026-12-23T17:50:28.118856+00:00",
   "com_foto": true,
   "msg_id": 451
+ },
+ "f03fa9eb2736": {
+  "id": "f03fa9eb2736",
+  "link": "https://www.folhavitoria.com.br/cotidiano/farol-santa-luzia-sera-reaberto-na-vespera-de-natal-veja-horario-especial/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Farol Santa Luzia será reaberto na véspera de Natal; veja horário especial",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/06/Farol-Santa-Luzia-20-scaled.jpg",
+  "quando": "2026-12-23T17:54:50+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Farol Santa Luzia reabre nesta quinta-feira com horário especial",
+  "legenda": "O tradicional Farol Santa Luzia, em Vila Velha, volta a receber o público nesta quinta-feira após um período de paralisação para serviços de manutenção e pintura.\n\nNa véspera de Natal, o espaço funcionará em horário especial, das 8h30 às 13h. No feriado de Natal, sexta-feira, o local estará fechado.\n\nA visitação em horário normal, das 8h30 às 17h, será retomada no sábado e no domingo. A entrada para conferir a vista da baía de Vitória é gratuita.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T18:00:45.948443+00:00",
+  "com_foto": true,
+  "msg_id": 452
  }
 }
