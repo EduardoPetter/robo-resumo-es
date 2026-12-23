@@ -1438,5 +1438,35 @@
   "criado_em": "2026-12-22T23:50:29.058714+00:00",
   "com_foto": true,
   "msg_id": 379
+ },
+ "756248a0a3b9": {
+  "id": "756248a0a3b9",
+  "link": "https://www.agazeta.com.br/brasil/marcos-pereira-divulga-video-dizendo-que-rejeita-ser-ministro-de-lula-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Marcos Pereira divulga vídeo dizendo que rejeita ser ministro de Lula",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790610116040_midias_jpg_2018_01_03_marcos_pereira_prb_rj_fab_5449757.jpg",
+  "quando": "2026-12-23T00:20:22+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Deputado capixaba recusa convite para ministério de Lula",
+  "legenda": "O deputado federal Marcos Pereira, nascido em Linhares, recusou o convite do presidente Luiz Inácio Lula da Silva para assumir o Ministério de Portos e Aeroportos.\n\nA recusa foi divulgada pelo próprio político nesta terça-feira (22) por meio de suas redes sociais. Ele afirmou que a decisão ocorreu por respeito aos seus eleitores, majoritariamente de centro-direita.\n\nO presidente do Republicanos também destacou que priorizou os interesses do partido e do coletivo antes de avaliar uma posição pessoal no governo federal.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T00:30:33.873167+00:00",
+  "com_foto": true,
+  "msg_id": 380
+ },
+ "d371ad0c30b6": {
+  "id": "d371ad0c30b6",
+  "link": "https://www.agazeta.com.br/agora/clientes-do-banestes-relatam-falha-na-realizacao-de-pix-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Clientes do Banestes relatam falha na realização de Pix",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797980332556_template_radar_a_gazeta_4.png",
+  "quando": "2026-12-23T00:06:22+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Clientes do Banestes relatam falha no Pix nesta terça-feira",
+  "legenda": "Clientes do Banestes enfrentaram problemas para realizar transações via Pix na tarde desta terça-feira (22).\n\nAo acessar o aplicativo do banco, os usuários visualizaram uma mensagem que informava a indisponibilidade temporária do serviço.\n\nProcurado pela reportagem, o Banestes explicou que a falha aconteceu devido a manutenções operacionais e garantiu que a situação já foi normalizada.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T00:30:33.873167+00:00",
+  "com_foto": true,
+  "msg_id": 381
  }
 }
