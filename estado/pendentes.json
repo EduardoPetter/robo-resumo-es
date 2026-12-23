@@ -1,19 +1,4 @@
 {
- "471a6a8df074": {
-  "id": "471a6a8df074",
-  "link": "https://www.vitoria.es.gov.br/noticia/noite-na-vila-natalina-garante-diversao-e-afeto-para-criancas-do-centro-de-vivencia-2-58047",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Noite na Vila Natalina garante diversão e afeto para crianças do Centro de Vivência 2",
-  "foto": null,
-  "quando": "2026-12-22T15:00:42.852711+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Crianças acolhidas em Vitória visitam a Vila Natalina",
-  "legenda": "Crianças acolhidas pelo Centro de Vivência 2, em Vitória, tiveram uma noite de lazer na Vila Natalina na última sexta-feira (18).\n\nAcompanhados por educadores sociais, os pequenos brincaram em atrações como carrossel, roda-gigante e pista de patinação, além de participarem de um lanche coletivo.\n\nSegundo a Prefeitura de Vitória, a iniciativa busca ampliar o repertório cultural dos acolhidos, criar memórias positivas e garantir o direito ao lazer e à convivência na cidade.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-22T15:00:42.852711+00:00",
-  "com_foto": false,
-  "msg_id": 314
- },
  "73cfcf304fa8": {
   "id": "73cfcf304fa8",
   "link": "https://www.vitoria.es.gov.br/noticia/plano-atleta-2026-amplia-incentivo-ao-esporte-e-beneficia-mais-de-80-esportistas-de-vitoria-58052",
@@ -1528,5 +1513,35 @@
   "criado_em": "2026-12-23T14:50:32.340117+00:00",
   "com_foto": true,
   "msg_id": 427
+ },
+ "1c9e808c9049": {
+  "id": "1c9e808c9049",
+  "link": "https://www.es.gov.br/iema-divulga-resultado-preliminar-de-habilitacao-para-condutores-ambientais-do-parque-cachoeira-da-fumaca",
+  "veiculo": "Governo do ES",
+  "titulo_original": "Iema divulga resultado preliminar de habilitação para condutores ambientais do Parque Cachoeira da Fumaça",
+  "foto": null,
+  "quando": "2026-12-23T15:00:45.135263+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Iema divulga resultado para condutores no Parque Cachoeira da Fumaça",
+  "legenda": "Candidatos a condutores ambientais do Parque Estadual Cachoeira da Fumaça devem ficar atentos ao novo edital.\n\nO Iema divulgou nesta quarta-feira (23) a lista preliminar da etapa de habilitação. Todos os inscritos ficaram de fora nesta fase inicial.\n\nQuem quiser contestar a decisão tem o prazo de cinco dias para enviar um recurso por e-mail para o endereço oficial do parque.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T15:00:45.135263+00:00",
+  "com_foto": true,
+  "msg_id": 428
+ },
+ "8f350d5a8d10": {
+  "id": "8f350d5a8d10",
+  "link": "https://www.es.gov.br/ceturb-es-avanca-na-regularizacao-das-lojas-dos-terminais-do-transcol-apos-mais-de-uma-decada-de-tratativas",
+  "veiculo": "Governo do ES",
+  "titulo_original": "Ceturb-ES avança na regularização das lojas dos terminais do Transcol após mais de uma década de tratativas",
+  "foto": null,
+  "quando": "2026-12-23T15:00:45.135263+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Ceturb fecha acordo para regularizar lojas em terminais do Transcol",
+  "legenda": "A situação das lojas comerciais nos terminais do Sistema Transcol finalmente começou a ser resolvida após mais de uma década de impasses judiciais.\n\nEm negociações mediadas pelo Ministério Público do Estado do Espírito Santo, a Ceturb-ES fechou acordos com lojistas para recuperar valores em atraso e organizar a retomada das licitações dos espaços.\n\nOs entendimentos permitem que os comerciantes quitem pendências financeiras e estabelecem prazos para a desocupação de unidades que já possuem novos ocupantes definidos por processo licitatório.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-23T15:00:45.135263+00:00",
+  "com_foto": true,
+  "msg_id": 429
  }
 }
