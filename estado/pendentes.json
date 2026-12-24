@@ -1,19 +1,4 @@
 {
- "95b43e796b45": {
-  "id": "95b43e796b45",
-  "link": "https://www.agazeta.com.br/es/cotidiano/incendio-atinge-casa-usada-como-deposito-em-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Incêndio atinge casa usada como depósito em Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798032751145_template_radar_a_gazeta_29.jpg",
-  "quando": "2026-12-23T14:19:25+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Incêndio destrói casa usada como depósito no bairro Bonfim",
-  "legenda": "Um incêndio destruiu uma casa usada como depósito na manhã desta quarta-feira (23), no bairro Bonfim, em Vitória.\n\nAs chamas começaram por volta das 6h30 e foram percebidas pelo proprietário, Matheus Fraga. Vizinhos tentaram conter o fogo inicialmente, mas o Corpo de Bombeiros foi acionado para apagar o incêndio.\n\nA estrutura foi totalmente comprometida, mas não houve feridos. Um veículo que costuma ficar estacionado ao lado do local não foi atingido porque o dono havia viajado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T14:20:30.434866+00:00",
-  "com_foto": true,
-  "msg_id": 423
- },
  "91fe4c3e6a73": {
   "id": "91fe4c3e6a73",
   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/jovem-e-morto-com-um-tiro-na-cabeca-apos-ser-identificado-por-suspeito-no-meio-da-rua-em-cariacica.ghtml",
@@ -1408,5 +1393,20 @@
   "criado_em": "2026-12-24T14:10:46.683173+00:00",
   "com_foto": true,
   "msg_id": 525
+ },
+ "f18ee7fbd202": {
+  "id": "f18ee7fbd202",
+  "link": "https://www.agazeta.com.br/es/transito/servidora-do-tce-es-morre-em-acidente-a-caminho-do-natal-com-a-familia-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Servidora do TCE-ES morre em acidente a caminho do Natal com a família",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798121561211_design_sem_nome_20.png",
+  "quando": "2026-12-24T14:14:25+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Servidora do TCE-ES morre em colisão na ES 181",
+  "legenda": "Uma servidora do Tribunal de Contas do Estado do Espírito Santo morreu em um acidente de trânsito na noite de quarta-feira (23), na ES 181, em Alegre.\n\nCristina Faissal, de 56 anos, dirigia um carro que bateu de frente contra uma van no quilômetro 55 da rodovia. Ela viajava com a irmã para celebrar o Natal com parentes na região.\n\nA irmã da vítima e o motorista da van ficaram feridos e foram socorridos para hospitais da região. O teste do bafômetro feito no condutor da van apontou resultado negativo para álcool.\n\nA Polícia Civil investiga as circunstâncias da batida após a realização da perícia técnica no local.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T14:20:36.413165+00:00",
+  "com_foto": true,
+  "msg_id": 526
  }
 }
