@@ -1,19 +1,4 @@
 {
- "d93d2aa6c4e7": {
-  "id": "d93d2aa6c4e7",
-  "link": "https://www.agazeta.com.br/clima/grande-perigo-es-recebe-alertas-de-onda-de-calor-do-inmet-e-da-defesa-civil-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Grande perigo: ES recebe alertas de onda de calor do Inmet e da Defesa Civil",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1794514335205_midias_jpg_2020_09_28_pexels_pixabay_301599_6366179.jpg",
-  "quando": "2026-12-23T18:10:17+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Estado em alerta devido a onda de calor intenso",
-  "legenda": "O Espírito Santo entrou em alerta nesta quarta-feira (23) devido a uma forte onda de calor que atinge o território capixaba.\n\nO Instituto Nacional de Meteorologia e a Defesa Civil Estadual emitiram avisos recomendando hidratação e proteção contra a exposição solar. Cinquenta e quatro municípios estão sob aviso de grande perigo, com previsão de temperaturas cinco graus acima da média.\n\nO cenário de calor intenso é provocado por um bloqueio atmosférico que impede a chegada de frentes frias e deve persistir nos próximos dias. A orientação para a população é redobrar os cuidados com crianças e idosos, além de evitar atividades físicas nos horários mais quentes.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T18:30:37.511218+00:00",
-  "com_foto": true,
-  "msg_id": 456
- },
  "d5b15d5fdaa1": {
   "id": "d5b15d5fdaa1",
   "link": "https://www.vitoria.es.gov.br/noticia/defesa-civil-reforca-orientacoes-para-prevenir-riscos-durante-onda-de-calor-em-vitoria-58068",
@@ -1153,5 +1138,20 @@
   "criado_em": "2026-12-24T16:40:29.099979+00:00",
   "com_foto": true,
   "msg_id": 543
+ },
+ "6432d2cc2d21": {
+  "id": "6432d2cc2d21",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/24/mecanico-e-encontrado-baleado-em-area-dominada-pelo-trafico-e-morre-a-caminho-do-hospital-na-serra.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Mecânico é encontrado baleado em área dominada pelo tráfico e morre a caminho do hospital na Serra",
+  "foto": null,
+  "quando": "2026-12-24T18:40:29.909185+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Mecânico é baleado e morre em área dominada pelo tráfico na Serra",
+  "legenda": "Um mecânico de 36 anos morreu após ser baleado no bairro Jardim Tropical, na Serra, na Grande Vitória.\n\nA vítima estava em uma festa com amigos e desapareceu. O grupo começou a procurá-lo e o encontrou ferido por um disparo de arma de fogo na região conhecida como \"Matinha\", apontada como área do tráfico.\n\nOs amigos socorreram o homem de carro em direção à UPA de Carapina, com o apoio de uma viatura policial durante o trajeto na BR-101. Ele chegou à unidade sem vida e a Polícia Civil investiga o caso por meio da DHPP.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T18:40:29.909185+00:00",
+  "com_foto": true,
+  "msg_id": 544
  }
 }
