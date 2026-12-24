@@ -1,19 +1,4 @@
 {
- "13da67329c47": {
-  "id": "13da67329c47",
-  "link": "https://www.agazeta.com.br/es/politica/engenheiro-assume-a-secretaria-municipal-de-obras-de-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Engenheiro assume a Secretaria Municipal de Obras de Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798032575902_c0bd6884_7d3a_4e8f_9c3f_0965b5e92d4f.jpg",
-  "quando": "2026-12-23T13:33:38+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Novo secretário de Obras de Vitória é anunciado",
-  "legenda": "A Prefeitura de Vitória tem um novo titular na Secretaria Municipal de Obras.\n\nO anúncio foi feito pela prefeita Cris Samorini nesta quarta-feira (23).\n\nO cargo será ocupado pelo engenheiro civil e gestor público Luiz Otavio Machado de Carvalho, que possui mais de 30 anos de carreira na área.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T13:50:33.765302+00:00",
-  "com_foto": true,
-  "msg_id": 416
- },
  "80111ec18444": {
   "id": "80111ec18444",
   "link": "https://www.folhavitoria.com.br/tempo/inmet-alerta-para-grande-perigo-de-onda-de-calor-no-es-veja-cidades/",
@@ -1408,5 +1393,35 @@
   "criado_em": "2026-12-24T13:20:30.673192+00:00",
   "com_foto": true,
   "msg_id": 521
+ },
+ "72ec2eafa988": {
+  "id": "72ec2eafa988",
+  "link": "https://www.folhavitoria.com.br/economia/agronegocio/do-agro-a-mesa-veja-o-que-vai-pesar-no-bolso-do-capixaba-neste-fim-de-ano-e-como-economizar/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Do agro à mesa! Veja o que vai pesar no bolso do capixaba neste fim de ano e como economizar",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Ceia-mais-cara-1.jpg",
+  "quando": "2026-12-24T13:57:48+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Preço da ceia de Natal vai pesar mais no bolso do capixaba",
+  "legenda": "Preparar as refeições de Natal e Ano Novo vai exigir mais planejamento financeiro dos moradores do Estado.\n\nDados da Conab mostram que itens bastante consumidos, como o tomate e a cebola, ficaram consideravelmente mais caros nas centrais de abastecimento capixabas no último mês.\n\nPor outro lado, quem estiver disposto a alterar o cardápio encontra alívio no bolso em opções como a cenoura e o mamão, que registraram recuo nos valores.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T14:00:41.655249+00:00",
+  "com_foto": true,
+  "msg_id": 522
+ },
+ "f611a02a2fa5": {
+  "id": "f611a02a2fa5",
+  "link": "https://www.folhavitoria.com.br/tempo/vespera-de-natal-tem-previsao-de-36-c-e-alerta-de-onda-de-calor-segue-no-es/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Véspera de Natal tem previsão de 36 °C e alerta de onda de calor segue no ES",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Praia-da-Costa-5-Foto_-Thiago-Soares_-Folha-Vitoria-.jpg",
+  "quando": "2026-12-24T13:50:34+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Véspera de Natal tem previsão de 36 °C e alerta de onda de calor no ES",
+  "legenda": "O Espírito Santo enfrenta forte calor e tempo firme nesta véspera de Natal.\n\nAs temperaturas podem alcançar 36 °C nas áreas menos elevadas do Sul e Noroeste e 35 °C na Grande Vitória. O alerta de grande perigo para onda do Inmet atinge 54 municípios e segue válido até o dia 28 de dezembro.\n\nA Defesa Civil Estadual orienta a população a redobrar a hidratação e evitar exercícios físicos nas horas mais quentes do dia. Devido a um bloqueio atmosférico, o calor intenso pode persistir no Estado até o início de janeiro.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T14:00:41.655249+00:00",
+  "com_foto": true,
+  "msg_id": 523
  }
 }
