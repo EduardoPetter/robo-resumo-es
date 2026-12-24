@@ -1,19 +1,4 @@
 {
- "379fd1e88e0f": {
-  "id": "379fd1e88e0f",
-  "link": "https://www.folhavitoria.com.br/cotidiano/semana-da-engenharia-capixaba-debate-o-futuro-das-cidades-em-vitoria/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Semana da Engenharia Capixaba debate o futuro das cidades em Vitória",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/WhatsApp-Image-2026-12-23-at-12.48.13.jpeg",
-  "quando": "2026-12-23T16:03:20+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Semana da Engenharia debate cidades inteligentes e posse no CREA-ES",
-  "legenda": "A transformação urbana e o avanço das tecnologias estiveram no centro dos debates da Semana da Engenharia Capixaba 2026.\n\nO encontro ocorreu entre 15 e 17 de dezembro na Capital, reunindo pesquisadores e profissionais para discutir critérios de planejamento e gestão pública.\n\nA programação também foi marcada pela posse dos novos dirigentes do CREA-ES e da Mútua-ES, que assumem a gestão no triênio 2027–2029.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T16:16:25.543126+00:00",
-  "com_foto": true,
-  "msg_id": 438
- },
  "d0fc792bf565": {
   "id": "d0fc792bf565",
   "link": "https://www.vitoria.es.gov.br/noticia/vitoria-nomeia-200-professores-e-renova-1398-contratos-na-rede-municipal-de-ensino-58057",
@@ -1378,5 +1363,20 @@
   "criado_em": "2026-12-24T16:10:31.916375+00:00",
   "com_foto": true,
   "msg_id": 540
+ },
+ "4c28c6e8779b": {
+  "id": "4c28c6e8779b",
+  "link": "https://www.folhavitoria.com.br/trabalho/escala-5x2-feriado-pode-ser-considerado-uma-das-duas-folgas-semanais/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Escala 5×2: feriado pode ser considerado uma das duas folgas semanais?",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/calendario-dezembro-natal-escala-de-trabalho-folgas-5x2-6x1-1.jpg",
+  "quando": "2026-12-24T16:09:14+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Empresa pode considerar feriado como uma das folgas na escala 5x2",
+  "legenda": "Com a nova escala 5x2 e a proximidade de feriados como o Natal e o Ano-Novo, muitas dúvidas surgem sobre as regras de descanso para os trabalhadores.\n\nEspecialistas em direito trabalhista esclarecem que, como regra geral, o feriado e o repouso semanal remunerado são direitos distintos e não se confundem.\n\nCaso o feriado caia em um dia que já seria de folga, a empresa não tem obrigação de conceder outro dia de descanso em troca, a menos que haja trabalho efetivo na data.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T16:20:33.930092+00:00",
+  "com_foto": true,
+  "msg_id": 541
  }
 }
