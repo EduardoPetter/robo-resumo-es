@@ -1,19 +1,4 @@
 {
- "240793de56aa": {
-  "id": "240793de56aa",
-  "link": "https://www.folhavitoria.com.br/policia/e-voce-mesmo-jovem-e-chamado-pelo-nome-antes-de-ser-morto-em-cariacica/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "“É você mesmo”: jovem é chamado pelo nome antes de ser morto em Cariacica",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/hmc-rio-Marinho.png",
-  "quando": "2026-12-23T19:30:29+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Jovem de 22 anos é assassinado a tiros em Cariacica",
-  "legenda": "Um jovem de 22 anos foi assassinado na noite da última terça-feira (22) no bairro Rio Marinho, em Cariacica.\n\nSegundo testemunhas, Charley de Lisboa Ferreira havia saído de casa para ensinar um amigo a andar de moto. Um suspeito se aproximou, mandou o amigo descer, chamou a vítima pelo nome e disparou contra ela.\n\nO Serviço de Atendimento Móvel de Urgência foi acionado, mas o rapaz já estava sem vida. A Polícia Civil investiga o caso para identificar a autoria e a motivação do crime.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T19:40:33.929226+00:00",
-  "com_foto": true,
-  "msg_id": 464
- },
  "1a381743704c": {
   "id": "1a381743704c",
   "link": "https://www.vitoria.es.gov.br/noticia/arena-de-verao-2027-antecipa-estreia-para-1o-de-janeiro-com-tomate-e-viviane-miranda-58069",
@@ -1063,5 +1048,20 @@
   "criado_em": "2026-12-24T19:40:29.541286+00:00",
   "com_foto": true,
   "msg_id": 545
+ },
+ "6262b9040b49": {
+  "id": "6262b9040b49",
+  "link": "https://www.folhavitoria.com.br/policia/menino-de-joelhos-duas-horas-comer-bolo-em-vila-velha-mae-e-padrasto-presos/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Menino fica de joelhos por cerca de duas horas por comer bolo em Vila Velha; mãe e padrasto são presos",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Menino-de-joelhos.jpg",
+  "quando": "2026-12-24T19:47:04+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Mãe e padrasto são presos após submeterem criança a castigo extremo",
+  "legenda": "Uma criança de 11 anos foi submetida a um castigo severo por ter comido um pedaço de bolo reservado para a avó.\n\nO caso ocorreu no bairro Industrial, em Vila Velha. O menino foi obrigado a ficar de joelhos e virado para a parede por cerca de duas horas, sem poder se sentar.\n\nVizinhos flagraram a situação e acionaram a Polícia Militar. Mesmo com a chegada dos agentes, a criança resistiu em sair do local por medo de sofrer novas agressões.\n\nA mãe e o padrasto foram autuados em flagrante por maus-tratos com base na Lei Henry Borel e encaminhados ao presídio. O menino ficou sob os cuidados de uma tia materna.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T19:50:32.605055+00:00",
+  "com_foto": true,
+  "msg_id": 546
  }
 }
