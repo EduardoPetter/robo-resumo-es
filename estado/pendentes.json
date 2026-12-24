@@ -1,19 +1,4 @@
 {
- "471ef462b951": {
-  "id": "471ef462b951",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/show-de-shakira-no-es-e-cancelado-saiba-como-ter-o-reembolso-do-ingresso.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Show de Shakira no ES é cancelado; saiba como ter o reembolso do ingresso",
-  "foto": null,
-  "quando": "2026-12-23T15:20:36.059699+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Show de Shakira no Estádio Kleber Andrade é cancelado",
-  "legenda": "Os fãs capixabas não vão mais poder assistir à apresentação da cantora Shakira no Estádio Kleber Andrade, em Cariacica.\n\nA produção confirmou nesta quarta-feira (23) que o evento agendado para o dia 3 de janeiro foi cancelado de forma definitiva.\n\nA plataforma responsável pela venda dos bilhetes informou que a devolução do dinheiro será feita de maneira automática, sem a necessidade de solicitação por parte do público.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T15:20:36.059699+00:00",
-  "com_foto": true,
-  "msg_id": 430
- },
  "d7efb32036be": {
   "id": "d7efb32036be",
   "link": "https://www.es.gov.br/notificacoes-de-transito-serao-automaticamente-eletronicas",
@@ -1423,5 +1408,20 @@
   "criado_em": "2026-12-24T15:20:31.288978+00:00",
   "com_foto": true,
   "msg_id": 536
+ },
+ "36be1e2b47e0": {
+  "id": "36be1e2b47e0",
+  "link": "https://www.agazeta.com.br/agora/batida-entre-dois-carros-deixa-duas-pessoas-feridas-na-br-259-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Batida entre dois carros deixa duas pessoas feridas na BR 259",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798125091006_copia_de_novo_template_para_fotos_13.jpg",
+  "quando": "2026-12-24T15:21:34+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Colisão entre dois carros deixa duas pessoas feridas na BR 259",
+  "legenda": "Duas pessoas ficaram feridas após uma colisão entre dois carros na BR 259, no Noroeste do estado.\n\nO acidente aconteceu na manhã desta quinta-feira (24), no quilômetro 80 da rodovia, entre Colatina e Baixo Guandu. A Polícia Rodoviária Federal informou que o trecho precisou ser interditado para o atendimento da ocorrência.\n\nUma das vítimas, uma mulher de 59 anos, foi levada para o Hospital Silvio Avidos, em Colatina. A outra pessoa ferida foi socorrida por uma ambulância municipal. O tráfego no local já foi normalizado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T15:23:26.769479+00:00",
+  "com_foto": true,
+  "msg_id": 537
  }
 }
