@@ -1,34 +1,4 @@
 {
- "946f5920fc6a": {
-  "id": "946f5920fc6a",
-  "link": "https://www.folhavitoria.com.br/cultura/eventos/festa-de-reveillon-muda-para-camburi-e-reabre-vendas-nesta-quarta/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Festa de Réveillon muda para Camburi e reabre vendas nesta quarta",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/reveillon-1.jpg",
-  "quando": "2026-12-23T12:50:01+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Festa de Réveillon muda para a Praia de Camburi e retoma vendas",
-  "legenda": "A tradicional festa de Réveillon organizada pelo Cafe de La Musique mudou de endereço e agora será realizada na Praia de Camburi, em Vitória.\n\nO evento acontece no dia 31 de dezembro, a partir das 22h, no Oásis Beach Club. A programação conta com apresentações dos DJs KVSH e Fatsync, além de serviços de open bar, open food, café da manhã e queima de fogos.\n\nAs vendas de ingressos serão reabertas nesta quarta-feira (23), ao meio-dia, pela plataforma Zig.Tickets. Os organizadores informam que os bilhetes adquiridos anteriormente continuam válidos para o novo local, sem necessidade de troca.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T13:00:38.305350+00:00",
-  "com_foto": true,
-  "msg_id": 408
- },
- "cfd372c7b59f": {
-  "id": "cfd372c7b59f",
-  "link": "https://www.folhavitoria.com.br/tempo/vai-chover-no-natal-veja-previsao-do-tempo-para-o-espirito-santo/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Vai chover no Natal? Veja previsão do tempo para o Espírito Santo",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Praia-de-Manguinhos-Foto_-Thiago-Soares_-Folha-Vitoria-4.jpg",
-  "quando": "2026-12-23T12:47:09+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Onda de calor e tempo firme marcam o Natal no Espírito Santo",
-  "legenda": "O Natal no Espírito Santo será marcado por forte calor e tempo firme em todas as regiões do Estado.\n\nDe acordo com o Incaper e o Climatempo, a previsão indica predomínio de sol entre poucas nuvens e ausência de chuva nos próximos dias.\n\nAs temperaturas podem alcançar até 36 °C nas regiões Sul e Noroeste. Na Grande Vitória, os termômetros devem registrar máximas de até 35 °C devido a uma onda de calor influenciada por um sistema de alta pressão.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T13:00:38.305350+00:00",
-  "com_foto": true,
-  "msg_id": 409
- },
  "7ac4105e9628": {
   "id": "7ac4105e9628",
   "link": "https://www.folhavitoria.com.br/saude/hospitais-filantropicos-buscam-r-6-milhoes-em-emendas/",
@@ -1483,5 +1453,35 @@
   "criado_em": "2026-12-24T12:30:34.108369+00:00",
   "com_foto": true,
   "msg_id": 518
+ },
+ "1849752aec45": {
+  "id": "1849752aec45",
+  "link": "https://www.agazeta.com.br/anuario/portos-de-aguas-profundas-abrem-novos-horizontes-para-o-espirito-santo-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Portos de águas profundas abrem novos horizontes para o Espírito Santo",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796582353976_porto_imetame_divulgacao.jpg",
+  "quando": "2026-12-24T12:47:11+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Novos portos de águas profundas transformam a logística do Espírito Santo",
+  "legenda": "O Espírito Santo está redesenhando seu mapa logístico com bilhões de reais aplicados em portos de águas profundas e na modernização de terminais.\n\nDados do Observatório Findes apontam que o setor recebeu R$ 6,9 bilhões nos últimos seis anos, com outros R$ 20,2 bilhões em investimentos em andamento no Estado.\n\nCidades como Aracruz e Presidente Kennedy aceleram pacotes de obras para preparar a infraestrutura urbana e receber o impacto positivo da nova dinâmica econômica e geração de empregos.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T13:00:41.672178+00:00",
+  "com_foto": true,
+  "msg_id": 519
+ },
+ "0cb6d0610d84": {
+  "id": "0cb6d0610d84",
+  "link": "https://www.agazeta.com.br/ta-no-lucro/feriados-de-natal-e-ano-novo-podem-ser-usados-como-folga-na-escala-5x2-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Feriados de Natal e ano-novo podem ser usados como folga na escala 5X2?",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1794513298530_2021_07_07_carteira_de_trabalho_553126_article.jpg",
+  "quando": "2026-12-24T12:45:57+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Dúvidas sobre feriados e novas regras da escala 5x2 no trabalho",
+  "legenda": "As novas regras da escala 5x2 geram dúvidas sobre o uso dos feriados de Natal e Ano-Novo como dias de descanso.\n\nEspecialistas esclarecem que as empresas não podem contabilizar o feriado como substituto de uma das duas folgas semanais previstas na jornada.\n\nCaso o trabalhador seja convocado para atuar no feriado, ele tem direito à folga compensatória adicional ou ao pagamento em dobro pelo dia trabalhado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T13:00:41.672178+00:00",
+  "com_foto": true,
+  "msg_id": 520
  }
 }
