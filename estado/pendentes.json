@@ -1,19 +1,4 @@
 {
- "dcbcfa811647": {
-  "id": "dcbcfa811647",
-  "link": "https://www.vitoria.es.gov.br/noticia/casa-feliz-e-segura-garante-novo-lar-a-familia-que-vivia-em-porao-no-bairro-romao-58071",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Casa Feliz e Segura garante novo lar a família que vivia em porão no bairro Romão",
-  "foto": null,
-  "quando": "2026-12-23T21:10:34.009066+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Família que morava em porão recebe casa própria em Vitória",
-  "legenda": "Uma família que vivia em condições precárias em um porão no bairro Romão agora tem um lar definitivo.\n\nNesta quarta-feira (23), Jussara Francisco de Oliveira recebeu as chaves de sua nova casa, localizada no bairro Cruzamento, em Vitória.\n\nA conquista foi possível por meio do Bônus Moradia, um benefício do programa Casa Feliz e Segura. Como a antiga residência não podia ser reconstruída devido a riscos estruturais, a prefeitura concedeu um subsídio de R$ 100 mil para a compra do novo imóvel.\n\nAlém da casa com sala, cozinha, quarto, banheiro e área externa, a família também ganhou fogão, geladeira e smart TV para equipar o espaço.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T21:10:34.009066+00:00",
-  "com_foto": false,
-  "msg_id": 480
- },
  "48bb40fc31da": {
   "id": "48bb40fc31da",
   "link": "https://www.agazeta.com.br/mais-esportes/saf-da-desportiva-ferroviaria-e-assinada-nesta-terca-feira-1226",
@@ -973,5 +958,20 @@
   "criado_em": "2026-12-24T21:10:31.222655+00:00",
   "com_foto": true,
   "msg_id": 555
+ },
+ "7493107f8128": {
+  "id": "7493107f8128",
+  "link": "https://www.agazeta.com.br/ta-no-lucro/pix-mei-no-es-confira-como-vai-funcionar-o-auxilio-de-ate-r-5-mil-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Pix MEI no ES: veja como vai funcionar o auxílio de até R$ 5 mil",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796927111231_2023_02_09_golpes_financeiros_piramide_estelionato_dinheiro_974425_article.jpg",
+  "quando": "2026-12-24T21:20:01+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Pix MEI vai dar até R$ 5 mil a fundo perdido para empreendedores",
+  "legenda": "O governo federal planeja lançar o Pix MEI para apoiar microempreendedores individuais com recursos de até R$ 5 mil a fundo perdido.\n\nA iniciativa faz parte do programa ProsperaMEI e tem previsão de início para 2027, com foco principal em mulheres que faturam até R$ 40.500 por ano.\n\nO dinheiro deverá ser usado exclusivamente para aumentar a produtividade, como na compra de máquinas, ferramentas e melhoria da estrutura de trabalho.\n\nAté o fim de 2026, um edital deve detalhar as regras definitivas e os critérios de seleção para os interessados.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T21:20:27.595622+00:00",
+  "com_foto": true,
+  "msg_id": 556
  }
 }
