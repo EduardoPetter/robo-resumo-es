@@ -1,19 +1,4 @@
 {
- "ae94ff8dafa8": {
-  "id": "ae94ff8dafa8",
-  "link": "https://www.folhavitoria.com.br/cotidiano/natal-confira-o-que-funciona-e-o-que-nao-funciona-na-grande-vitoria/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Natal: confira o que funciona e o que não funciona na Grande Vitória",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Shopping-Vitoria-Natal.jpg",
-  "quando": "2026-12-23T12:00:00+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "O que abre e o que fecha na Grande Vitória durante o Natal",
-  "legenda": "Confira como fica o funcionamento dos serviços na Grande Vitória durante o Natal.\n\nNa véspera, dia 24, haverá expediente reduzido ou ponto facultativo em vários órgãos. No dia 25, feriado, apenas os atendimentos essenciais serão mantidos.\n\nPrefeituras, saúde, coleta de lixo e plantões funcionam em esquemas especiais para atender a população.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T12:20:33.238338+00:00",
-  "com_foto": true,
-  "msg_id": 405
- },
  "51a5f7786687": {
   "id": "51a5f7786687",
   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/mulher-e-agredida-pelo-companheiro-mantida-presa-em-casa-por-uma-semana-e-proibida-de-sair-para-trabalhar-em-cariacica.ghtml",
@@ -1468,5 +1453,50 @@
   "criado_em": "2026-12-24T12:20:33.047045+00:00",
   "com_foto": true,
   "msg_id": 515
+ },
+ "db7d83fc10fb": {
+  "id": "db7d83fc10fb",
+  "link": "https://www.agazeta.com.br/es/cotidiano/multas-de-transito-terao-notificacoes-digitais-a-partir-de-janeiro-veja-regras-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Multas de trânsito terão notificações digitais a partir de janeiro; veja regras",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798115346239_untitled_1920_x_1080_px_47.jpg",
+  "quando": "2026-12-24T12:30:16+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Multas de trânsito passam a ter notificações digitais em 2027",
+  "legenda": "A partir de 2027, as multas de trânsito em todo o país serão notificadas de forma eletrônica como regra.\n\nSegundo o Detran-ES, os condutores serão cadastrados automaticamente no Sistema de Notificação Eletrônica através do aplicativo CNH do Brasil.\n\nQuem preferir continuar recebendo os avisos impressos pelos Correios precisará solicitar a manutenção do envio postal pelos canais oficiais.\n\nA mudança foi estabelecida por lei federal e o órgão estadual reforça a importância de manter os cadastros atualizados.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T12:30:34.108369+00:00",
+  "com_foto": true,
+  "msg_id": 516
+ },
+ "9141f76f5a9f": {
+  "id": "9141f76f5a9f",
+  "link": "https://www.folhavitoria.com.br/cotidiano/caixinha-de-som-pode-gerar-multa-de-ate-r-10-mil-em-praias-da-serra-veja-regras/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Caixinha de som pode gerar multa de até R$ 10 mil em praias da Serra; veja regras",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Praia-de-Manguinhos-Foto_-Thiago-Soares_-Folha-Vitoria-4.jpg",
+  "quando": "2026-12-24T12:27:16+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Uso de caixas de som nas praias da Serra pode gerar multa de R$ 10 mil",
+  "legenda": "Quem for curtir o verão nas praias da Serra precisa redobrar a atenção para não extrapolar as regras de convivência e acabar com o bolso vazio.\n\nO uso de caixas de som sem permissão na faixa de areia pode render multas que chegam a R$ 10 mil, além da apreensão do aparelho. A punição vale independentemente do volume do equipamento e busca garantir o sossego público.\n\nA prefeitura também reforça a proibição de animais domésticos na areia, o trânsito de veículos no local e a realização de churrascos em áreas de restinga. Denúncias podem ser feitas pelo Disque-Silêncio municipal.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T12:30:34.108369+00:00",
+  "com_foto": true,
+  "msg_id": 517
+ },
+ "ddb31bd6ce3c": {
+  "id": "ddb31bd6ce3c",
+  "link": "https://www.folhavitoria.com.br/cotidiano/ntre-plantoes-e-saudade-conheca-as-historias-de-quem-trabalha-no-natal-no-es/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "ntre plantões e saudade: conheça as histórias de quem trabalha no Natal no ES",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/A-tecnica-de-enfermagem-Maria-Izabel-Morosini-e-a-atendente-de-pedagio-Jessica-dos-Santos-Silva-estao-entre-os-profissionais-que-passarao-o-Natal-trabalhando.jpg",
+  "quando": "2026-12-24T12:21:34+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Trabalhadores do ES contam como é atuar em plantões no Natal",
+  "legenda": "Enquanto muitos celebram em família, profissionais de rodovias e hospitais no Espírito Santo garantem os serviços essenciais durante o Natal.\n\nAtendentes de pedágio, técnicas de enfermagem e assistentes sociais ajustam as comemorações para antes ou depois dos plantões.\n\nNos postos de trabalho e unidades de saúde, equipes compartilham ceias improvisadas e buscam trazer acolhimento para quem passa a data longe de casa.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T12:30:34.108369+00:00",
+  "com_foto": true,
+  "msg_id": 518
  }
 }
