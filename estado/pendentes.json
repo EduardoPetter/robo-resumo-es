@@ -1,34 +1,4 @@
 {
- "91fe4c3e6a73": {
-  "id": "91fe4c3e6a73",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/jovem-e-morto-com-um-tiro-na-cabeca-apos-ser-identificado-por-suspeito-no-meio-da-rua-em-cariacica.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Jovem é morto com um tiro na cabeça após ser identificado por suspeito no meio da rua em Cariacica",
-  "foto": null,
-  "quando": "2026-12-23T14:40:27.719268+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Jovem de 20 anos é assassinado a tiros em Cariacica",
-  "legenda": "Um jovem de 20 anos foi assassinado com um tiro na cabeça no bairro Rio Marinho, em Cariacica, na noite da última terça-feira (22).\n\nCharlei Lisboa Filho estava em uma calçada acompanhado de um amigo, após passarem a tarde juntos, quando um homem se aproximou e perguntou pela vítima.\n\nAssim que o jovem foi identificado, o suspeito efetuou o disparo e fugiu a pé. A Polícia Civil investiga o caso, mas até o momento nenhum suspeito foi localizado.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T14:40:27.719268+00:00",
-  "com_foto": true,
-  "msg_id": 424
- },
- "81b5e4656c04": {
-  "id": "81b5e4656c04",
-  "link": "https://www.agazeta.com.br/agora/jovem-e-surpreendido-e-executado-com-tiro-na-cabeca-em-cariacica-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Jovem é surpreendido e executado com tiro na cabeça em Cariacica",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798035702752_copia_de_template_radar_a_gazeta_30.jpg",
-  "quando": "2026-12-23T14:37:08+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Jovem de 20 anos é executado a tiros em Cariacica",
-  "legenda": "Um jovem de 20 anos foi morto a tiros na noite de terça-feira (22) no bairro Rio Marinho, em Cariacica.\n\nCharlei Lisboa Filho estava em uma calçada ao lado de um amigo quando foi surpreendido por um criminoso armado, que perguntou a sua identidade antes de disparar contra sua cabeça.\n\nA família informou não saber a motivação do crime. O caso é investigado pela Divisão Especializada de Homicídios e Proteção à Pessoa de Cariacica.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-23T14:40:27.719268+00:00",
-  "com_foto": true,
-  "msg_id": 425
- },
  "054cb5d9c7fc": {
   "id": "054cb5d9c7fc",
   "link": "https://www.vitoria.es.gov.br/noticia/prefeita-cris-samorini-entrega-cozinha-comunitaria-e-amplia-seguranca-alimentar-em-vitoria-58044",
@@ -1408,5 +1378,35 @@
   "criado_em": "2026-12-24T14:20:36.413165+00:00",
   "com_foto": true,
   "msg_id": 526
+ },
+ "b08ddc1f0a23": {
+  "id": "b08ddc1f0a23",
+  "link": "https://www.agazeta.com.br/es/transito/motorista-bate-em-moto-atinge-carro-e-capota-apos-tentar-fugir-em-colatina-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Motorista bate em moto, atinge carro e capota após tentar fugir em Colatina",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798119626072_copia_de_novo_template_para_fotos_11.jpg",
+  "quando": "2026-12-24T14:32:33+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Motorista embriagado capota carro após acidente em Colatina",
+  "legenda": "Um motorista foi preso em flagrante após provocar uma série de acidentes e capotar o próprio veículo na noite de quarta-feira, em Colatina.\n\nA sequência de ocorrências começou no bairro Maria Ismênia, quando o condutor bateu na traseira de uma moto, ferindo uma das ocupantes, e fugiu sem prestar socorro. Na fuga, ele colidiu contra um carro estacionado e capotou.\n\nPopulares contiveram o homem até a chegada da Polícia Militar. Ele apresentava sinais de embriaguez, recusou o bafômetro, mas confessou ter consumido cerveja.\n\nO suspeito foi autuado por lesão corporal culposa, fuga do local e embriaguez ao volante, sendo levado para o sistema prisional.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T14:40:30.082726+00:00",
+  "com_foto": true,
+  "msg_id": 527
+ },
+ "f2641f1f9f53": {
+  "id": "f2641f1f9f53",
+  "link": "https://www.agazeta.com.br/es/policia/homem-e-preso-apos-agredir-esposa-e-ameacar-os-filhos-na-serra-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Homem é preso após agredir esposa e ameaçar os filhos na Serra",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1776429216395_viaturas_da_policia_militar_2063138.jpg",
+  "quando": "2026-12-24T14:21:51+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Homem é preso na Serra após agredir esposa e ameaçar filhos",
+  "legenda": "Um homem de 38 anos foi preso após agredir a esposa e ameaçar matar os filhos na Serra.\n\nO caso aconteceu na noite de quarta-feira (23), no bairro Lagoa de Jacaraípe. A vítima já possuía uma medida protetiva contra o agressor.\n\nQuando a Polícia Militar chegou ao local, o suspeito estava armado com uma faca e avançou contra os agentes, sendo contido com arma de choque e spray de pimenta.\n\nEle foi levado para a Delegacia Regional da Serra e autuado em flagrante por diversos crimes, incluindo descumprimento de medida protetiva e violência doméstica.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-24T14:40:30.082726+00:00",
+  "com_foto": true,
+  "msg_id": 528
  }
 }
