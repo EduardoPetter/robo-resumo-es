@@ -1,19 +1,4 @@
 {
- "4c28c6e8779b": {
-  "id": "4c28c6e8779b",
-  "link": "https://www.folhavitoria.com.br/trabalho/escala-5x2-feriado-pode-ser-considerado-uma-das-duas-folgas-semanais/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Escala 5×2: feriado pode ser considerado uma das duas folgas semanais?",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/calendario-dezembro-natal-escala-de-trabalho-folgas-5x2-6x1-1.jpg",
-  "quando": "2026-12-24T16:09:14+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Empresa pode considerar feriado como uma das folgas na escala 5x2",
-  "legenda": "Com a nova escala 5x2 e a proximidade de feriados como o Natal e o Ano-Novo, muitas dúvidas surgem sobre as regras de descanso para os trabalhadores.\n\nEspecialistas em direito trabalhista esclarecem que, como regra geral, o feriado e o repouso semanal remunerado são direitos distintos e não se confundem.\n\nCaso o feriado caia em um dia que já seria de folga, a empresa não tem obrigação de conceder outro dia de descanso em troca, a menos que haja trabalho efetivo na data.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T16:20:33.930092+00:00",
-  "com_foto": true,
-  "msg_id": 541
- },
  "0d229ab33a3b": {
   "id": "0d229ab33a3b",
   "link": "https://www.agazeta.com.br/es/politica/justica-manda-prefeitura-de-vila-velha-pagar-r-56-6-mil-a-ex-vereador-1226",
@@ -478,5 +463,20 @@
   "criado_em": "2026-12-25T15:20:30.251389+00:00",
   "com_foto": true,
   "msg_id": 586
+ },
+ "793a3a9f185e": {
+  "id": "793a3a9f185e",
+  "link": "https://www.agazeta.com.br/es/policia/mae-e-padrasto-sao-presos-apos-obrigar-menino-a-ficar-ajoelhado-de-castigo-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Mãe e padrasto são presos após obrigar menino a ficar ajoelhado de castigo",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1774834700000_2025_03_25_crianca_e_abandonada_em_carro_de_aplicativo_e_reintegrada_a_familia_pelo_conselho_tutelar_de_vila_velha_2662180_article.webp",
+  "quando": "2026-12-25T16:10:58+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Mãe e padrasto são presos em Vila Velha por maus-tratos a criança",
+  "legenda": "Um menino de 11 anos foi resgatado após ser obrigado a ficar de joelhos como castigo em Vila Velha, na tarde de quarta-feira (23).\n\nA Polícia Militar foi acionada por vizinhos que presenciaram a situação e relataram que as agressões e punições severas eram recorrentes.\n\nA criança estava trancada no imóvel e com medo de desobedecer à ordem do padrasto, que contou com o consentimento da mãe.\n\nOs dois suspeitos foram presos em flagrante e encaminhados ao sistema prisional. O menino foi retirado do local em segurança e entregue aos cuidados de familiares com o acompanhamento do Conselho Tutelar.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T16:30:37.534550+00:00",
+  "com_foto": true,
+  "msg_id": 587
  }
 }
