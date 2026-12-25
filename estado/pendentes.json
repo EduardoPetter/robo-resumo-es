@@ -1,34 +1,4 @@
 {
- "0d7c3ff74b75": {
-  "id": "0d7c3ff74b75",
-  "link": "https://www.folhavitoria.com.br/esportes/red-bull-bragantino-contrata-destaque-capixaba-em-definitivo/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Red Bull Bragantino contrata destaque capixaba em definitivo",
-  "foto": "https://www.folhavitoria.com.br/uploads.folhavitoria.com.br/imagens/2026/12/Ana-Carla_Red-Bull-Bragantino-1536x864.jpg",
-  "quando": "2026-12-24T19:52:51+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Meio-campista capixaba é contratada em definitivo pelo Bragantino",
-  "legenda": "Uma atleta capixaba garantiu seu espaço definitivo no futebol paulista.\n\nA meio-campista Marzia Raposo, de 22 anos, foi contratada em definitivo pelo Red Bull Bragantino após atuar por empréstimo do Internacional.\n\nA jogadora é apontada como um dos nomes cotados para o próximo ciclo da seleção brasileira feminina após a Copa do Mundo de 2027.\n\nAlém de Marzia, o clube paulista conta com outras três atletas do Espírito Santo em seu elenco: a goleira Karol Alves, a lateral Carol Tavares e a meio-campista Ana Carla.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T20:00:39.384524+00:00",
-  "com_foto": true,
-  "msg_id": 547
- },
- "d74b385b7f86": {
-  "id": "d74b385b7f86",
-  "link": "https://www.agazeta.com.br/agora/br-101-prf-flagra-629-veiculos-acima-do-limite-de-velocidade-entre-iconha-e-guarapari-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "BR 101: PRF flagra 629 veículos acima do limite de velocidade entre Iconha e Guarapari",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798141546011_design_sem_nome_31.png",
-  "quando": "2026-12-24T20:04:18+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Ônibus clandestino com 29 passageiros é retido pela PRF em Linhares",
-  "legenda": "Um ônibus irregular que transportava 29 passageiros foi interceptado pela Polícia Rodoviária Federal em Linhares.\n\nO veículo foi abordado durante as fiscalizações de fim de ano e viajava com o tacógrafo vencido, registrando velocidades de até 120 km/h. A operação também identificou que o transporte não possuía autorização da ANTT, seguro ou lista de passageiros.\n\nOs ocupantes relataram ter pago R$ 700 pelas passagens com embarques em locais não autorizados. O ônibus foi escoltado até a rodoviária do município para que os viajantes fossem transferidos para um transporte regularizado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T20:10:28.855771+00:00",
-  "com_foto": true,
-  "msg_id": 548
- },
  "756cb0ae9d16": {
   "id": "756cb0ae9d16",
   "link": "https://www.agazeta.com.br/ta-no-lucro/ganhou-presente-de-natal-e-nao-serviu-veja-como-fazer-a-troca-1226",
@@ -613,5 +583,20 @@
   "criado_em": "2026-12-25T20:00:37.173770+00:00",
   "com_foto": true,
   "msg_id": 601
+ },
+ "173ef9e47734": {
+  "id": "173ef9e47734",
+  "link": "https://www.agazeta.com.br/es/cotidiano/dia-de-natal-com-sol-calor-e-praias-lotadas-em-vitoria-veja-imagens-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Dia de Natal com sol, calor e praias lotadas em Vitória; veja imagens",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798227343545_whatsapp_image_2026_12_25_at_12.jpeg",
+  "quando": "2026-12-25T20:01:46+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Praias de Vitória ficam lotadas no feriado de Natal",
+  "legenda": "O feriado de Natal foi de sol forte e praias lotadas na Capital.\n\nMoradores e turistas aproveitaram o tempo aberto e as altas temperaturas desta sexta-feira (25) para buscar refresco no mar.\n\nO grande movimento tomou conta da orla ao longo do dia com pessoas em busca de lazer à beira-mar.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T20:10:29.004657+00:00",
+  "com_foto": true,
+  "msg_id": 602
  }
 }
