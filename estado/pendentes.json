@@ -1,34 +1,4 @@
 {
- "d8edfb8805fa": {
-  "id": "d8edfb8805fa",
-  "link": "https://www.agazeta.com.br/agora/prf-flagra-onibus-clandestino-vindo-do-ceara-a-120-km-h-em-linhares-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "PRF flagra ônibus clandestino vindo do Ceará a 120 km/h em Linhares",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798120584422_copia_de_novo_template_para_fotos_12.jpg",
-  "quando": "2026-12-24T14:43:26+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Ônibus clandestino é retido a 120 km/h pela PRF em Linhares",
-  "legenda": "Um ônibus que operava de forma clandestina foi interceptado pela Polícia Rodoviária Federal em Linhares durante a Operação Natal 2026.\n\nO veículo havia saído do Ceará com destino ao Rio de Janeiro transportando 29 passageiros. Os agentes constataram que o automóvel trafegava a 120 km/h e apresentava diversas irregularidades, como tacógrafo vencido e para-brisa danificado.\n\nA viagem era comercializada sem autorização da ANTT, sem seguro e sem lista de passageiros, cobrando R$ 700 de cada ocupante. O ônibus foi escoltado até a rodoviária local para a transferência dos viajantes a um transporte regularizado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T14:50:29.798924+00:00",
-  "com_foto": true,
-  "msg_id": 532
- },
- "1e74ec15158a": {
-  "id": "1e74ec15158a",
-  "link": "https://www.agazeta.com.br/agora/homem-e-detido-apos-atirar-e-ferir-duas-pessoas-na-serra-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Homem é detido após atirar e ferir duas pessoas na Serra",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1778501558352_dsc_1483.jpg",
-  "quando": "2026-12-24T14:42:32+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem baleia duas pessoas e é contido por moradores na Serra",
-  "legenda": "Um homem foi detido após balear duas pessoas na madrugada desta quinta-feira (24), no bairro Campinho da Serra I, na Serra.\n\nDe acordo com a Polícia Militar, o suspeito efetuou os disparos e tentou fugir a pé, mas acabou sendo contido por moradores da região até a chegada da viatura.\n\nAs vítimas feridas foram socorridas por populares e encaminhadas para a Unidade de Pronto Atendimento de Serra Sede. Com o suspeito, os militares apreenderam uma pistola calibre 9 milímetros, carregadores e munições.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T14:50:29.798924+00:00",
-  "com_foto": true,
-  "msg_id": 533
- },
  "ed6c9fd59c32": {
   "id": "ed6c9fd59c32",
   "link": "https://www.folhavitoria.com.br/policia/foragido-apontado-como-lider-do-trafico-no-morro-do-alagoano-e-preso-em-vitoria/",
@@ -568,5 +538,20 @@
   "criado_em": "2026-12-25T14:30:36.182029+00:00",
   "com_foto": true,
   "msg_id": 577
+ },
+ "e67055fd8941": {
+  "id": "e67055fd8941",
+  "link": "https://www.agazeta.com.br/es/cotidiano/terceira-ponte-e-ciclovia-da-vida-terao-novos-paineis-ate-janeiro-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Terceira Ponte e Ciclovia da Vida terão novos painéis até janeiro",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1794513412491_2021_06_14_movimentacao_de_veiculos_na_terceira_ponte_534744_article.jpeg",
+  "quando": "2026-12-25T14:36:10+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Novos painéis chegam à Terceira Ponte e à Ciclovia da Vida até janeiro",
+  "legenda": "A Terceira Ponte e a Ciclovia da Vida vão contar com quatro novos painéis eletrônicos de mensagens até o final de janeiro de 2027.\n\nO contrato de R$ 1,148 milhão foi assinado pela Ceturb-ES em 15 de dezembro e prevê a locação de seis equipamentos durante 24 meses. Além dos quatro modelos fixos, dois aparelhos móveis ficarão disponíveis para uso conforme a necessidade operacional.\n\nDos equipamentos fixos, dois vão substituir os painéis atuais da Terceira Ponte e dois serão instalados na Ciclovia da Vida. Já os dois painéis existentes na Rodovia do Sol serão retirados sem reposição prevista neste contrato.\n\nDe acordo com a Ceturb-ES, a medida busca melhorar a comunicação e a segurança nas vias por meio de alertas sobre o trânsito e orientações aos motoristas.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T14:50:30.670782+00:00",
+  "com_foto": true,
+  "msg_id": 579
  }
 }
