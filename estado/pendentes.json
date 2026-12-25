@@ -1,19 +1,4 @@
 {
- "6432d2cc2d21": {
-  "id": "6432d2cc2d21",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/24/mecanico-e-encontrado-baleado-em-area-dominada-pelo-trafico-e-morre-a-caminho-do-hospital-na-serra.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Mecânico é encontrado baleado em área dominada pelo tráfico e morre a caminho do hospital na Serra",
-  "foto": null,
-  "quando": "2026-12-24T18:40:29.909185+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Mecânico é baleado e morre em área dominada pelo tráfico na Serra",
-  "legenda": "Um mecânico de 36 anos morreu após ser baleado no bairro Jardim Tropical, na Serra, na Grande Vitória.\n\nA vítima estava em uma festa com amigos e desapareceu. O grupo começou a procurá-lo e o encontrou ferido por um disparo de arma de fogo na região conhecida como \"Matinha\", apontada como área do tráfico.\n\nOs amigos socorreram o homem de carro em direção à UPA de Carapina, com o apoio de uma viatura policial durante o trajeto na BR-101. Ele chegou à unidade sem vida e a Polícia Civil investiga o caso por meio da DHPP.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T18:40:29.909185+00:00",
-  "com_foto": true,
-  "msg_id": 544
- },
  "7f386af4d934": {
   "id": "7f386af4d934",
   "link": "https://www.agazeta.com.br/es/transito/acidente-mata-piloto-e-garupa-de-moto-em-estrada-de-itarana-1226",
@@ -568,5 +553,35 @@
   "criado_em": "2026-12-25T18:40:28.166186+00:00",
   "com_foto": true,
   "msg_id": 595
+ },
+ "592ac563fda5": {
+  "id": "592ac563fda5",
+  "link": "https://www.folhavitoria.com.br/economia/pix-do-banestes-apresenta-instabilidade-e-gera-reclamacoes-de-clientes/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Pix do Banestes apresenta instabilidade e gera reclamações de clientes",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Grafico-do-Downdetector-mostra-pico-de-notificacoes-de-falhas-relacionadas-ao-Banestes-por-volta-das-10-horas-desta-sexta-feira-25.jpg",
+  "quando": "2026-12-25T18:44:55+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Sistema Pix do Banestes apresenta instabilidade no Estado",
+  "legenda": "Clientes do Banestes enfrentam dificuldades para realizar operações via Pix pelo aplicativo do banco.\n\nA instabilidade foi registrada nos últimos dias e se agravou às vésperas do Natal, gerando reclamações de usuários que tentavam realizar pagamentos.\n\nO banco informou que equipes técnicas trabalham na manutenção necessária para restabelecer o sistema, com previsão de normalização ainda nesta sexta-feira.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T18:50:35.480332+00:00",
+  "com_foto": true,
+  "msg_id": 596
+ },
+ "f8e979f9a9b6": {
+  "id": "f8e979f9a9b6",
+  "link": "https://www.folhavitoria.com.br/transito/interdicao-no-sambao-do-povo-e-reprogramada-para-segunda-feira-veja-trecho/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Interdição no Sambão do Povo é reprogramada para segunda-feira; veja trecho",
+  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2026/02/Sambao-do-Povo-mudancas-no-transito-.jpg",
+  "quando": "2026-12-25T18:42:50+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Trânsito no Sambão do Povo tem interdição adiada para segunda-feira",
+  "legenda": "Motoristas que passam pela região do Sambão do Povo devem redobrar a atenção a partir da próxima semana.\n\nA interdição total da Avenida Dário Lourenço de Souza foi reprogramada para iniciar às 7h de segunda-feira (28).\n\nO bloqueio acontece entre a Rua Dom Benedito e a Rua Engenheiro Manoel dos Passos Barros para a montagem das estruturas do Carnaval de Vitória 2027.\n\nA interdição segue prevista até o dia 1º de março e os condutores devem utilizar rotas alternativas indicadas pela sinalização temporária.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T18:50:35.480332+00:00",
+  "com_foto": true,
+  "msg_id": 597
  }
 }
