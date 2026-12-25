@@ -1,34 +1,4 @@
 {
- "0d229ab33a3b": {
-  "id": "0d229ab33a3b",
-  "link": "https://www.agazeta.com.br/es/politica/justica-manda-prefeitura-de-vila-velha-pagar-r-56-6-mil-a-ex-vereador-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Justiça manda Prefeitura de Vila Velha pagar R$ 56,6 mil a ex-vereador",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1775077038384_2020_12_15_vereador_bruno_lorenzutti_podemos_383170_article.jpg",
-  "quando": "2026-12-24T16:22:45+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Prefeitura de Vila Velha deve pagar R$ 56 mil a ex-vereador",
-  "legenda": "A Justiça do Espírito Santo determinou que a Prefeitura de Vila Velha pague R$ 56,6 mil ao ex-vereador e servidor efetivo Bruno Lorenzutti.\n\nO valor é referente a diferenças salariais causadas por um reenquadramento na carreira de agente de fiscalização pública. A decisão também obriga o município a ajustar a remuneração do servidor.\n\nA administração municipal informou que vai analisar a sentença para decidir se irá recorrer da decisão judicial.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T16:30:56.147615+00:00",
-  "com_foto": true,
-  "msg_id": 542
- },
- "b09130bee5e5": {
-  "id": "b09130bee5e5",
-  "link": "https://www.folhavitoria.com.br/cotidiano/pedreiro-morre-eletrocutado-durante-obra-em-vila-velha/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Pedreiro morre eletrocutado durante obra em Vila Velha",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Incendio-em-caminhao-Foto-Thiago-Soares-Folha-Vitoria-1.jpg",
-  "quando": "2026-12-24T16:27:26+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Pedreiro morre eletrocutado em fachada de casa em Vila Velha",
-  "legenda": "Um trabalhador morreu após receber uma descarga elétrica enquanto reformava a fachada de um imóvel em Vila Velha.\n\nAgenilton estava em um andaime no bairro Pontal das Garças quando o equipamento usado no reboco encostou na fiação de alta tensão.\n\nO Corpo de Bombeiros e o Samu foram acionados, mas ele não resistiu. Conhecido na região, o profissional era querido pelos moradores e deixou esposa e filhos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T16:40:29.099979+00:00",
-  "com_foto": true,
-  "msg_id": 543
- },
  "6432d2cc2d21": {
   "id": "6432d2cc2d21",
   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/24/mecanico-e-encontrado-baleado-em-area-dominada-pelo-trafico-e-morre-a-caminho-do-hospital-na-serra.ghtml",
@@ -478,5 +448,20 @@
   "criado_em": "2026-12-25T16:30:37.534550+00:00",
   "com_foto": true,
   "msg_id": 587
+ },
+ "6c1033a0064b": {
+  "id": "6c1033a0064b",
+  "link": "https://www.agazeta.com.br/es/cotidiano/lojistas-dos-terminais-do-transcol-tem-30-dias-para-desocupar-espacos-ja-licitados-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Lojistas dos terminais do Transcol têm 30 dias para desocupar espaços já licitados",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798216562748_montagem_com_5_fotos_8.jpg",
+  "quando": "2026-12-25T16:38:59+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Lojistas dos terminais do Transcol devem deixar lojas licitadas",
+  "legenda": "Lojistas que ocupam espaços comerciais nos terminais do Sistema Transcol na Grande Vitória terão 30 dias para desocupar voluntariamente os locais que já possuem novos vencedores em licitação.\n\nA decisão foi formalizada após um acordo mediado pelo Ministério Público do Estado do Espírito Santo, colocando fim a um litígio que se arrastava desde 2013 entre a Companhia Estadual de Transportes Coletivos de Passageiros do Espírito Santo e a associação que representa os comerciantes.\n\nCom o acerto, os lojistas em débito com o poder público deverão quitar suas dívidas pendentes, havendo possibilidade de parcelamento e uso de valores depositados em juízo. Aqueles que desejarem continuar operando nos terminais poderão permanecer caso vençam as novas licitações ou se não houver outros proponentes para os locais.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T16:40:29.281579+00:00",
+  "com_foto": true,
+  "msg_id": 588
  }
 }
