@@ -1,34 +1,4 @@
 {
- "996ac19cbd75": {
-  "id": "996ac19cbd75",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/24/dois-jovens-sao-mortos-em-ataque-a-tiros-na-frente-de-distribuidora-de-bebidas-em-vila-velha.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Dois jovens são mortos em ataque a tiros na frente de distribuidora de bebidas em Vila Velha",
-  "foto": null,
-  "quando": "2026-12-24T22:40:29.713359+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Dois jovens são mortos a tiros em Vila Velha",
-  "legenda": "Dois jovens de 22 anos foram mortos a tiros na frente de uma distribuidora de bebidas em Vila Velha, nesta quinta-feira (24).\n\nDe acordo com testemunhas, as vítimas foram surpreendidas por dois homens que passaram em uma moto e dispararam contra o estabelecimento.\n\nOs rapazes tentaram correr, mas não resistiram aos ferimentos e morreram na rua. A polícia investiga o caso e suspeita de envolvimento do tráfico de drogas, mas nenhum suspeito foi preso até o momento.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T22:40:29.713359+00:00",
-  "com_foto": true,
-  "msg_id": 559
- },
- "9a268ae8b27a": {
-  "id": "9a268ae8b27a",
-  "link": "https://www.folhavitoria.com.br/meio-ambiente/es-entra-em-programa-de-r-618-milhoes-para-recuperar-areas-do-rio-doce/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "ES entra em programa de R$ 618 milhões para recuperar áreas do Rio Doce",
-  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2025/11/Lama-Rio-Doce-Mariana.jpg",
-  "quando": "2026-12-24T22:31:31+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "ES integra programa de R$ 618 milhões para recuperar Bacia do Rio Doce",
-  "legenda": "O Espírito Santo foi incluído no maior edital de restauração ambiental do país, com investimentos de até R$ 618,75 milhões.\n\nA iniciativa, divulgada pelo BNDES e pelo Ministério do Meio Ambiente, busca recuperar 12,5 mil hectares na Bacia do Rio Doce.\n\nOs recursos vêm do Fundo Rio Doce, criado após o acordo para reparar os danos do rompimento da barragem de Mariana.\n\nO programa também exige a compra de insumos e contratação de serviços na própria região para estimular a economia local.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-24T22:40:29.713359+00:00",
-  "com_foto": true,
-  "msg_id": 560
- },
  "0bf536095568": {
   "id": "0bf536095568",
   "link": "https://www.agazeta.com.br/agora/fora-do-ar-1226",
@@ -583,5 +553,20 @@
   "criado_em": "2026-12-25T22:20:31.114410+00:00",
   "com_foto": true,
   "msg_id": 611
+ },
+ "f19f09daa9ec": {
+  "id": "f19f09daa9ec",
+  "link": "https://www.agazeta.com.br/es/politica/vereadores-querem-auxilio-extra-de-quase-r-2-mil-para-eles-mesmos-no-es-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Vereadores querem auxílio extra de quase R$ 2 mil para eles mesmos no ES",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1777570449593_img_drone_conceicao_gmd_reg_24_04_26.jpg",
+  "quando": "2026-12-25T22:31:20+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Projeto propõe auxílio-alimentação extra de quase R$ 2 mil para vereadores",
+  "legenda": "Vereadores de Conceição da Barra podem passar a receber uma parcela extra de auxílio-alimentação em dezembro.\n\nA proposta foi apresentada pela Mesa Diretora da Câmara Municipal e prevê um pagamento adicional estimado em R$ 1.928,89 para cada parlamentar no último mês do ano.\n\nAtualmente, o benefício extra de fim de ano é pago apenas aos servidores do Legislativo. Se aprovada, a medida vai gerar um impacto financeiro anual de cerca de R$ 21,2 mil aos cofres públicos.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-25T22:40:34.758443+00:00",
+  "com_foto": true,
+  "msg_id": 612
  }
 }
