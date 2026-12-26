@@ -1,19 +1,4 @@
 {
- "b8286f01d4df": {
-  "id": "b8286f01d4df",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/25/natal-sem-pix-clientes-do-banestes-relatam-servico-indisponivel-para-pagamentos.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Natal sem Pix: clientes do Banestes relatam serviço indisponível para pagamentos há 2 dias",
-  "foto": null,
-  "quando": "2026-12-25T14:10:31.342565+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Clientes do Banestes relatam falha no Pix no Natal",
-  "legenda": "Clientes do Banestes enfrentaram problemas para realizar transações via Pix no aplicativo do banco entre os dias 24 e 25 de dezembro.\n\nA instabilidade gerou reclamações nas redes sociais por parte de consumidores que não conseguiram fazer compras ou pagar contas durante o feriado.\n\nProcurado, o banco informou que a suspensão ocorreu por causa de procedimentos de manutenção nos sistemas e que as equipes técnicas trabalharam para restabelecer o serviço.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T14:10:31.342565+00:00",
-  "com_foto": true,
-  "msg_id": 575
- },
  "444ebc1e0775": {
   "id": "444ebc1e0775",
   "link": "https://www.agazeta.com.br/es/transito/mulher-morre-apos-acidente-entre-carro-e-moto-em-linhares-1226",
@@ -733,5 +718,20 @@
   "criado_em": "2026-12-26T14:00:43.015234+00:00",
   "com_foto": true,
   "msg_id": 638
+ },
+ "73520f4d43a2": {
+  "id": "73520f4d43a2",
+  "link": "https://www.agazeta.com.br/es/policia/homem-e-morto-a-facadas-na-praia-do-morro-em-guarapari-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Homem é morto a facadas na Praia do Morro, em Guarapari",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796669605241_midias_jpg_2019_01_19_praia_do_morrooo_5965017.jpg",
+  "quando": "2026-12-26T14:19:26+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Homem é assassinado a facadas na Praia do Morro",
+  "legenda": "Um homicídio foi registrado na noite de sexta-feira (25) no bairro Praia do Morro, em Guarapari.\n\nA Polícia Militar encontrou o suspeito, de 25 anos e que usava tornozeleira eletrônica, correndo com uma faca nas mãos. Ele confessou o crime aos policiais no momento da abordagem.\n\nO corpo da vítima foi localizado em um beco da região. O suspeito foi autuado em flagrante por homicídio e encaminhado ao sistema prisional.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T14:20:26.899764+00:00",
+  "com_foto": true,
+  "msg_id": 639
  }
 }
