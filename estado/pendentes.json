@@ -733,5 +733,20 @@
   "criado_em": "2026-12-26T11:10:28.192570+00:00",
   "com_foto": true,
   "msg_id": 630
+ },
+ "88e0bceb8a44": {
+  "id": "88e0bceb8a44",
+  "link": "https://www.agazeta.com.br/agora/apagao-no-banestes-falhas-em-servicos-continuam-neste-sabado-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Apagão no Banestes: falhas em serviços continuam neste sábado",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798240864797_gemini_generated_image_de088351303d9788.jpeg",
+  "quando": "2026-12-26T11:35:47+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Banestes registra instabilidade e falhas em serviços neste sábado",
+  "legenda": "Clientes do Banestes enfrentam falhas para acessar serviços bancários pelo aplicativo neste sábado.\n\nA instabilidade teve início na última terça-feira e continuou afetando operações durante o feriado de Natal.\n\nUsuários relataram problemas em saques, pagamento de contas, transferências via TED, consulta de saldos e uso do Pix.\n\nProcurado pela reportagem, o banco informou que a indisponibilidade ocorreu devido a procedimentos de manutenção nos sistemas e que as equipes técnicas trabalham para restabelecer os serviços.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T11:40:32.836566+00:00",
+  "com_foto": true,
+  "msg_id": 631
  }
 }
