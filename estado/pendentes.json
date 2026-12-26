@@ -1,19 +1,4 @@
 {
- "032d5ccce1b8": {
-  "id": "032d5ccce1b8",
-  "link": "https://www.agazeta.com.br/es/policia/tio-e-detido-suspeito-de-atirar-contra-sobrinho-durante-briga-no-sul-do-es-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Tio é detido suspeito de atirar contra sobrinho durante briga no Sul do ES",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1792427879365_dm_video_36.jpg",
-  "quando": "2026-12-25T21:44:45+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Tio é detido após atirar contra o sobrinho em Atílio Vivácqua",
-  "legenda": "Um homem foi detido na noite de quinta-feira (24) no bairro Niterói, em Atílio Vivácqua, suspeito de atirar contra o próprio sobrinho durante uma confusão.\n\nDe acordo com a Polícia Militar, o suspeito estava sob efeito de álcool e se envolveu em um desentendimento após homens cumprimentarem sua esposa. O sobrinho tentou separar a briga e acabou sendo alvo dos disparos.\n\nA esposa do suspeito entregou a chave do cofre aos policiais para evitar novos disparos. Na residência, a PM apreendeu uma pistola calibre .380, munições e carregadores.\n\nO homem foi encaminhado para a Delegacia de Cachoeiro de Itapemirim, onde a ocorrência foi registrada.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T21:50:29.740838+00:00",
-  "com_foto": true,
-  "msg_id": 608
- },
  "3f208ff5a178": {
   "id": "3f208ff5a178",
   "link": "https://www.folhavitoria.com.br/policia/homem-oferece-r-100-por-foto-intima-de-sobrinha-de-15-anos-e-esfaqueia-esposa-no-es/",
@@ -733,5 +718,35 @@
   "criado_em": "2026-12-26T21:40:31.465248+00:00",
   "com_foto": true,
   "msg_id": 669
+ },
+ "67a6e859f431": {
+  "id": "67a6e859f431",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/26/ele-nao-esta-sozinho-amigos-fazem-rifas-e-vendem-doces-para-ajudar-jovem-que-fraturou-coluna-no-mar-do-es.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Amigos se mobilizam para ajudar jovem que fraturou coluna no mar no ES | G1",
+  "foto": null,
+  "quando": "2026-12-26T21:50:31.765189+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Amigos fazem rifas e arrecadam fundos para jovem lesionado no mar",
+  "legenda": "Uma corrente de solidariedade foi formada por amigos para apoiar o universitário Frederico Pontoppidan, de 26 anos, que sofreu uma grave lesão na coluna após ser atingido por uma onda na Praia de Itaparica, em Vila Velha, no início de dezembro.\n\nO grupo criou um perfil em rede social, organizou rifas e vendeu doces para custear adaptações na residência da família e a compra de insumos médicos. A meta inicial de R$ 9 mil foi atingida em menos de um dia, e as doações já ultrapassam R$ 30 mil.\n\nO jovem segue internado na UTI de um hospital em Vitória após passar por cirurgia. A campanha também garantiu itens essenciais para a recuperação, como cadeira de rodas e uma cama hospitalar doada por moradores de Guarapari.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T21:50:31.765189+00:00",
+  "com_foto": true,
+  "msg_id": 670
+ },
+ "056041275866": {
+  "id": "056041275866",
+  "link": "https://www.agazeta.com.br/es/economia/apagao-do-banestes-clientes-prejudicados-terao-casos-analisados-individualmente-diz-banco-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Apagão do Banestes: clientes prejudicados terão casos analisados individualmente, diz banco",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790606629947_2020_01_09_data_08012010_es_vila_velha_agencia_do_banestes_no_bairro_itaparica_foto_carlos_alberto_silva_160509.jpg",
+  "quando": "2026-12-26T21:47:12+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Clientes afetados por apagão no Banestes terão casos analisados",
+  "legenda": "Clientes que enfrentaram prejuízos financeiros devido à instabilidade nos sistemas do Banestes serão atendidos pelo banco para análise individual de cada caso.\n\nO problema teve início na última terça-feira com falhas no Pix e avançou para outros serviços, como transferências e acesso ao aplicativo oficial da instituição financeira.\n\nAinda não há previsão oficial para a normalização completa dos serviços afetados pelo apagão tecnológico no estado.\n\nConsumidores que precisarem de suporte podem entrar em contato pelos canais de atendimento telefônico disponibilizados pelo banco ou procurar orientação nos órgãos de defesa do consumidor.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T21:50:31.765189+00:00",
+  "com_foto": true,
+  "msg_id": 671
  }
 }
