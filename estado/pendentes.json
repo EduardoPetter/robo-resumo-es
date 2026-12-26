@@ -1,34 +1,4 @@
 {
- "fb6aa4c10e5d": {
-  "id": "fb6aa4c10e5d",
-  "link": "https://www.agazeta.com.br/agora/homem-e-baleado-na-garupa-de-moto-conduzida-pelo-filho-e-morre-no-es-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Homem é baleado na garupa de moto conduzida pelo filho e morre no ES",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796669626262_midias_jpg_2019_08_22_whatsapp_image_2019_07_29_at_08_12_26_6280287.jpeg",
-  "quando": "2026-12-25T13:40:19+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem é morto a tiros na garupa de moto em Rio Novo do Sul",
-  "legenda": "Um homem foi morto a tiros na tarde de quinta-feira (24) no bairro São José, em Rio Novo do Sul, no Sul do Espírito Santo.\n\nEduardo Silva Gomes estava na garupa de uma motocicleta conduzida pelo filho quando dois suspeitos em outra moto se aproximaram e efetuaram os disparos.\n\nA vítima foi socorrida e levada para um pronto atendimento, mas faleceu após várias tentativas de reanimação. A Polícia Civil informou que o caso é investigado pela Delegacia de Rio Novo do Sul e, até o momento, nenhum suspeito foi preso.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T13:40:50.093944+00:00",
-  "com_foto": true,
-  "msg_id": 571
- },
- "e8e3dc67d241": {
-  "id": "e8e3dc67d241",
-  "link": "https://www.agazeta.com.br/es/policia/detento-em-saidinha-de-natal-e-morto-durante-confraternizacao-em-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Detento em \"saidinha de Natal\" é morto durante confraternização em Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798204970355_whatsapp_image_2026_12_25_at_10.jpeg",
-  "quando": "2026-12-25T13:43:49+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem em saída temporária é morto a tiros na véspera de Natal em Vitória",
-  "legenda": "Um homem de 44 anos foi morto a tiros na noite da véspera de Natal durante uma reunião familiar no bairro Nova Palestina, em Vitória.\n\nO crime aconteceu por volta das 21h de quinta-feira (24), na casa de uma tia da vítima, onde ela estava com o filho de cerca de seis anos e outros quatro parentes. Segundo moradores, o homem havia recebido o benefício da saída temporária do presídio para passar a data com os familiares.\n\nTrês homens com roupas escuras chegaram ao local em duas motocicletas, invadiram a residência e atiraram várias vezes contra a vítima antes de fugir. Duas crianças que estavam próximas no momento do ataque precisaram ser acolhidas por vizinhos.\n\nAté o momento ninguém foi preso e a investigação está sob responsabilidade da Divisão Especializada de Homicídios e Proteção à Pessoa (DHPP) de Vitória. Quem tiver informações sobre o caso pode denunciar de forma anônima pelo telefone 181.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T13:50:29.249620+00:00",
-  "com_foto": true,
-  "msg_id": 572
- },
  "ff8b2781c451": {
   "id": "ff8b2781c451",
   "link": "https://www.agazeta.com.br/clima/cidade-do-es-fica-entre-as-50-mais-quentes-do-pais-1226",
@@ -748,5 +718,20 @@
   "criado_em": "2026-12-26T13:20:29.751344+00:00",
   "com_foto": true,
   "msg_id": 635
+ },
+ "ba9163d308e4": {
+  "id": "ba9163d308e4",
+  "link": "https://www.agazeta.com.br/es/cotidiano/ano-novo-confira-o-que-funciona-na-grande-vitoria-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Ano-Novo: confira o que funciona na Grande Vitória",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1794509266744_2025_12_31_reveillon_2024_com_queima_de_fogos_na_praia_de_camburi_vitoria_3076961_article.webp",
+  "quando": "2026-12-26T13:43:50+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "O que abre e fecha na Grande Vitória no Ano-Novo",
+  "legenda": "A última semana do ano altera o funcionamento do comércio e de órgãos públicos na Grande Vitória.\n\nSupermercados e shoppings da região metropolitana divulgaram horários especiais para as datas festivas, incluindo atendimento neste domingo (27) e mudanças na véspera e no feriado de Ano-Novo.\n\nNa capital, apenas os serviços essenciais vão operar no dia 1° de janeiro. A orientação para a população é utilizar os canais de atendimento da prefeitura em caso de demanda.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T13:50:31.140740+00:00",
+  "com_foto": true,
+  "msg_id": 636
  }
 }
