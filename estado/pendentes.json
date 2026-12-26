@@ -1,19 +1,4 @@
 {
- "6c1033a0064b": {
-  "id": "6c1033a0064b",
-  "link": "https://www.agazeta.com.br/es/cotidiano/lojistas-dos-terminais-do-transcol-tem-30-dias-para-desocupar-espacos-ja-licitados-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Lojistas dos terminais do Transcol têm 30 dias para desocupar espaços já licitados",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798216562748_montagem_com_5_fotos_8.jpg",
-  "quando": "2026-12-25T16:38:59+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Lojistas dos terminais do Transcol devem deixar lojas licitadas",
-  "legenda": "Lojistas que ocupam espaços comerciais nos terminais do Sistema Transcol na Grande Vitória terão 30 dias para desocupar voluntariamente os locais que já possuem novos vencedores em licitação.\n\nA decisão foi formalizada após um acordo mediado pelo Ministério Público do Estado do Espírito Santo, colocando fim a um litígio que se arrastava desde 2013 entre a Companhia Estadual de Transportes Coletivos de Passageiros do Espírito Santo e a associação que representa os comerciantes.\n\nCom o acerto, os lojistas em débito com o poder público deverão quitar suas dívidas pendentes, havendo possibilidade de parcelamento e uso de valores depositados em juízo. Aqueles que desejarem continuar operando nos terminais poderão permanecer caso vençam as novas licitações ou se não houver outros proponentes para os locais.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T16:40:29.281579+00:00",
-  "com_foto": true,
-  "msg_id": 588
- },
  "1cda383f3fb1": {
   "id": "1cda383f3fb1",
   "link": "https://www.agazeta.com.br/es/cotidiano/aracruz-vai-ganhar-praca-de-r-1-7-milhao-no-bairro-solar-bitti-1226",
@@ -718,5 +703,20 @@
   "criado_em": "2026-12-26T16:10:30.927550+00:00",
   "com_foto": true,
   "msg_id": 648
+ },
+ "d3679f577494": {
+  "id": "d3679f577494",
+  "link": "https://www.es.gov.br/governador-ricardo-ferraco-apresenta-programa-estado-presente-ao-futuro-ministro-da-seguranca-publica",
+  "veiculo": "Governo do ES",
+  "titulo_original": "Governador Ricardo Ferraço apresenta Programa Estado Presente ao futuro ministro da Segurança Pública",
+  "foto": null,
+  "quando": "2026-12-26T16:40:30.896430+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Estado Presente é apresentado ao futuro ministro da Segurança Pública",
+  "legenda": "O modelo capixaba de segurança pública foi apresentado ao futuro ministro da Segurança Pública e vice-presidente da República, Geraldo Alckmin, nesta terça-feira em Brasília.\n\nO governador Ricardo Ferraço e o senador eleito Renato Casagrande detalharam a estrutura e os resultados do Programa Estado Presente em Defesa da Vida durante a reunião na Vice-Presidência.\n\nA gestão estadual defendeu que a estratégia seja adotada como referência nacional. A iniciativa combina integração policial, tecnologia, valorização profissional e ações sociais em áreas vulneráveis.\n\nCriado em 2011 e recentemente transformado em política permanente por lei, o programa ajudou a derrubar o número anual de homicídios no Estado de 2.034 registros em 2009 para uma expectativa de cerca de 700 casos em 2026.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T16:40:30.896430+00:00",
+  "com_foto": true,
+  "msg_id": 649
  }
 }
