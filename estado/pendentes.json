@@ -1,34 +1,4 @@
 {
- "0bf536095568": {
-  "id": "0bf536095568",
-  "link": "https://www.agazeta.com.br/agora/fora-do-ar-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Natal sem Pix: Banestes continua com instabilidade no serviço",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797980332556_template_radar_a_gazeta_4.png",
-  "quando": "2026-12-25T12:38:09+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banestes registra instabilidade no serviço de Pix",
-  "legenda": "O serviço de Pix do Banestes segue instável para os clientes no Espírito Santo.\n\nA plataforma ficou fora do ar durante boa parte da véspera de Natal e continuou sem funcionar no dia 25. Clientes já haviam relatado problemas semelhantes na plataforma dias antes.\n\nO banco informou que foi preciso suspender o serviço temporariamente por causa de manutenções nos sistemas. Equipes técnicas trabalham para normalizar o atendimento.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T12:40:29.026307+00:00",
-  "com_foto": true,
-  "msg_id": 567
- },
- "8dd8158e35a3": {
-  "id": "8dd8158e35a3",
-  "link": "https://www.agazeta.com.br/clima/natal-com-calor-de-ate-39-c-no-es-e-sem-previsao-de-chuva-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Natal com calor de até 39 °C no ES e sem previsão de chuva",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1790607499351_2019_09_18_sol_e_calor_no_espirito_santo_30527_article.jpg",
-  "quando": "2026-12-25T12:36:18+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Espírito Santo registra Natal quente com termômetros chegando a 39 ºC",
-  "legenda": "O Espírito Santo celebra o Natal sob forte calor e sem previsão de chuva nesta quarta-feira (25).\n\nA temperatura pode alcançar até 39 °C em regiões como o Sul e o Noroeste capixaba, segundo dados divulgados pelo Incaper.\n\nO Estado segue sob alerta vermelho do Inmet para onda de calor e a Defesa Civil emitiu avisos para todas as regiões reforçando os cuidados com as altas temperaturas.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-25T12:40:29.026307+00:00",
-  "com_foto": true,
-  "msg_id": 568
- },
  "09d2855fb4bd": {
   "id": "09d2855fb4bd",
   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/25/mae-e-padrasto-sao-presos-apos-crianca-de-11-anos-ser-encontrada-ajoelhada-e-chorando-durante-castigo-em-vila-velha.ghtml",
@@ -778,5 +748,20 @@
   "criado_em": "2026-12-26T12:20:29.711694+00:00",
   "com_foto": true,
   "msg_id": 633
+ },
+ "5b71ffbadaf7": {
+  "id": "5b71ffbadaf7",
+  "link": "https://www.agazeta.com.br/es/transito/motociclista-morre-em-acidente-na-br-101-em-rio-novo-do-sul-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Motociclista morre em acidente na BR 101 em Rio Novo do Sul",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798288456453_acidente.jpg",
+  "quando": "2026-12-26T12:42:04+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Motociclista de 64 anos morre em acidente na BR 101",
+  "legenda": "Um grave acidente na BR 101 resultou na morte de um motociclista na noite da última sexta-feira (25).\n\nA batida envolveu uma moto Honda CG 150 e um Volkswagen Gol no quilômetro 396,9, próximo ao pedágio em Rio Novo do Sul.\n\nO condutor da moto faleceu no local. Três pessoas que estavam no carro sofreram ferimentos leves e foram socorridas.\n\nA pista ficou totalmente interditada para o atendimento da ocorrência e foi liberada na madrugada deste sábado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-26T12:50:29.905557+00:00",
+  "com_foto": true,
+  "msg_id": 634
  }
 }
