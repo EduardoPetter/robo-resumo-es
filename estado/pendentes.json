@@ -1,19 +1,4 @@
 {
- "ba9163d308e4": {
-  "id": "ba9163d308e4",
-  "link": "https://www.agazeta.com.br/es/cotidiano/ano-novo-confira-o-que-funciona-na-grande-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Ano-Novo: confira o que funciona na Grande Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1794509266744_2025_12_31_reveillon_2024_com_queima_de_fogos_na_praia_de_camburi_vitoria_3076961_article.webp",
-  "quando": "2026-12-26T13:43:50+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "O que abre e fecha na Grande Vitória no Ano-Novo",
-  "legenda": "A última semana do ano altera o funcionamento do comércio e de órgãos públicos na Grande Vitória.\n\nSupermercados e shoppings da região metropolitana divulgaram horários especiais para as datas festivas, incluindo atendimento neste domingo (27) e mudanças na véspera e no feriado de Ano-Novo.\n\nNa capital, apenas os serviços essenciais vão operar no dia 1° de janeiro. A orientação para a população é utilizar os canais de atendimento da prefeitura em caso de demanda.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T13:50:31.140740+00:00",
-  "com_foto": true,
-  "msg_id": 636
- },
  "095e42c6440d": {
   "id": "095e42c6440d",
   "link": "https://www.folhavitoria.com.br/esportes/capixaba-mantem-invencibilidade-no-boxe-em-evento-do-youtuber-jake-paul/",
@@ -748,5 +733,50 @@
   "criado_em": "2026-12-27T13:50:29.723739+00:00",
   "com_foto": true,
   "msg_id": 697
+ },
+ "905da4361552": {
+  "id": "905da4361552",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/calor-faz-cartao-de-credito-derreter-e-entortar-dentro-de-carro-em-vitoria-veja-video.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Calor faz cartão de crédito derreter e entortar dentro de carro em Vitória; veja VÍDEO",
+  "foto": null,
+  "quando": "2026-12-27T14:00:42.685409+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Calor intenso faz cartão de crédito derreter dentro de carro",
+  "legenda": "O calor extremo que atinge o Espírito Santo provocou uma situação inusitada em Vitória.\n\nUm empresário teve o cartão de crédito deformado após deixá-lo guardado dentro do porta-luvas de um carro.\n\nApesar dos danos causados pela alta temperatura, o objeto continuou funcionando normalmente por meio do sistema de pagamento por aproximação.\n\nO estado segue sob alerta de onda de calor, com previsão de termômetros elevados e tempo seco nos próximos dias.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T14:00:42.685409+00:00",
+  "com_foto": true,
+  "msg_id": 698
+ },
+ "2512d0d4896e": {
+  "id": "2512d0d4896e",
+  "link": "https://www.agazeta.com.br/futebol/ingresso-para-jogo-do-vasco-no-kleber-andrade-custa-r-190-e-vendas-abrem-nesta-segunda-feira-28-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Ingresso para jogo do Vasco no Kleber Andrade custa R$ 190 e vendas abrem nesta segunda-feira (28)",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1774867308469_2025_02_19_o_vasco_venceu_o_uniao_rondonopolis_por_3_a_0_no_kleber_andrade_e_avancou_na_copa_do_brasil_2616464.jpeg",
+  "quando": "2026-12-27T13:55:59+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Ingressos para jogo do Vasco em Cariacica custam R$ 190",
+  "legenda": "A torcida vascaína já pode garantir presença no próximo jogo do time no Espírito Santo.\n\nAs entradas para a partida contra o Americano, marcada para o dia 31 de janeiro de 2027 no estádio Kleber Andrade, custam R$ 190 e as vendas começam nesta segunda-feira (28).\n\nTorcedores que doarem 1 kg de alimento não perecível pagam o mesmo valor por meio da meia solidária. O acesso ao estádio será feito por reconhecimento facial e biometria.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T14:00:42.685409+00:00",
+  "com_foto": true,
+  "msg_id": 699
+ },
+ "186f6c0a4234": {
+  "id": "186f6c0a4234",
+  "link": "https://www.agazeta.com.br/agora/transito-lento-na-3-ponte-no-sentido-vila-velha-neste-domingo-27-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Trânsito lento na 3ª Ponte no sentido Vila Velha neste domingo (27)",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798378871663_engarrafamento_na_terceira_ponte.jpeg",
+  "quando": "2026-12-27T13:54:44+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Trânsito lento na 3ª Ponte no sentido Vila Velha neste domingo",
+  "legenda": "Quem passou pela Terceira Ponte na manhã deste domingo encontrou lentidão e retenção de veículos no sentido Vila Velha.\n\nA situação atípica para o dia da semana gerou pontos em que o trânsito ficou totalmente parado, surpreendendo os motoristas que trafegavam pela região da Grande Vitória.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T14:00:42.685409+00:00",
+  "com_foto": true,
+  "msg_id": 700
  }
 }
