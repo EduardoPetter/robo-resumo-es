@@ -1,19 +1,4 @@
 {
- "13071c06fe3b": {
-  "id": "13071c06fe3b",
-  "link": "https://www.folhavitoria.com.br/cotidiano/menino-7-anos-morre-afogado-corrego-jaguare-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Menino de 7 anos morre afogado durante confraternização de Natal no Norte do ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/SaveClip.App_964761297_18110722157547432_4600754545701299408_n.jpg",
-  "quando": "2026-12-26T23:13:12+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Menino de 7 anos morre afogado em córrego durante o Natal em Jaguaré",
-  "legenda": "Uma tragédia marcou o feriado de Natal para uma família no Norte do estado.\n\nO pequeno Richarlison Xavier Schroeder, de 7 anos, morreu após se afogar em um córrego no município de Jaguaré, na última sexta-feira (25).\n\nDe acordo com a Polícia Militar, o menino havia pedido para ir à casa de um vizinho durante uma confraternização. Após notarem o sumiço, os familiares fizeram buscas e o encontraram submerso na água.\n\nA vítima chegou a ser socorrida e levada para uma unidade de saúde local, mas não resistiu. A prefeitura do município emitiu uma nota de pesar lamentando o falecimento do estudante.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T23:20:31.889014+00:00",
-  "com_foto": true,
-  "msg_id": 675
- },
  "1b121ed38225": {
   "id": "1b121ed38225",
   "link": "https://www.folhavitoria.com.br/cultura/eventos/reveillon-antecipado-de-cariacica-tera-shows-e-7-minutos-de-fogos-neste-domingo-27/",
@@ -1183,5 +1168,20 @@
   "criado_em": "2026-12-27T23:10:32.580737+00:00",
   "com_foto": true,
   "msg_id": 765
+ },
+ "504d4fecf0bb": {
+  "id": "504d4fecf0bb",
+  "link": "https://www.agazeta.com.br/es/policia/tres-homens-sao-baleados-em-ataque-a-tiros-em-vila-velha-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Três homens são baleados em ataque a tiros em Vila Velha",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797586784419_capturar.jpg",
+  "quando": "2026-12-27T23:18:44+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Ataque a tiros deixa três feridos em Vila Velha",
+  "legenda": "Três homens foram baleados durante um ataque a tiros na tarde deste domingo (27), no bairro Ulisses Guimarães, em Vila Velha.\n\nAs vítimas, de 27, 28 e 33 anos, foram socorridas por meios próprios e encaminhadas à Unidade de Pronto Atendimento de Riviera da Barra. De acordo com a polícia, nenhuma delas corre risco de morte.\n\nInformações preliminares apontam que a ação pode estar relacionada a disputa entre facções criminosas rivais na região. O caso é investigado pela Polícia Civil e nenhum suspeito foi detido até o momento.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T23:20:46.843509+00:00",
+  "com_foto": true,
+  "msg_id": 766
  }
 }
