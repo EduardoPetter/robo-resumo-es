@@ -988,5 +988,35 @@
   "criado_em": "2026-12-27T17:10:34.017162+00:00",
   "com_foto": true,
   "msg_id": 730
+ },
+ "2a96d84fdf3e": {
+  "id": "2a96d84fdf3e",
+  "link": "https://www.agazeta.com.br/es/cotidiano/servidor-de-prefeitura-morre-em-cachoeira-de-vila-pavao-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Servidor de prefeitura morre em cachoeira de Vila Pavão",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798392087711_agazeta_2026_12_27t141934.jpg",
+  "quando": "2026-12-27T17:39:40+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Servidor público morre afogado em cachoeira no Noroeste do ES",
+  "legenda": "Um servidor da Prefeitura de Vila Pavão morreu após se afogar em uma cachoeira no interior do município.\n\nJhones Hoffman, de 38 anos, trabalhava na Secretaria de Obras da cidade. O acidente aconteceu na cachoeira Flegler na tarde de sábado (26).\n\nA Prefeitura divulgou nota de pesar nas redes sociais lamentando o falecimento. O corpo foi encaminhado ao Serviço Médico Legal de Colatina.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T17:40:30.549585+00:00",
+  "com_foto": true,
+  "msg_id": 731
+ },
+ "ddfb2e3097be": {
+  "id": "ddfb2e3097be",
+  "link": "https://www.folhavitoria.com.br/cotidiano/alerta-com-calorao-e-rio-jucu-em-baixa-pode-faltar-agua-na-grande-vitoria/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Alerta! Com calorão e Rio Jucu em baixa, pode faltar água na Grande Vitória",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Bacia-do-Rio-Jucu.jpg",
+  "quando": "2026-12-27T17:30:45+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cesan alerta para risco de racionamento de água na Grande Vitória",
+  "legenda": "O nível do Rio Jucu está próximo de um patamar crítico e a Cesan admite a possibilidade de restringir o fornecimento de água na Grande Vitória.\n\nCom a onda de calor, o consumo diário dobrou e passou de 150 para mais de 300 litros por habitante, dificultando a recuperação dos reservatórios.\n\nA recomendação é para que os moradores evitem o desperdício, adiando a lavagem de calçadas e carros, além de priorizarem o uso da água para hidratação e higiene.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T17:40:30.549585+00:00",
+  "com_foto": true,
+  "msg_id": 732
  }
 }
