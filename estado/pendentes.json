@@ -1,19 +1,4 @@
 {
- "f0d6453f149d": {
-  "id": "f0d6453f149d",
-  "link": "https://www.folhavitoria.com.br/economia/pix-do-banestes-nao-conseguiu-pagar-contas-veja-quem-deve-arcar-com-juros-e-multas/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Pix do Banestes: não conseguiu pagar contas? Veja quem deve arcar com juros e multas",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Clientes-relatam-indisponibilidade-do-Pix-do-Banestes-desde-domingo-20.-Fotos_-Foto_-Reproducao_-Governo-do-ES-e-Reproducao_leitor-Folha-Vitoria.jpg",
-  "quando": "2026-12-26T16:40:14+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Instabilidade no Pix do Banestes gera direito a ressarcimento por juros",
-  "legenda": "A falha prolongada no sistema de Pix do Banestes pode garantir aos clientes o direito de reaver valores gastos com multas e juros por atrasos em pagamentos.\n\nEspecialistas apontam que as instituições financeiras respondem objetivamente por falhas operacionais. Caso a conta seja do próprio banco, os encargos não devem ser cobrados.\n\nPara dívidas com terceiros, o consumidor deve tentar negociar com o credor e, se necessário, pedir o reembolso ao banco. É fundamental guardar comprovantes de saldo, capturas de tela do erro e protocolos de atendimento.\n\nO Banestes informou que equipes técnicas atuam para normalizar a ferramenta, mas ainda não há previsão para o retorno completo do serviço.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T16:50:32.184604+00:00",
-  "com_foto": true,
-  "msg_id": 650
- },
  "ed5d694c9dcf": {
   "id": "ed5d694c9dcf",
   "link": "https://www.folhavitoria.com.br/clima/calor-de-ate-40-c-e-sem-chuva-veja-a-previsao-do-tempo-no-es/",
@@ -973,5 +958,35 @@
   "criado_em": "2026-12-27T16:40:31.150160+00:00",
   "com_foto": true,
   "msg_id": 726
+ },
+ "706685d13c4f": {
+  "id": "706685d13c4f",
+  "link": "https://www.agazeta.com.br/es/cotidiano/calor-do-deserto-es-aparece-mais-quente-que-partes-do-saara-em-mapa-de-instituto-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Calor do deserto: ES aparece mais quente que partes do Saara em mapa de instituto",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798388630824_20261227150409_3f651ede6b27f1e0a51169ee036a7697eb8712bb.png",
+  "quando": "2026-12-27T16:58:43+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Calor no ES supera temperaturas registradas em partes do Saara",
+  "legenda": "O Espírito Santo registrou marcas mais altas de calor do que trechos do deserto do Saara neste sábado (26).\n\nA situação foi apontada em um mapa global de temperaturas do Centro Europeu de Previsões Meteorológicas de Médio Prazo.\n\nEnquanto o Hemisfério Norte enfrenta o inverno, o Brasil passa por uma forte onda de calor que deve persistir nos próximos dias.\n\nEspecialistas alertam que o Estado também apresenta índices extremos de radiação ultravioleta, exigindo cuidados com a exposição ao sol.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T17:00:38.876497+00:00",
+  "com_foto": true,
+  "msg_id": 727
+ },
+ "7e5bd371e5a2": {
+  "id": "7e5bd371e5a2",
+  "link": "https://www.agazeta.com.br/mundo/como-nosso-corpo-sofre-e-se-adapta-em-uma-onda-de-calor-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Como nosso corpo sofre (e se adapta) em uma onda de calor",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798390285769_ace_standard_raw_cpsprodpb_00bf_live_b68254f0_e293_11f0_839f_579243cf4345.jpg",
+  "quando": "2026-12-27T16:50:46+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Alerta vermelho de calor extremo atinge o Espírito Santo",
+  "legenda": "O Espírito Santo está entre os estados afetados por um alerta vermelho de grande perigo emitido pelo Instituto Nacional de Meteorologia devido a uma onda de calor.\n\nA situação exige atenção redobrada, pois a exposição prolongada a temperaturas extremas pode causar desidratação, insolação e sobrecarga no sistema cardiovascular.\n\nEspecialistas reforçam a importância de manter a hidratação constante, evitar exposição solar nos horários de pico e redobrar os cuidados com idosos e crianças.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T17:00:38.876497+00:00",
+  "com_foto": true,
+  "msg_id": 728
  }
 }
