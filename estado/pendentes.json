@@ -1,19 +1,4 @@
 {
- "1b121ed38225": {
-  "id": "1b121ed38225",
-  "link": "https://www.folhavitoria.com.br/cultura/eventos/reveillon-antecipado-de-cariacica-tera-shows-e-7-minutos-de-fogos-neste-domingo-27/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Réveillon antecipado de Cariacica terá shows e 7 minutos de fogos neste domingo (27)",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/orla-de-cariacica.jpg",
-  "quando": "2026-12-26T23:27:32+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cariacica terá Réveillon antecipado com shows e fogos neste domingo",
-  "legenda": "Cariacica vai celebrar a chegada de um novo ano antes do tempo com uma festa gratuita na nova orla neste domingo.\n\nA programação tem início às 17h e inclui apresentações do grupo Pele Morena e das duplas Pedro e Júnior e Breno e Bernardo.\n\nO evento também marca o aniversário de dois anos da Nova Orla de Cariacica. O ponto alto será o espetáculo pirotécnico com sete minutos de duração e uso exclusivo de fogos de baixo ruído, pensado para proteger animais, idosos e pessoas sensíveis ao barulho.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T23:30:37.395044+00:00",
-  "com_foto": true,
-  "msg_id": 676
- },
  "7f921640c714": {
   "id": "7f921640c714",
   "link": "https://www.folhavitoria.com.br/cotidiano/radiacao-ultravioleta-atinge-nivel-extremo-em-areas-do-es/",
@@ -1183,5 +1168,20 @@
   "criado_em": "2026-12-27T23:20:46.843509+00:00",
   "com_foto": true,
   "msg_id": 766
+ },
+ "f8b66aebe681": {
+  "id": "f8b66aebe681",
+  "link": "https://www.agazeta.com.br/mundo/jogadora-de-futebol-de-areia-e-outros-brasileiros-voltam-ao-brasil-em-acordo-que-extraditou-suposto-espiao-russo-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798413731271_ace_standard_raw_cpsprodpb_e8d3_live_a6991640_024b_11f2_b5a1_69b972c6d10f.jpg",
+  "quando": "2026-12-27T19:28:15+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Jogadora capixaba retorna ao Brasil após acordo de extradição com a Rússia",
+  "legenda": "A jogadora de futebol de areia Letícia Villar e outros cinco brasileiros que estavam detidos na Rússia retornaram ao Brasil neste domingo (27). O grupo foi liberado após um acordo diplomático que envolveu a extradição do russo Sergey Cherkasov, condenado por falsidade ideológica no Brasil.\n\nAutoridades russas vinculavam a soltura dos brasileiros à entrega de Cherkasov há pelo menos cinco meses. O governo brasileiro confirmou a expulsão dos cidadãos do país europeu, enquanto o STF autorizou o envio do russo para Moscou, onde responderá por outras acusações.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T23:30:38.793384+00:00",
+  "com_foto": true,
+  "msg_id": 767
  }
 }
