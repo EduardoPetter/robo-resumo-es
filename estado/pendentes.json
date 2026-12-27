@@ -1,19 +1,4 @@
 {
- "88e0bceb8a44": {
-  "id": "88e0bceb8a44",
-  "link": "https://www.agazeta.com.br/agora/apagao-no-banestes-falhas-em-servicos-continuam-neste-sabado-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Apagão no Banestes: falhas em serviços continuam neste sábado",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798240864797_gemini_generated_image_de088351303d9788.jpeg",
-  "quando": "2026-12-26T11:35:47+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banestes registra instabilidade e falhas em serviços neste sábado",
-  "legenda": "Clientes do Banestes enfrentam falhas para acessar serviços bancários pelo aplicativo neste sábado.\n\nA instabilidade teve início na última terça-feira e continuou afetando operações durante o feriado de Natal.\n\nUsuários relataram problemas em saques, pagamento de contas, transferências via TED, consulta de saldos e uso do Pix.\n\nProcurado pela reportagem, o banco informou que a indisponibilidade ocorreu devido a procedimentos de manutenção nos sistemas e que as equipes técnicas trabalham para restabelecer os serviços.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T11:40:32.836566+00:00",
-  "com_foto": true,
-  "msg_id": 631
- },
  "b0eae291639e": {
   "id": "b0eae291639e",
   "link": "https://seculodiario.com.br/politica/prefeitura-de-vila-velha-e-autorizada-a-leiloar-11-imoveis-publicos/",
@@ -673,5 +658,35 @@
   "criado_em": "2026-12-27T10:50:31.536273+00:00",
   "com_foto": true,
   "msg_id": 687
+ },
+ "9a8d91de7bb6": {
+  "id": "9a8d91de7bb6",
+  "link": "https://www.agazeta.com.br/es/economia/apagao-no-banestes-o-que-se-sabe-e-o-que-falta-explicar-sobre-o-problema-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Apagão no Banestes: o que se sabe e o que falta explicar sobre o problema",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798363411952_img_4122.jpeg",
+  "quando": "2026-12-27T11:46:34+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Banestes restabelece Pix com limite reduzido após seis dias de falhas",
+  "legenda": "A instabilidade nos sistemas do Banestes deixou correntistas sem conseguir movimentar dinheiro desde a véspera de Natal.\n\nNeste domingo, o banco liberou o uso do Pix com um limite diário reduzido, após seis dias de falhas técnicas e comunicados divergentes.\n\nEnquanto a instituição afirma que serviços como pagamento de boletos e cartões funcionam normalmente, clientes relatam dificuldades contínuas em saques e no acesso ao aplicativo.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T11:50:32.620567+00:00",
+  "com_foto": true,
+  "msg_id": 688
+ },
+ "3e82483bb44e": {
+  "id": "3e82483bb44e",
+  "link": "https://www.folhavitoria.com.br/economia/banestes-segue-instavel-e-mantem-limites-reduzidos-no-pix/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Banestes segue instável e mantém limites reduzidos no Pix",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Limite-pix-banestes-FotoLeitor-Folha-Vitoria.jpg",
+  "quando": "2026-12-27T11:45:05+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Banestes mantém Pix com limites reduzidos no sexto dia de falhas",
+  "legenda": "Os clientes do Banestes continuam enfrentando limitações nas transferências via Pix neste domingo.\n\nO sistema bancário apresenta instabilidade desde a última terça-feira e segue operando com tetos diários reduzidos. A instituição informou que equipes técnicas atuam para solucionar o problema, mas ainda não há prazo para o restabelecimento total.\n\nConsumidores que sofreram prejuízos financeiros em decorrência da falha podem solicitar reembolso. Especialistas orientam a reunir comprovantes, extratos e protocolos de atendimento para fundamentar o pedido junto ao banco.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T11:50:32.620567+00:00",
+  "com_foto": true,
+  "msg_id": 689
  }
 }
