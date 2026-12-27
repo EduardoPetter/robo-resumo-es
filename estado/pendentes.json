@@ -1,19 +1,4 @@
 {
- "21dda072a175": {
-  "id": "21dda072a175",
-  "link": "https://www.folhavitoria.com.br/policia/mulher-e-morta-a-facadas-no-natal-e-ex-companheiro-e-suspeito-do-crime-no-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Mulher é morta a facadas no Natal e ex-companheiro é suspeito do crime no ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Adolescente-e-apreendido-por-homicidio-em-Guriri-homem-ligado-ao-trafico-teria-ordenado-o-crime-1.jpg",
-  "quando": "2026-12-26T15:09:05+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Mulher é morta a facadas no Natal em São Mateus",
-  "legenda": "Uma mulher foi morta a facadas na noite de Natal, nesta sexta-feira (25), no Centro de São Mateus, no Norte do Estado.\n\nSegundo informações da Polícia Militar, o principal suspeito do crime é o ex-companheiro da vítima. Familiares relataram que ele não aceitava o término do relacionamento e vinha fazendo ameaças.\n\nA vítima chegou a ser socorrida por moradores e levada ao Hospital Estadual Roberto Silvares, mas já deu entrada na unidade sem vida. O suspeito fugiu e ainda não foi localizado.\n\nA Polícia Civil informou que o caso é investigado pela Delegacia de Homicídios e Proteção à Pessoa de São Mateus. Informações que ajudem nas buscas podem ser repassadas pelo Disque-Denúncia 181.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T15:20:35.536559+00:00",
-  "com_foto": true,
-  "msg_id": 643
- },
  "98f00c841c6b": {
   "id": "98f00c841c6b",
   "link": "https://www.agazeta.com.br/agora/homem-morre-na-lagoa-lencol-grande-em-linhares-1226",
@@ -838,5 +823,50 @@
   "criado_em": "2026-12-27T15:20:30.469040+00:00",
   "com_foto": false,
   "msg_id": 710
+ },
+ "ecc72610732b": {
+  "id": "ecc72610732b",
+  "link": "https://www.vitoria.es.gov.br/noticia/depois-de-sete-anos-em-situacao-de-rua-senhor-gildo-conquista-a-casa-propria-em-vitoria-58037",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Depois de sete anos em situação de rua, senhor Gildo conquista a casa própria em Vitória",
+  "foto": null,
+  "quando": "2026-12-27T15:30:35.783410+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Homem sai das ruas após sete anos e ganha casa própria em Vitória",
+  "legenda": "Uma trajetória de superação marcou a segunda-feira para um morador da Capital.\n\nDepois de passar sete anos nas ruas, Hermenegildo Rodrigues, o seu Gildo, recebeu as chaves de sua casa própria no bairro Bela Vista. O imóvel foi comprado com um subsídio de R$ 100 mil da Prefeitura de Vitória, através da iniciativa Casa Feliz e Segura.\n\nA jornada de reinserção social incluiu atendimento no Centro Pop, abrigos municipais, cursos de qualificação e aluguel social. Além da nova residência, ele também recebeu geladeira, fogão e televisão para equipar o novo lar a tempo das festas de fim de ano.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T15:30:35.783410+00:00",
+  "com_foto": false,
+  "msg_id": 711
+ },
+ "650251c983b8": {
+  "id": "650251c983b8",
+  "link": "https://www.vitoria.es.gov.br/noticia/casa-propria-se-torna-o-melhor-presente-de-natal-para-homem-que-superou-sete-anos-nas-ruas-58046",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Casa própria se torna o melhor presente de Natal para homem que superou sete anos nas ruas",
+  "foto": null,
+  "quando": "2026-12-27T15:30:35.783410+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Homem deixa as ruas e conquista casa própria em Vitória",
+  "legenda": "Depois de passar sete anos nas ruas, Hermenegildo Rodrigues realizou o sonho da casa própria em Vitória.\n\nEle recebeu as chaves do imóvel nesta segunda-feira (21), por meio do Benefício Bônus Moradia da Secretaria de Habitação.\n\nO processo incluiu atendimento no Centro Pop, passagem por abrigos municipais e participação em cursos de qualificação.\n\nAgora, ele comemora a conquista definitiva a tempo de passar o fim de ano em seu próprio lar.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T15:30:35.783410+00:00",
+  "com_foto": false,
+  "msg_id": 712
+ },
+ "ef696ee466c2": {
+  "id": "ef696ee466c2",
+  "link": "https://www.agazeta.com.br/es/policia/homem-morre-durante-confronto-com-a-pm-e-onibus-e-incenciado-em-vitoria-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Homem morre durante confronto com a PM e ônibus é incenciado em Vitória",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798382392108_copia_de_template_radar_a_gazeta_34.jpg",
+  "quando": "2026-12-27T15:28:11+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Confronto e ônibus incendiado assustam moradores em Vitória",
+  "legenda": "Um confronto entre suspeitos e a Polícia Militar terminou com um morto e um ferido no Morro do Cabral, em Vitória, na noite de sábado (26).\n\nSegundo a corporação, houve troca de tiros em dois momentos diferentes. Um dos suspeitos, de 27 anos, não resistiu aos ferimentos após ser baleado, enquanto o outro permanece internado sob escolta policial.\n\nNa manhã deste domingo (27), em retaliação ou reflexo da ação, um ônibus do Transcol foi incendiado na comunidade vizinha do Morro do Quadro. Outros veículos também acabaram atingidos pelas chamas.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T15:30:35.783410+00:00",
+  "com_foto": true,
+  "msg_id": 713
  }
 }
