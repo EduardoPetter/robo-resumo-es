@@ -1,19 +1,4 @@
 {
- "ed5d694c9dcf": {
-  "id": "ed5d694c9dcf",
-  "link": "https://www.folhavitoria.com.br/clima/calor-de-ate-40-c-e-sem-chuva-veja-a-previsao-do-tempo-no-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Calor de até 40 °C e sem chuva: veja a previsão do tempo no ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/praia-calor-sol.jpg",
-  "quando": "2026-12-26T17:02:24+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Onda de calor pode fazer temperatura atingir 40 °C no ES",
-  "legenda": "O Espírito Santo enfrenta uma forte onda de calor com temperaturas que podem alcançar os 40 °C nas áreas menos elevadas da Região Sul.\n\nDe acordo com o Incaper, o sábado será de sol entre poucas nuvens e sem expectativa de chuva em nenhum município capixaba. O abafamento se intensifica a partir do final da manhã.\n\nUm alerta vermelho de grande perigo emitido pelo Inmet segue em vigor devido aos riscos à saúde causados pelas temperaturas elevadas. A Defesa Civil recomenda hidratação constante e evitar a exposição prolongada ao sol nos horários mais quentes.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T17:10:28.605351+00:00",
-  "com_foto": true,
-  "msg_id": 651
- },
  "8666b60f8e23": {
   "id": "8666b60f8e23",
   "link": "https://www.agazeta.com.br/es/policia/confusao-com-guarda-municipal-deixa-integrantes-de-congo-feridos-em-festa-na-serra-1226",
@@ -988,5 +973,35 @@
   "criado_em": "2026-12-27T17:00:38.876497+00:00",
   "com_foto": true,
   "msg_id": 728
+ },
+ "ee7b257ac695": {
+  "id": "ee7b257ac695",
+  "link": "https://www.agazeta.com.br/es/cotidiano/promotor-denuncia-transferencias-fraudulentas-de-r-104-mil-via-pix-no-banestes-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Promotor denuncia transferências fraudulentas de R$ 104 mil via Pix no Banestes",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1772191355208_2022_02_08_pix_notas_de_real_cedula_dinheiro_celular_bolso_697273.jpg",
+  "quando": "2026-12-27T17:08:37+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Promotor tem mais de R$ 100 mil furtados em fraudes por Pix no Banestes",
+  "legenda": "Um promotor de Justiça teve R$ 104 mil furtados de sua conta bancária em São Mateus, no Norte do Estado.\n\nO crime aconteceu no último dia 20 de dezembro, data em que a vítima fazia aniversário e viajaria com a família. Duas transferências via Pix foram realizadas sem autorização, deixando a conta com saldo negativo.\n\nA Polícia Civil informou que o caso está sob investigação da Delegacia Especializada de Investigações Criminais de São Mateus para identificar os suspeitos. Parte do valor já foi devolvida pela instituição financeira.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T17:10:34.017162+00:00",
+  "com_foto": true,
+  "msg_id": 729
+ },
+ "0cdcf1564126": {
+  "id": "0cdcf1564126",
+  "link": "https://www.folhavitoria.com.br/cotidiano/obras-que-causam-lentidao-na-terceira-ponte-tem-pausa-as-14h-e-serao-retomadas-a-noite/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Obras que causam lentidão na Terceira Ponte têm pausa às 14h e serão retomadas à noite",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Transito-Terceira-Ponte-2.jpg",
+  "quando": "2026-12-27T17:04:32+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Obras na Terceira Ponte geram lentidão neste domingo",
+  "legenda": "Motoristas que passam pela Terceira Ponte enfrentam lentidão neste domingo (27) por causa de serviços de manutenção nos dois sentidos da via.\n\nPor volta do meio-dia, o tempo de travessia chegou a cerca de 20 minutos, segundo balanço oficial.\n\nA Ceturb-ES informou que os trabalhos começaram na noite de sábado e a primeira etapa foi encerrada no início da tarde. A conclusão dos serviços restantes está programada para a noite.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T17:10:34.017162+00:00",
+  "com_foto": true,
+  "msg_id": 730
  }
 }
