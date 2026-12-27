@@ -1,19 +1,4 @@
 {
- "5b71ffbadaf7": {
-  "id": "5b71ffbadaf7",
-  "link": "https://www.agazeta.com.br/es/transito/motociclista-morre-em-acidente-na-br-101-em-rio-novo-do-sul-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Motociclista morre em acidente na BR 101 em Rio Novo do Sul",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798288456453_acidente.jpg",
-  "quando": "2026-12-26T12:42:04+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Motociclista de 64 anos morre em acidente na BR 101",
-  "legenda": "Um grave acidente na BR 101 resultou na morte de um motociclista na noite da última sexta-feira (25).\n\nA batida envolveu uma moto Honda CG 150 e um Volkswagen Gol no quilômetro 396,9, próximo ao pedágio em Rio Novo do Sul.\n\nO condutor da moto faleceu no local. Três pessoas que estavam no carro sofreram ferimentos leves e foram socorridas.\n\nA pista ficou totalmente interditada para o atendimento da ocorrência e foi liberada na madrugada deste sábado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T12:50:29.905557+00:00",
-  "com_foto": true,
-  "msg_id": 634
- },
  "1ec652f6d66a": {
   "id": "1ec652f6d66a",
   "link": "https://www.folhavitoria.com.br/cultura/turismo/quer-fugir-da-agitacao-no-reveillon-veja-10-destinos-no-interior-do-es-e-do-brasil/",
@@ -718,5 +703,20 @@
   "criado_em": "2026-12-27T12:40:29.858233+00:00",
   "com_foto": true,
   "msg_id": 693
+ },
+ "c4d49243f857": {
+  "id": "c4d49243f857",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/apagao-no-banestes-chega-ao-6o-dia-pix-volta-a-funcionar-mas-com-limites-reduzidos-veja-direitos-dos-clientes.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Apagão no Banestes chega ao 6º dia: Pix volta a funcionar, mas com limites reduzidos; veja direitos dos clientes",
+  "foto": null,
+  "quando": "2026-12-27T13:00:40.655068+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Pix do Banestes volta com limites reduzidos após seis dias de falhas",
+  "legenda": "O sistema Pix do Banestes voltou a funcionar neste domingo, mas ainda opera com limites reduzidos após seis dias de instabilidade no Espírito Santo.\n\nDesde a última terça-feira, clientes enfrentam dificuldades para movimentar valores e acessar recursos pelo aplicativo da instituição financeira.\n\nEspecialistas apontam que consumidores que comprovarem prejuízos materiais ou transtornos devido à falha podem ter direito a indenizações.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T13:00:40.655068+00:00",
+  "com_foto": true,
+  "msg_id": 694
  }
 }
