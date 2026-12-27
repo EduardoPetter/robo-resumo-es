@@ -1,19 +1,4 @@
 {
- "6070250ad2cc": {
-  "id": "6070250ad2cc",
-  "link": "https://www.folhavitoria.com.br/economia/cinco-sinais-de-alerta-mostram-que-sua-empresa-pode-estar-em-crise/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "5 sinais de alerta mostram que sua empresa pode estar em crise",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/08/Antes-do-CNPJ-o-CPF.jpg",
-  "quando": "2026-12-26T18:29:50+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Setenta e cinco empresas enfrentam recuperação judicial no Estado",
-  "legenda": "O Espírito Santo registrava 75 empresas em processo de recuperação judicial ao final de setembro de 2026.\n\nA alta nos pedidos reflete um cenário de juros elevados e inflação, que pressionam o faturamento e as margens do comércio e dos serviços.\n\nEspecialistas apontam que práticas como o uso constante do limite bancário, o atraso de impostos e a contratação de empréstimos para quitar dívidas antigas são sinais claros de crise financeira.\n\nPara evitar o fechamento, a recomendação é projetar o fluxo de caixa, cortar gastos desnecessários e buscar a renegociação com os credores antes que os recursos se esgotem.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T18:30:46.564407+00:00",
-  "com_foto": true,
-  "msg_id": 656
- },
  "a9d6b9be6514": {
   "id": "a9d6b9be6514",
   "link": "https://www.es.gov.br/entrega-voluntaria-de-animais-silvestres-e-alternativa-para-regularizar-a-guarda-e-proteger-a-fauna",
@@ -1093,5 +1078,35 @@
   "criado_em": "2026-12-27T18:30:34.534974+00:00",
   "com_foto": true,
   "msg_id": 740
+ },
+ "2740fe8c180a": {
+  "id": "2740fe8c180a",
+  "link": "https://www.vitoria.es.gov.br/noticia/cancelamento-de-show-da-shakira-procon-vitoria-orienta-sobre-devolucao-do-valor-dos-ingressos-58065",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Cancelamento de show da Shakira: Procon Vitória orienta sobre devolução do valor dos ingressos",
+  "foto": null,
+  "quando": "2026-12-27T18:40:30.570662+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Procon orienta sobre reembolso de ingressos para show cancelado",
+  "legenda": "Quem comprou ingressos para o show da cantora Shakira no Estádio Kleber Andrade, previsto para janeiro de 2027, deve solicitar a devolução do dinheiro.\n\nA orientação foi divulgada pelo Procon Vitória após o cancelamento da reserva do espaço para a realização do evento.\n\nDe acordo com o órgão de defesa do consumidor, os pedidos de reembolso devem ser feitos diretamente na plataforma de vendas.\n\nCaso haja dificuldades na restituição integral dos valores, os cidadãos podem registrar uma reclamação nos canais de atendimento do Procon Municipal.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T18:40:30.570662+00:00",
+  "com_foto": false,
+  "msg_id": 741
+ },
+ "9d9abd82f7f3": {
+  "id": "9d9abd82f7f3",
+  "link": "https://www.folhavitoria.com.br/pet/cade-meu-pet-cachorro-e-encontrado-na-rodovia-do-sol-em-vila-velha-e-tutores-sao-procurados/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Cachorro é encontrado na Rodovia do Sol, em Vila Velha, e tutores são procurados",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Cade-Meu-Pet-Cao-encontrado-em-Vila-Velha.jpg",
+  "quando": "2026-12-27T18:37:51+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cachorro perdido é achado na Rodovia do Sol",
+  "legenda": "Um cachorro perdido foi encontrado na tarde de sábado (26) na Rodovia do Sol, em Vila Velha.\n\nO animal tem pelagem curta e marrom, orelhas caídas e focinho rosado. Quem o encontrou está arcando com os cuidados e pede ajuda com medicamentos.\n\nInformações sobre os tutores podem ser repassadas para Valeska pelo telefone (69) 8106-5667.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T18:40:30.570662+00:00",
+  "com_foto": true,
+  "msg_id": 742
  }
 }
