@@ -1,34 +1,4 @@
 {
- "8b4b80d1b020": {
-  "id": "8b4b80d1b020",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/26/redes-sociais-luzes-e-vizinhos-veja-dicas-de-seguranca-para-proteger-a-casa-durante-as-viagens-de-fim-de-ano.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Redes sociais, luzes e vizinhos: veja dicas de segurança para proteger a casa durante as viagens de fim de ano",
-  "foto": null,
-  "quando": "2026-12-26T15:10:30.837387+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Guarda Municipal dá dicas de segurança para viagens de fim de ano",
-  "legenda": "Vai viajar nas festas de fim de ano? A Guarda Municipal de Cariacica listou cuidados essenciais para proteger a sua casa enquanto você estiver fora.\n\nA recomendação principal é não avisar nas redes sociais que o imóvel ficará vazio. Também vale a pena pedir para um vizinho de confiança recolher as correspondências e ficar de olho na movimentação.\n\nAntes de pegar a estrada, certifique-se de trancar todas as portas, portões e janelas. O uso de luzes com temporizador ajuda a dar a impressão de que há gente no local.\n\nSe ao voltar você perceber algum sinal de arrombamento, a orientação é não entrar em casa e chamar a polícia imediatamente.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T15:10:30.837387+00:00",
-  "com_foto": true,
-  "msg_id": 641
- },
- "a114506e100a": {
-  "id": "a114506e100a",
-  "link": "https://www.folhavitoria.com.br/religiao/festa-de-sao-benedito-tera-procissao-pelas-ruas-de-vitoria-neste-domingo-veja-a-programacao/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Festa de São Benedito terá procissão pelas ruas de Vitória neste domingo; veja a programação",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Sao-Benedito-2.jpg",
-  "quando": "2026-12-26T15:02:24+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Centro de Vitória recebe tradicional Festa de São Benedito neste domingo",
-  "legenda": "O Centro Histórico de Vitória recebe neste domingo a tradicional Festa de São Benedito, considerada a mais antiga homenagem ao santo no Espírito Santo.\n\nA programação começa às 10h com missa na Igreja de Nossa Senhora do Rosário dos Pretos. Às 15h ocorre a montagem do andor com flores e adornos.\n\nA partir das 17h, os fiéis seguem em procissão pelas ruas da região até a Catedral Metropolitana, onde haverá a missa de encerramento às 18h.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T15:10:30.837387+00:00",
-  "com_foto": true,
-  "msg_id": 642
- },
  "21dda072a175": {
   "id": "21dda072a175",
   "link": "https://www.folhavitoria.com.br/policia/mulher-e-morta-a-facadas-no-natal-e-ex-companheiro-e-suspeito-do-crime-no-es/",
@@ -778,5 +748,50 @@
   "criado_em": "2026-12-27T15:00:40.171653+00:00",
   "com_foto": true,
   "msg_id": 704
+ },
+ "f50edef7893d": {
+  "id": "f50edef7893d",
+  "link": "https://www.folhavitoria.com.br/esportes/geovani-silva-vence-enquete-do-maior-jogador-do-futebol-capixaba-de-todos-os-tempos/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Geovani Silva vence enquete do maior jogador do futebol capixaba de todos os tempos",
+  "foto": "https://www.youtube.com/embed/FmG6J6vLVjc",
+  "quando": "2026-12-27T15:04:25+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Geovani Silva é eleito o maior jogador capixaba da história",
+  "legenda": "O ex-meia Geovani Silva foi eleito o maior jogador da história do futebol capixaba em votação popular promovida em dezembro.\n\nO resultado foi divulgado após consulta a especialistas e mais de 500 votos do público. Geovani liderou a preferência com 31% da preferência.\n\nSávio ficou na segunda posição, somando 26% dos votos, enquanto Fontana fechou o pódio na terceira colocação com 22%.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T15:10:31.048774+00:00",
+  "com_foto": true,
+  "msg_id": 705
+ },
+ "32c0a6498444": {
+  "id": "32c0a6498444",
+  "link": "https://www.folhavitoria.com.br/tempo/onda-de-calor-no-es-pode-atravessar-o-reveillon-e-durar-ate-4-de-janeiro/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Onda de calor no ES pode atravessar o Réveillon e durar até 4 de janeiro",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/praia-calor-sol.jpg",
+  "quando": "2026-12-27T15:04:19+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Onda de calor no Espírito Santo pode durar até janeiro",
+  "legenda": "O Espírito Santo pode celebrar a virada do ano sob forte calor em diversas regiões capixabas.\n\nDe acordo com a Defesa Civil Estadual, as temperaturas devem ficar até 5°C acima da média e o fenômeno pode se estender até o dia 4 de janeiro.\n\nCidades como Cachoeiro de Itapemirim, Linhares e Vitória registraram máximas elevadas neste domingo, enquanto dezenas de municípios seguem sob alerta de grande perigo.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T15:10:31.048774+00:00",
+  "com_foto": true,
+  "msg_id": 706
+ },
+ "f7b7f13d9c84": {
+  "id": "f7b7f13d9c84",
+  "link": "https://www.folhavitoria.com.br/policia/homem-apontado-como-gerente-do-trafico-morre-em-confronto-em-vitoria/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Homem apontado como gerente do tráfico morre em confronto em Vitória",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/11/Drone-no-cafezal-2.jpg",
+  "quando": "2026-12-27T15:01:59+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Gerente do tráfico morre em confronto com a PM no Morro do Cabral",
+  "legenda": "Um homem de 27 anos apontado como gerente do tráfico de drogas morreu após um confronto com a Polícia Militar no Morro do Cabral, em Vitória, neste domingo (27).\n\nSegundo a corporação, equipes realizavam patrulhamento na região quando foram alvos de disparos de arma de fogo. Houve revide e dois suspeitos foram baleados. Um deles não resistiu aos ferimentos e morreu no hospital; o outro permaneceu internado sob escolta.\n\nIdentificado como Gabriel França Ferreira, conhecido como Tchola, o suspeito morto era foragido da Justiça e réu por um ataque a tiros ocorrido em janeiro deste ano no Morro do Quadro. Com os suspeitos, a polícia apreendeu armas, celulares e rádios comunicadores.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T15:10:31.048774+00:00",
+  "com_foto": true,
+  "msg_id": 707
  }
 }
