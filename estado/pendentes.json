@@ -1,19 +1,4 @@
 {
- "e46321e94899": {
-  "id": "e46321e94899",
-  "link": "https://www.folhavitoria.com.br/esportes/quando-comeca-o-capixabao-2027-confira-os-jogos-da-primeira-rodada/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Quando começa o Capixabão 2027? Confira os jogos da primeira rodada",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/03/HMM_1764-1.jpg",
-  "quando": "2026-12-26T18:02:00+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Tabela e datas do Capixabão 2027 são divulgadas pela FES",
-  "legenda": "O futebol capixaba já tem data para retornar.\n\nA Federação de Futebol do Espírito Santo divulgou a tabela e o formato do Capixabão 2027, que terá início em 12 de janeiro e encerramento em 27 de março.\n\nDez equipes participam da primeira fase em turno único, sendo que os oito melhores avançam para o mata-mata e os dois últimos colocados são rebaixados para a segunda divisão.\n\nO torneio garante vagas em competições nacionais importantes para o campeão e para o vice ao final da temporada.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-26T18:10:32.939320+00:00",
-  "com_foto": true,
-  "msg_id": 654
- },
  "1ced213a3c89": {
   "id": "1ced213a3c89",
   "link": "https://www.agazeta.com.br/ta-no-lucro/apagao-do-banestes-chega-ao-quinto-dia-ainda-sem-prazo-de-solucao-1226",
@@ -1078,5 +1063,20 @@
   "criado_em": "2026-12-27T18:00:43.136998+00:00",
   "com_foto": true,
   "msg_id": 737
+ },
+ "e51b9c2016b0": {
+  "id": "e51b9c2016b0",
+  "link": "https://www.folhavitoria.com.br/economia/banestes-normaliza-pix-e-restabelece-limites-de-transferencia/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Banestes normaliza Pix e restabelece limites de transferência",
+  "foto": "https://www.folhavitoria.com.br/wp-content/uploads/2026/02/Banestes-faixada.jpg",
+  "quando": "2026-12-27T18:15:01+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Banestes normaliza o Pix e restabelece limites de transferência",
+  "legenda": "O sistema de Pix do Banestes voltou a funcionar normalmente neste domingo (27), com o retorno dos limites padrões de transferência para os clientes.\n\nA ferramenta havia enfrentado instabilidades e ficado indisponível após medidas de segurança adotadas pela instituição financeira para conter atividades atípicas.\n\nClientes que sofreram impactos durante o período de instabilidade podem solicitar uma análise individual diretamente nas agências ou por telefone para verificar possíveis prejuízos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-27T18:20:31.102381+00:00",
+  "com_foto": true,
+  "msg_id": 738
  }
 }
