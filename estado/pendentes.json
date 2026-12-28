@@ -1,34 +1,4 @@
 {
- "706685d13c4f": {
-  "id": "706685d13c4f",
-  "link": "https://www.agazeta.com.br/es/cotidiano/calor-do-deserto-es-aparece-mais-quente-que-partes-do-saara-em-mapa-de-instituto-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Calor do deserto: ES aparece mais quente que partes do Saara em mapa de instituto",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798388630824_20261227150409_3f651ede6b27f1e0a51169ee036a7697eb8712bb.png",
-  "quando": "2026-12-27T16:58:43+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Calor no ES supera temperaturas registradas em partes do Saara",
-  "legenda": "O Espírito Santo registrou marcas mais altas de calor do que trechos do deserto do Saara neste sábado (26).\n\nA situação foi apontada em um mapa global de temperaturas do Centro Europeu de Previsões Meteorológicas de Médio Prazo.\n\nEnquanto o Hemisfério Norte enfrenta o inverno, o Brasil passa por uma forte onda de calor que deve persistir nos próximos dias.\n\nEspecialistas alertam que o Estado também apresenta índices extremos de radiação ultravioleta, exigindo cuidados com a exposição ao sol.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T17:00:38.876497+00:00",
-  "com_foto": true,
-  "msg_id": 727
- },
- "7e5bd371e5a2": {
-  "id": "7e5bd371e5a2",
-  "link": "https://www.agazeta.com.br/mundo/como-nosso-corpo-sofre-e-se-adapta-em-uma-onda-de-calor-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Como nosso corpo sofre (e se adapta) em uma onda de calor",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798390285769_ace_standard_raw_cpsprodpb_00bf_live_b68254f0_e293_11f0_839f_579243cf4345.jpg",
-  "quando": "2026-12-27T16:50:46+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Alerta vermelho de calor extremo atinge o Espírito Santo",
-  "legenda": "O Espírito Santo está entre os estados afetados por um alerta vermelho de grande perigo emitido pelo Instituto Nacional de Meteorologia devido a uma onda de calor.\n\nA situação exige atenção redobrada, pois a exposição prolongada a temperaturas extremas pode causar desidratação, insolação e sobrecarga no sistema cardiovascular.\n\nEspecialistas reforçam a importância de manter a hidratação constante, evitar exposição solar nos horários de pico e redobrar os cuidados com idosos e crianças.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T17:00:38.876497+00:00",
-  "com_foto": true,
-  "msg_id": 728
- },
  "ee7b257ac695": {
   "id": "ee7b257ac695",
   "link": "https://www.agazeta.com.br/es/cotidiano/promotor-denuncia-transferencias-fraudulentas-de-r-104-mil-via-pix-no-banestes-1226",
@@ -1123,5 +1093,20 @@
   "criado_em": "2026-12-28T16:10:45.895369+00:00",
   "com_foto": true,
   "msg_id": 813
+ },
+ "5861a90a6d1d": {
+  "id": "5861a90a6d1d",
+  "link": "https://www.agazeta.com.br/ta-no-lucro/falha-no-pix-obriga-cliente-do-banestes-a-pegar-dinheiro-emprestado-para-voltar-ao-es-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Falha no Pix obriga cliente do Banestes a pegar dinheiro emprestado para voltar ao ES",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798476514857_whatsapp_image_2026_12_28_at_09.jpeg",
+  "quando": "2026-12-28T16:51:12+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Instabilidade no Banestes deixa cliente sem dinheiro durante viagem",
+  "legenda": "Uma falha nos serviços do Banestes deixou clientes sem acesso ao próprio dinheiro durante o feriado de Natal.\n\nO operador de escavadeira hidráulica José Roberto Severino dos Santos, de 41 anos, saiu de Vitória para passar a data com a mãe na Bahia e não conseguiu movimentar a conta. Para pagar alimentação, combustível e pedágios, ele recorreu a amigos e só liberou os valores na manhã de segunda-feira (28), em uma agência da capital capixaba.\n\nDe acordo com o banco, o sistema teve instabilidades entre os dias 20 e 23 e ficou indisponível a partir do dia 24 por medidas operacionais e de segurança, após o registro de atividades atípicas. O Pix voltou a funcionar no domingo (27) para operações de até R$ 20 mil, mas alguns clientes ainda apontaram falhas na segunda-feira.\n\nQuem ainda enfrentar problemas no aplicativo ou se sentir prejudicado deve procurar uma agência para análise individual do caso. Dúvidas podem ser tiradas pelos telefones (27) 3383-2030, na Grande Vitória, e 0800 645 2030, nas outras regiões.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T17:00:42.466132+00:00",
+  "com_foto": true,
+  "msg_id": null
  }
 }
