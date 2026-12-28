@@ -1,34 +1,4 @@
 {
- "626ac61bf730": {
-  "id": "626ac61bf730",
-  "link": "https://www.vitoria.es.gov.br/noticia/vitoria-antecipa-horario-de-coleta-noturna-domiciliar-nas-vesperas-do-natal-e-ano-novo-58062",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Vitória antecipa horário de coleta noturna domiciliar nas vésperas do Natal e Ano Novo",
-  "foto": null,
-  "quando": "2026-12-27T18:00:43.136998+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Coleta de lixo noturna é antecipada em Vitória nas vésperas de feriado",
-  "legenda": "Moradores da capital devem ficar atentos às mudanças na limpeza urbana para as festas de fim de ano.\n\nNos dias 24 e 31 de dezembro, a coleta noturna de resíduos começa mais cedo, a partir das 17h.\n\nA alteração tem como objetivo permitir que os trabalhadores do setor passem as festividades com seus familiares.\n\nA administração municipal informou que os demais serviços nos feriados, como varrição e limpeza de praias, funcionam normalmente.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T18:00:43.136998+00:00",
-  "com_foto": false,
-  "msg_id": 736
- },
- "42b818f79f9c": {
-  "id": "42b818f79f9c",
-  "link": "https://www.agazeta.com.br/brasil/jogadora-capixaba-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Jogadora capixaba Lelê Villar é libertada de prisão na Rússia e está em voo para Vitória",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798394158791_image_23.jpg",
-  "quando": "2026-12-27T17:58:50+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Jogadora capixaba Lelê Villar é solta na Rússia e volta ao ES",
-  "legenda": "A jogadora capixaba Letícia \"Lelê\" Villar foi libertada de uma penitenciária na Rússia e está voltando para o Espírito Santo.\n\nA atleta de 33 anos estava presa desde julho de 2025, condenada por porte de drogas e contrabando após cruzar a fronteira da Estônia para a Rússia.\n\nSua soltura ocorreu após um acordo diplomático em que o Brasil extraditou o russo Serguei Tcherkasov, acusado de espionagem. No aeroporto de Brasília, Lelê agradeceu o apoio e afirmou que está retornando para reencontrar familiares na capital capixaba.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T18:00:43.136998+00:00",
-  "com_foto": true,
-  "msg_id": 737
- },
  "e51b9c2016b0": {
   "id": "e51b9c2016b0",
   "link": "https://www.folhavitoria.com.br/economia/banestes-normaliza-pix-e-restabelece-limites-de-transferencia/",
@@ -1078,5 +1048,50 @@
   "criado_em": "2026-12-28T18:00:40.751828+00:00",
   "com_foto": true,
   "msg_id": 818
+ },
+ "cebeea502e7e": {
+  "id": "cebeea502e7e",
+  "link": "https://www.folhavitoria.com.br/economia/agronegocio/nova-regra-da-europa-pode-afetar-preco-e-venda-do-cafe-do-espirito-santo/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Nova regra da Europa pode afetar preço e venda do café do Espírito Santo?",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/07/Cafe-conilon.jpg",
+  "quando": "2026-12-28T18:03:03+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Nova regra da Europa exige comprovação de origem do café capixaba",
+  "legenda": "Novas exigências da União Europeia passam a valer nesta quarta-feira (30) para a comercialização de produtos agrícolas.\n\nProdutores de café do Espírito Santo agora precisam comprovar a origem dos grãos e a ausência de desmatamento em suas áreas de cultivo para continuar vendendo para o mercado europeu.\n\nA norma também exige o envio de coordenadas geográficas das lavouras e o cumprimento de legislações trabalhistas e ambientais brasileiras. Especialistas avaliam que o Estado está em vantagem, mas quem não se adequar pode enfrentar perda de espaço e redução nos preços pagos pela produção.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T18:10:28.597928+00:00",
+  "com_foto": true,
+  "msg_id": 819
+ },
+ "1756647f13cf": {
+  "id": "1756647f13cf",
+  "link": "https://www.folhavitoria.com.br/politica/prefeitura-de-vitoria-anuncia-economista-como-novo-secretario-de-fazenda/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Prefeitura de Vitória anuncia economista como novo secretário de Fazenda",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Prefeitura-de-Vitoria-anuncia-economista-como-novo-secretario-de-Fazenda.jpg",
+  "quando": "2026-12-28T18:01:49+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Prefeitura de Vitória tem novo secretário de Fazenda",
+  "legenda": "A Prefeitura de Vitória tem um novo nome à frente da Secretaria Municipal de Fazenda.\n\nO economista Eduardo Araújo foi anunciado para o cargo pela administração municipal.\n\nEle é mestre em Políticas Públicas pela Universidade de Oxford e possui experiência como auditor de finanças do Tesouro Estadual, além de passagens pelo Bandes e pela Cesan.\n\nA gestão destacou que o novo secretário terá o desafio de aprimorar a gestão financeira e preparar a capital para as mudanças da reforma tributária.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T18:10:28.597928+00:00",
+  "com_foto": true,
+  "msg_id": 820
+ },
+ "e6c111cc28d4": {
+  "id": "e6c111cc28d4",
+  "link": "https://www.folhavitoria.com.br/meio-ambiente/so-10-das-areas-protegidas-do-es-tem-plano-contra-especies-invasoras-diz-estudo-da-ufes/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Só 10% das áreas protegidas do ES têm plano contra espécies invasoras, diz estudo da Ufes",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Especies-invasoras_-pesquisa-alerta-para-falta-de-planejamento-em-unidades-de-conservacao-do-ES.jpg",
+  "quando": "2026-12-28T17:58:39+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Estudo aponta falhas em áreas protegidas do ES contra espécies invasoras",
+  "legenda": "Apenas uma pequena parcela das unidades de conservação do Espírito Santo está preparada para lidar com espécies exóticas invasoras.\n\nUm estudo feito na Ufes analisou 69 áreas protegidas entre federais, estaduais e municipais. A pesquisa apontou que somente 10,1% delas possuem informações adequadas para orientar o combate a esses organismos.\n\nO levantamento também destacou que quase três quartos das unidades avaliadas não contam com plano de manejo. Entre os documentos existentes, falhas na identificação das espécies e a falta de prioridades no controle foram os principais problemas encontrados pelos pesquisadores.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T18:10:28.597928+00:00",
+  "com_foto": true,
+  "msg_id": 821
  }
 }
