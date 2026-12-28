@@ -1,34 +1,4 @@
 {
- "7dd6f5c09b7d": {
-  "id": "7dd6f5c09b7d",
-  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/homem-e-baleado-no-peito-e-no-braco-durante-troca-de-tiros-entre-pm-e-grupo-armado-na-serra.ghtml",
-  "veiculo": "g1 ES",
-  "titulo_original": "Homem é baleado no peito e no braço ao tentar fugir de troca de tiros entre PM e grupo armado na Serra",
-  "foto": null,
-  "quando": "2026-12-27T14:30:37.005512+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem baleado durante troca de tiros na Serra",
-  "legenda": "Um homem foi baleado durante uma troca de tiros entre a Polícia Militar e suspeitos armados na madrugada deste domingo (27), no bairro Belvedere, na Serra.\n\nDe acordo com a PM, os policiais realizavam patrulhamento na região quando foram atacados pelo grupo, gerando um revide. A vítima relatou que estava com amigos e foi atingida ao tentar fugir dos disparos.\n\nO homem foi socorrido por conhecidos e encaminhado à UPA de Serra Sede, aguardando transferência para o Hospital Estadual Dr. Jayme Santos Neves. Nenhum suspeito foi preso até o momento e o caso será investigado pela Polícia Civil.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T14:30:37.005512+00:00",
-  "com_foto": true,
-  "msg_id": 701
- },
- "ce535d24d7f8": {
-  "id": "ce535d24d7f8",
-  "link": "https://www.folhavitoria.com.br/cotidiano/motoristas-enfrentam-lentidao-na-terceira-ponte-neste-domingo/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Motoristas enfrentam lentidão na Terceira Ponte neste domingo",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Transito-Terceira-Ponte.jpg",
-  "quando": "2026-12-27T14:29:43+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Trânsito lento complica motoristas na Terceira Ponte",
-  "legenda": "Quem precisa atravessar de Vitória para Vila Velha nesta manhã de domingo está encontrando dificuldades na via.\n\nO tráfego intenso gera lentidão e trechos completamente parados na Terceira Ponte, um cenário atípico para o horário.\n\nA Ceturb-ES foi acionada para explicar o motivo da retenção, mas ainda não deu retorno.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T14:30:37.005512+00:00",
-  "com_foto": true,
-  "msg_id": 702
- },
  "054cb5d9c7fc": {
   "id": "054cb5d9c7fc",
   "link": "https://www.vitoria.es.gov.br/noticia/prefeita-cris-samorini-entrega-cozinha-comunitaria-e-amplia-seguranca-alimentar-em-vitoria-58044",
@@ -1303,5 +1273,35 @@
   "criado_em": "2026-12-28T14:30:36.923568+00:00",
   "com_foto": true,
   "msg_id": 798
+ },
+ "c5610940f326": {
+  "id": "c5610940f326",
+  "link": "https://www.agazeta.com.br/esportes/es-vai-receber-novamente-a-etapa-decisiva-do-mundial-de-bodyboarding-em-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Espírito Santo pode novamente receber etapa decisiva do Mundial de bodyboarding feminino",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1789772053620_whatsapp_image_2026_09_18_at_19.jpeg",
+  "quando": "2026-12-28T14:40:27+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "ES pode receber etapa decisiva do Mundial de bodyboarding em 2027",
+  "legenda": "O Espírito Santo pode voltar a receber a etapa decisiva do Circuito Mundial de Bodyboarding feminino em 2027.\n\nA programação divulgada pelo International Bodyboarding Committee prevê a realização do evento na praia de Jacaraípe, na Serra, entre os dias 23 de setembro e 3 de outubro.\n\nApesar de figurar no calendário internacional, a realização ainda não está 100% garantida e depende de captação de recursos e apoios públicos.\n\nAlém da disputa profissional, o Estado também pode receber uma etapa classificatória da categoria Júnior em Vila Velha, prevista para o mês de junho.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T14:40:45.699996+00:00",
+  "com_foto": true,
+  "msg_id": 799
+ },
+ "a3d526efa661": {
+  "id": "a3d526efa661",
+  "link": "https://www.folhavitoria.com.br/pet/cade-meu-pet-valentim-cachorro-usando-laco-de-natal-desaparece-em-jardim-america-cariacica/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Valentim, cachorro usando laço de Natal desaparece em Jardim América, Cariacica",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Cade-Meu-Pet-Valentim-cao-desaparecido-em-Jardim-America.jpg",
+  "quando": "2026-12-28T14:37:34+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cachorro Valentim desaparece em Jardim América",
+  "legenda": "O tutor do cachorro Valentim pede ajuda para encontrar o animal de estimação desaparecido em Cariacica.\n\nO cão sumiu na manhã de domingo na Rua Bahia, localizada no bairro Jardim América. Valentim tem pelo volumoso nas cores preta e branca, além de uma faixa branca que vai da testa até o focinho.\n\nNo momento em que fugiu, o animal usava um laço de Natal. Quem tiver informações sobre o paradeiro do pet pode entrar em contato pelo telefone (27) 99782-4271.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T14:40:45.699996+00:00",
+  "com_foto": true,
+  "msg_id": 800
  }
 }
