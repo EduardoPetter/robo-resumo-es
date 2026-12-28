@@ -1,34 +1,4 @@
 {
- "684d63b064de": {
-  "id": "684d63b064de",
-  "link": "https://www.agazeta.com.br/esportes/atleta-capixaba-que-estava-presa-na-russia-chega-ao-es-e-deixa-aeroporto-por-area-restrita-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Atleta capixaba que estava presa na Rússia chega ao ES e deixa aeroporto por área restrita",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798408847957_thumb_videos_g1_2026_11_27t161344.jpg",
-  "quando": "2026-12-27T22:05:42+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Atleta capixaba presa na Rússia desembarca no Aeroporto de Vitória",
-  "legenda": "A jogadora capixaba de futebol de areia Letícia Villar chegou ao Aeroporto de Vitória na tarde deste domingo, após passar meses presa na Rússia. Ela desembarcou por uma área restrita e reencontrou seus familiares.\n\nA atleta estava detida desde julho de 2025 e foi condenada pela Justiça russa a mais de cinco anos de prisão. O retorno ao Brasil ocorreu por meio de um acordo diplomático.\n\nDurante o período em que permaneceu no exterior, a defesa e a família denunciaram condições precárias de encarceramento e jornadas exaustivas de trabalho. A liberação foi confirmada em nota conjunta dos ministérios brasileiros.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T22:10:31.057368+00:00",
-  "com_foto": true,
-  "msg_id": 759
- },
- "1ef064f378d0": {
-  "id": "1ef064f378d0",
-  "link": "https://www.folhavitoria.com.br/pet/cade-meu-pet-cachorra-de-5-anos-foge-de-casa-na-noite-de-natal-em-vila-velha/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Cachorra de 5 anos foge de casa na noite de Natal em Vila Velha",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Cade-Meu-Pet-Cachorra-de-5-anos-foge-de-casa-na-noite-de-Natal-em-Vila-Velha.jpg",
-  "quando": "2026-12-27T21:59:42+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cadela foge de casa na noite de Natal em Vila Velha",
-  "legenda": "Uma cachorra de cinco anos está desaparecida desde a noite de Natal após fugir de uma residência no bairro Guaranhuns, em Vila Velha.\n\nO animal, batizado de Maya, pesa cerca de 12 quilos, possui pelos claros, unhas pretas e brancas, e uma orelha esquerda mais caída com uma pequena dobra. Na ocasião do desaparecimento, ela usava uma coleira azul.\n\nInformações sobre o paradeiro da cadela podem ser repassadas à tutora Adriana por meio do telefone (27) 99747-3211.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T22:10:31.057368+00:00",
-  "com_foto": true,
-  "msg_id": 760
- },
  "bab189d02ced": {
   "id": "bab189d02ced",
   "link": "https://www.agazeta.com.br/ta-no-lucro/apagao-no-banestes-clientes-reclamam-que-servicos-continuam-indisponiveis-1226",
@@ -1438,5 +1408,20 @@
   "criado_em": "2026-12-28T22:00:48.640318+00:00",
   "com_foto": true,
   "msg_id": 864
+ },
+ "44d6ded28d5c": {
+  "id": "44d6ded28d5c",
+  "link": "https://www.folhavitoria.com.br/economia/mais-caras-do-brasil-maersk-aumenta-tarifas-para-porto-de-vitoria/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Mais caras do Brasil: Maersk aumenta tarifas para Porto de Vitória",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/08/Porto-de-Vitoria.jpeg",
+  "quando": "2026-12-28T22:05:20+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Porto de Vitória terá a tarifa mais cara do país a partir de 2027",
+  "legenda": "O Porto de Vitória terá, a partir de janeiro de 2027, as tarifas mais caras do Brasil para a movimentação de contêineres secos e refrigerados nas operações de importação da Maersk.\n\nA companhia dinamarquesa anunciou que o reajuste de 10,5% é uma resposta à reforma tributária e à nova alíquota da CBS aprovada pelo Senado.\n\nCom a alta, a movimentação de um contêiner seco na Capital capixaba vai custar R$ 1.825, enquanto o modelo refrigerado chegará a R$ 2.155, pressionando a competitividade das empresas locais.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T22:10:33.604330+00:00",
+  "com_foto": true,
+  "msg_id": 865
  }
 }
