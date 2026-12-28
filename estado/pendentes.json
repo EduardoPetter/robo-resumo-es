@@ -1258,5 +1258,20 @@
   "criado_em": "2026-12-28T15:10:38.739577+00:00",
   "com_foto": false,
   "msg_id": 803
+ },
+ "6ca4f3d869ed": {
+  "id": "6ca4f3d869ed",
+  "link": "https://www.agazeta.com.br/es/cotidiano/situacao-critica-do-rio-jucu-ja-provoca-falta-de-agua-e-cesan-nao-descarta-restricao-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Situação crítica do Rio Jucu já provoca falta de água e Cesan não descarta restrição",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798470366391_copia_de_template_radar_a_gazeta_2.jpg",
+  "quando": "2026-12-28T15:18:09+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Baixo nível do Rio Jucu causa falta de água e alerta da Cesan",
+  "legenda": "A situação crítica do Rio Jucu está afetando o abastecimento de água em bairros da Grande Vitória.\n\nCom as altas temperaturas, o consumo de água mais do que dobrou nos últimos dias, o que tem impedido a recuperação dos reservatórios da Cesan.\n\nA companhia alerta para a necessidade de uso consciente e não descarta medidas de restrição caso os níveis do manancial continuem baixando.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T15:20:28.756467+00:00",
+  "com_foto": true,
+  "msg_id": 804
  }
 }
