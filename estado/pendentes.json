@@ -1,34 +1,4 @@
 {
- "2740fe8c180a": {
-  "id": "2740fe8c180a",
-  "link": "https://www.vitoria.es.gov.br/noticia/cancelamento-de-show-da-shakira-procon-vitoria-orienta-sobre-devolucao-do-valor-dos-ingressos-58065",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Cancelamento de show da Shakira: Procon Vitória orienta sobre devolução do valor dos ingressos",
-  "foto": null,
-  "quando": "2026-12-27T18:40:30.570662+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Procon orienta sobre reembolso de ingressos para show cancelado",
-  "legenda": "Quem comprou ingressos para o show da cantora Shakira no Estádio Kleber Andrade, previsto para janeiro de 2027, deve solicitar a devolução do dinheiro.\n\nA orientação foi divulgada pelo Procon Vitória após o cancelamento da reserva do espaço para a realização do evento.\n\nDe acordo com o órgão de defesa do consumidor, os pedidos de reembolso devem ser feitos diretamente na plataforma de vendas.\n\nCaso haja dificuldades na restituição integral dos valores, os cidadãos podem registrar uma reclamação nos canais de atendimento do Procon Municipal.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T18:40:30.570662+00:00",
-  "com_foto": false,
-  "msg_id": 741
- },
- "9d9abd82f7f3": {
-  "id": "9d9abd82f7f3",
-  "link": "https://www.folhavitoria.com.br/pet/cade-meu-pet-cachorro-e-encontrado-na-rodovia-do-sol-em-vila-velha-e-tutores-sao-procurados/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Cachorro é encontrado na Rodovia do Sol, em Vila Velha, e tutores são procurados",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Cade-Meu-Pet-Cao-encontrado-em-Vila-Velha.jpg",
-  "quando": "2026-12-27T18:37:51+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cachorro perdido é achado na Rodovia do Sol",
-  "legenda": "Um cachorro perdido foi encontrado na tarde de sábado (26) na Rodovia do Sol, em Vila Velha.\n\nO animal tem pelagem curta e marrom, orelhas caídas e focinho rosado. Quem o encontrou está arcando com os cuidados e pede ajuda com medicamentos.\n\nInformações sobre os tutores podem ser repassadas para Valeska pelo telefone (69) 8106-5667.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T18:40:30.570662+00:00",
-  "com_foto": true,
-  "msg_id": 742
- },
  "d5b15d5fdaa1": {
   "id": "d5b15d5fdaa1",
   "link": "https://www.vitoria.es.gov.br/noticia/defesa-civil-reforca-orientacoes-para-prevenir-riscos-durante-onda-de-calor-em-vitoria-58068",
@@ -1108,5 +1078,20 @@
   "criado_em": "2026-12-28T18:20:31.994610+00:00",
   "com_foto": true,
   "msg_id": 825
+ },
+ "546c021a3387": {
+  "id": "546c021a3387",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/28/es-recebe-novo-aviso-vermelho-de-grande-perigo-para-onda-de-calor.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "ES recebe novo aviso vermelho de grande perigo para onda de calor",
+  "foto": null,
+  "quando": "2026-12-28T18:40:49.104011+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "ES recebe novo alerta vermelho de grande perigo por onda de calor",
+  "legenda": "O Espírito Santo entrou novamente em alerta vermelho de grande perigo devido à forte onda de calor que atinge o estado.\n\nO aviso emitido pelo Inmet começou a valer nesta segunda-feira e segue em vigor até o fim da noite de quarta-feira. A previsão indica registros térmicos pelo menos 5°C acima da média histórica por vários dias consecutivos, o que eleva os riscos para a saúde.\n\nEspecialistas apontam que as marcas perto dos 40°C podem persistir até o dia 1º de janeiro em território capixaba. No último fim de semana, a Grande Vitória já havia registrado índices próximos desse patamar, com sensação térmica superando os 42°C.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T18:40:49.104011+00:00",
+  "com_foto": true,
+  "msg_id": 826
  }
 }
