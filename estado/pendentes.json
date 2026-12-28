@@ -1,19 +1,4 @@
 {
- "ecb18f011e6d": {
-  "id": "ecb18f011e6d",
-  "link": "https://www.agazeta.com.br/es/economia/apagao-no-banestes-pix-retorna-com-limite-reduzido-no-sexto-dia-de-problemas-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Apagão no Banestes: pix retorna com limite reduzido no sexto dia de problemas",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798363411952_img_4122.jpeg",
-  "quando": "2026-12-27T10:42:09+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banestes retoma Pix com limite reduzido no sexto dia de falhas",
-  "legenda": "O sistema do Banestes completou seis dias de instabilidade neste domingo.\n\nO Pix voltou a funcionar para os correntistas, mas as transações passam a contar com limites diários reduzidos.\n\nA instituição financeira informou que equipes técnicas continuam trabalhando para normalizar totalmente os serviços, mas ainda não há prazo definido.\n\nClientes que sofreram impactos financeiros podem procurar o banco para análise individual de reparação.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T10:50:31.536273+00:00",
-  "com_foto": true,
-  "msg_id": 687
- },
  "9a8d91de7bb6": {
   "id": "9a8d91de7bb6",
   "link": "https://www.agazeta.com.br/es/economia/apagao-no-banestes-o-que-se-sabe-e-o-que-falta-explicar-sobre-o-problema-1226",
@@ -1228,5 +1213,20 @@
   "criado_em": "2026-12-28T09:20:34.323303+00:00",
   "com_foto": true,
   "msg_id": 777
+ },
+ "1a6fa831adcf": {
+  "id": "1a6fa831adcf",
+  "link": "https://www.agazeta.com.br/agora/br-101-acidente-mata-duas-pessoas-e-atrapalha-trafego-em-fundao-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "BR 101: acidente mata duas pessoas e atrapalha tráfego em Fundão",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798454770097_whatsapp_image_2026_12_28_at_07.jpeg",
+  "quando": "2026-12-28T10:48:45+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Acidente entre carro e caminhão mata duas pessoas na BR 101 em Fundão",
+  "legenda": "Uma batida entre um carro e um caminhão na BR 101, em Fundão, deixou duas vítimas fatais na manhã deste domingo (28).\n\nO acidente aconteceu no km 227 da rodovia federal. O tráfego no trecho precisou funcionar no sistema pare e siga para o atendimento da ocorrência.\n\nEquipes de socorro e órgãos de segurança foram acionados para o local. A Polícia Rodoviária Federal acompanha a ocorrência para apurar a dinâmica da colisão.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T10:50:48.254605+00:00",
+  "com_foto": true,
+  "msg_id": 781
  }
 }
