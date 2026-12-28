@@ -1,34 +1,4 @@
 {
- "9a8d91de7bb6": {
-  "id": "9a8d91de7bb6",
-  "link": "https://www.agazeta.com.br/es/economia/apagao-no-banestes-o-que-se-sabe-e-o-que-falta-explicar-sobre-o-problema-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Apagão no Banestes: o que se sabe e o que falta explicar sobre o problema",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798363411952_img_4122.jpeg",
-  "quando": "2026-12-27T11:46:34+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banestes restabelece Pix com limite reduzido após seis dias de falhas",
-  "legenda": "A instabilidade nos sistemas do Banestes deixou correntistas sem conseguir movimentar dinheiro desde a véspera de Natal.\n\nNeste domingo, o banco liberou o uso do Pix com um limite diário reduzido, após seis dias de falhas técnicas e comunicados divergentes.\n\nEnquanto a instituição afirma que serviços como pagamento de boletos e cartões funcionam normalmente, clientes relatam dificuldades contínuas em saques e no acesso ao aplicativo.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T11:50:32.620567+00:00",
-  "com_foto": true,
-  "msg_id": 688
- },
- "3e82483bb44e": {
-  "id": "3e82483bb44e",
-  "link": "https://www.folhavitoria.com.br/economia/banestes-segue-instavel-e-mantem-limites-reduzidos-no-pix/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Banestes segue instável e mantém limites reduzidos no Pix",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Limite-pix-banestes-FotoLeitor-Folha-Vitoria.jpg",
-  "quando": "2026-12-27T11:45:05+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banestes mantém Pix com limites reduzidos no sexto dia de falhas",
-  "legenda": "Os clientes do Banestes continuam enfrentando limitações nas transferências via Pix neste domingo.\n\nO sistema bancário apresenta instabilidade desde a última terça-feira e segue operando com tetos diários reduzidos. A instituição informou que equipes técnicas atuam para solucionar o problema, mas ainda não há prazo para o restabelecimento total.\n\nConsumidores que sofreram prejuízos financeiros em decorrência da falha podem solicitar reembolso. Especialistas orientam a reunir comprovantes, extratos e protocolos de atendimento para fundamentar o pedido junto ao banco.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-27T11:50:32.620567+00:00",
-  "com_foto": true,
-  "msg_id": 689
- },
  "0a82992e5489": {
   "id": "0a82992e5489",
   "link": "https://www.vitoria.es.gov.br/noticia/fazenda-de-vitoria-fecha-2026-com-recorde-na-arrecadacao-e-maior-orcamento-da-historia-58042",
@@ -1288,5 +1258,35 @@
   "criado_em": "2026-12-28T11:50:29.909443+00:00",
   "com_foto": false,
   "msg_id": 785
+ },
+ "8a0c6d10bb60": {
+  "id": "8a0c6d10bb60",
+  "link": "https://www.folhavitoria.com.br/esportes/craque-capixaba-do-futevolei-ganha-tudo-em-2026-e-vira-parca-de-neymar/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Craque capixaba do futevôlei ganha tudo em 2026 e vira “parça” de Neymar",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Natalia_Ray.jpg",
+  "quando": "2026-12-28T12:00:00+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Atleta capixaba brilha no futevôlei nacional e joga com Neymar",
+  "legenda": "Uma atleta do Espírito Santo se consolidou como um dos maiores nomes do futevôlei mundial após uma temporada de muitas conquistas.\n\nRayana Servare, de 27 anos, formou a melhor dupla do país ao lado de Natalia Guitler, vencendo torneios importantes como a Liga Brasileira e a Team Águia Futevôlei Cup.\n\nAlém dos títulos internacionais e nacionais conquistados ao longo do ano, a capixaba ainda teve a oportunidade de visitar a residência do jogador Neymar, onde disputou e venceu uma partida da modalidade contra o craque.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T12:00:42.340017+00:00",
+  "com_foto": true,
+  "msg_id": null
+ },
+ "9d8d681e18b0": {
+  "id": "9d8d681e18b0",
+  "link": "https://www.folhavitoria.com.br/cotidiano/reveillon-antecipado-lota-orla-de-cariacica-com-show-de-fogos-veja-fotos-e-video/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Réveillon antecipado lota orla de Cariacica com show de fogos; veja fotos e vídeo",
+  "foto": "https://geo.dailymotion.com/player.html?video=xc93dt2",
+  "quando": "2026-12-28T11:51:03+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Réveillon antecipado reúne multidão e queima de fogos na orla",
+  "legenda": "Uma grande multidão celebrou a virada do ano com antecedência na Nova Orla de Cariacica, neste domingo (27).\n\nO evento marcou os três anos de inauguração do espaço público com uma programação musical diversa.\n\nA festa contou com apresentações de sertanejo, pagode, forró, rock, axé e música católica, além de sete minutos de queima de fogos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-28T12:00:42.340017+00:00",
+  "com_foto": true,
+  "msg_id": 786
  }
 }
