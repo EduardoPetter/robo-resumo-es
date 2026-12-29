@@ -1,19 +1,4 @@
 {
- "89921578a64e": {
-  "id": "89921578a64e",
-  "link": "https://www.folhavitoria.com.br/transito/terceira-ponte-tera-interdicoes-durante-tres-noites-para-obras-de-manutencao/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Terceira Ponte terá interdições durante três noites para obras de manutenção",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/11/Terceira-ponte.png",
-  "quando": "2026-12-28T23:32:22+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Terceira Ponte tem interdições parciais à noite para manutenção",
-  "legenda": "Motoristas que passam pela Terceira Ponte entre Vitória e Vila Velha devem redobrar a atenção nas próximas noites.\n\nAs pistas serão parcialmente interditadas a partir das 23h desta segunda-feira (28), terça (29) e quarta-feira (30) nos dois sentidos.\n\nSegundo a Ceturb-ES, os trabalhos de manutenção acontecem durante a madrugada com liberação prevista até as 5h do dia seguinte.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T23:40:47.720097+00:00",
-  "com_foto": true,
-  "msg_id": 872
- },
  "80e341be77c0": {
   "id": "80e341be77c0",
   "link": "https://www.agazeta.com.br/agora/terceira-ponte-tera-pistas-interditadas-a-noite-para-servicos-de-manutencao-1226",
@@ -1318,5 +1303,20 @@
   "criado_em": "2026-12-29T23:40:30.330653+00:00",
   "com_foto": true,
   "msg_id": 976
+ },
+ "d2689f7fd8c8": {
+  "id": "d2689f7fd8c8",
+  "link": "https://www.agazeta.com.br/es/policia/dois-homens-sao-presos-por-obra-irregular-no-parque-paulo-cesar-vinha-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Dois homens são presos por obra irregular no Parque Paulo César Vinha",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798585638397_copia_de_copia_de_copia_de_copia_de_montagem_com_fotos_com_fundo.jpg",
+  "quando": "2026-12-29T23:47:49+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Duas prisões por obra irregular em parque ambiental de Guarapari",
+  "legenda": "Dois homens foram presos em flagrante nesta terça-feira (29) acusados de realizar uma construção irregular dentro do Parque Estadual Paulo César Vinha, em Guarapari.\n\nA ação da Polícia Militar Ambiental aconteceu após denúncias anônimas sobre invasões e desmatamento na unidade de conservação.\n\nNo local, os agentes encontraram materiais de construção e sinais de supressão de vegetação nativa. Um fiscal do Iema confirmou que a área é protegida por embargo judicial e a dupla foi encaminhada à delegacia.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T23:50:26.817552+00:00",
+  "com_foto": true,
+  "msg_id": 977
  }
 }
