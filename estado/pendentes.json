@@ -1,19 +1,4 @@
 {
- "d0359f729c7d": {
-  "id": "d0359f729c7d",
-  "link": "https://www.folhavitoria.com.br/policia/homem-agride-esposa-sogra-e-filha-e-provoca-incendio-com-os-filhos-dentro-de-casa/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Homem agride esposa, sogra e filha e provoca incêndio com os filhos dentro de casa",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Homem-agride-familiares-faz-gemeos-bebes-refens-e-coloca-fogo-em-casa-em-Cariacica.jpg",
-  "quando": "2026-12-28T14:27:40+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Homem é preso após agredir familiares e atear fogo em casa",
-  "legenda": "Um homem foi preso em Cariacica após agredir familiares e provocar um incêndio com dois bebês dentro de casa.\n\nO caso aconteceu no domingo (27). Segundo a polícia, o suspeito ingeriu bebida alcoólica e agrediu a esposa, a sogra e a filha adolescente.\n\nEm seguida, ele se trancou no imóvel com duas crianças de um ano e oito meses, jogou álcool e ateou fogo em um dos cômodos.\n\nA Polícia Militar negociou a liberação dos bebês e invadiu o local após ver fumaça. O homem entrou em luta corporal com os policiais, mas foi detido e encaminhado ao sistema prisional.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T14:30:36.923568+00:00",
-  "com_foto": true,
-  "msg_id": 798
- },
  "c5610940f326": {
   "id": "c5610940f326",
   "link": "https://www.agazeta.com.br/esportes/es-vai-receber-novamente-a-etapa-decisiva-do-mundial-de-bodyboarding-em-1226",
@@ -1363,5 +1348,35 @@
   "criado_em": "2026-12-29T14:10:41.781927+00:00",
   "com_foto": true,
   "msg_id": 905
+ },
+ "ce4db6e052f5": {
+  "id": "ce4db6e052f5",
+  "link": "https://www.agazeta.com.br/es/cotidiano/rio-bananal-tem-risco-de-falta-de-agua-e-incendio-deixa-moradores-sem-luz-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Rio Bananal tem risco de falta de água e incêndio deixa moradores sem luz",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1775078976382_2020_02_14_data_14022020_es_rio_bananal_arrombamentos_em_lojas_de_rio_bananal_deixa_moradores_preocupados_185593_article.png",
+  "quando": "2026-12-29T14:24:01+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Seca e incêndio afetam abastecimento de água e luz em Rio Bananal",
+  "legenda": "O município de Rio Bananal enfrenta problemas com a falta de chuvas e um incêndio em vegetação.\n\nO nível do rio Bananal caiu significativamente, gerando risco de desabastecimento na cidade. Para contornar a situação, o SAAE planeja usar uma barragem de reserva e perfurar poços artesianos, enquanto a prefeitura pede economia à população.\n\nParalelamente, um incêndio na região de Panorama interrompeu o fornecimento de energia elétrica na zona rural na noite desta segunda-feira. A EDP informou que equipes trabalham na área para restabelecer a luz com segurança.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T14:30:39.718650+00:00",
+  "com_foto": true,
+  "msg_id": 906
+ },
+ "8e5f78da4922": {
+  "id": "8e5f78da4922",
+  "link": "https://www.folhavitoria.com.br/meio-ambiente/serra-amplia-arborizacao-urbana-com-plantio-de-mais-de-2-mil-arvores-em-2026/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Serra amplia arborização urbana com plantio de mais de 2 mil árvores em 2026",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/09/floracao-ipes-4.jpeg",
+  "quando": "2026-12-29T14:23:00+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Prefeitura da Serra planta mais de 2 mil árvores urbanas",
+  "legenda": "A cidade da Serra encerrou o ano com mais de duas mil novas árvores plantadas em avenidas e bairros do município.\n\nO trabalho faz parte do Plano de Arborização Urbana, coordenado pela Secretaria Municipal de Meio Ambiente.\n\nA meta da prefeitura é alcançar dez mil mudas plantadas até o final de 2027, com um investimento total de R$ 6,4 milhões voltado para a resiliência climática.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T14:30:39.718650+00:00",
+  "com_foto": true,
+  "msg_id": 907
  }
 }
