@@ -1,19 +1,4 @@
 {
- "acf465731c50": {
-  "id": "acf465731c50",
-  "link": "https://www.vitoria.es.gov.br/noticia/reveillon-vitoria-reforca-limpeza-urbana-e-instala-novas-lixeiras-nas-praias-58076",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Réveillon: Vitória reforça limpeza urbana e instala novas lixeiras nas praias",
-  "foto": null,
-  "quando": "2026-12-28T17:40:29.902079+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Prefeitura de Vitória reforça limpeza e instala lixeiras nas praias",
-  "legenda": "A Prefeitura de Vitória preparou um esquema especial de limpeza urbana e infraestrutura para garantir praias limpas durante o Réveillon e a temporada de verão.\n\nDezenas de novas lixeiras e papeleiras foram instaladas na faixa de areia e nos calçadões de praias como Camburi, Curva da Jurema e Enseada do Suá. A medida inclui a substituição de unidades danificadas e a exigência de recipientes próprios nas tendas montadas em Camburi.\n\nAlém disso, 40 banheiros químicos foram distribuídos em 12 pontos estratégicos da orla. Equipes da Central de Serviços vão atuar em regime integral com mutirões, varrição, lavagem de vias e coleta de resíduos.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T17:40:29.902079+00:00",
-  "com_foto": false,
-  "msg_id": 814
- },
  "299ef8aab19c": {
   "id": "299ef8aab19c",
   "link": "https://www.vitoria.es.gov.br/noticia/lei-rubem-braga-projeto-margem-de-terra-estreia-laboratorio-de-videoarte-no-crj-sao-pedro-58077",
@@ -1543,5 +1528,20 @@
   "criado_em": "2026-12-29T17:30:45.128519+00:00",
   "com_foto": true,
   "msg_id": 934
+ },
+ "06563138775b": {
+  "id": "06563138775b",
+  "link": "https://www.folhavitoria.com.br/cotidiano/mesmo-com-proibicao-caixas-de-som-sao-flagradas-na-praia-do-morro/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Mesmo com proibição, caixas de som são flagradas na Praia do Morro",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Caixa-de-som-na-praia-4.jpeg",
+  "quando": "2026-12-29T17:35:21+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Caixas de som são usadas na Praia do Morro apesar de proibição",
+  "legenda": "A proibição de caixas de som nas praias de Guarapari segue sendo desrespeitada por frequentadores.\n\nEquipamentos foram flagrados na faixa de areia da Praia do Morro, mesmo com a restrição estabelecida por decreto municipal desde janeiro de 2023.\n\nQuem descumpre a regra pode receber multa de R$ 1.950 e ter o aparelho apreendido. Denúncias podem ser feitas pelo Disque-Silêncio da prefeitura.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T17:40:33.668086+00:00",
+  "com_foto": true,
+  "msg_id": 935
  }
 }
