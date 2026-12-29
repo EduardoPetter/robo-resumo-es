@@ -1,34 +1,4 @@
 {
- "2f3c890071f8": {
-  "id": "2f3c890071f8",
-  "link": "https://www.vitoria.es.gov.br/noticia/pesquisa-arroz-feijao-e-carne-ficam-mais-caros-e-cesta-de-itens-essenciais-sobe-1246-por-cento-em-2026-58082",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Pesquisa: arroz, feijão e carne ficam mais caros e cesta de itens essenciais sobe 12,46% em 2026",
-  "foto": null,
-  "quando": "2026-12-28T21:00:38.928592+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Cesta de itens essenciais sobe 12,46% em supermercados da capital",
-  "legenda": "O ano terminou com uma conta mais alta para quem precisa encher a despensa na capital.\n\nA pesquisa divulgada pelo Procon Vitória mostrou que o custo total de 65 produtos de primeira necessidade teve alta de 12,46% ao longo do ano, passando de R$ 677,58 em janeiro para R$ 762,00 em dezembro.\n\nEntre os itens que mais pesaram no bolso estão o arroz, que subiu 38,76%, o feijão preto, com alta de 74,07%, e a carne bovina, que ficou 30,37% mais cara. Com isso, a cesta básica essencial passou a comprometer mais da metade do salário-mínimo vigente.\n\nO levantamento também apontou grandes diferenças de preços entre os supermercados da cidade, reforçando a importância de pesquisar antes de ir às compras.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T21:00:38.928592+00:00",
-  "com_foto": false,
-  "msg_id": 852
- },
- "b0b6db6a93cc": {
-  "id": "b0b6db6a93cc",
-  "link": "https://www.vitoria.es.gov.br/noticia/lei-rubem-braga-lanca-instrucao-normativa-no-001-2026-com-inscricoes-abertas-a-partir-de-amanha-29-58083",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Lei Rubem Braga lança Instrução Normativa nº 001/2026 com inscrições abertas a partir de amanhã (29)",
-  "foto": null,
-  "quando": "2026-12-28T21:00:38.928592+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Lei Rubem Braga abre inscrições para projetos culturais em Vitória",
-  "legenda": "Artistas e produtores culturais de Vitória já podem buscar recursos para suas iniciativas.\n\nA Prefeitura da capital abriu nesta terça-feira (29) o prazo para envio de propostas pelo Projeto Cultural Rubem Braga, válido até 1º de março de 2027.\n\nCada projeto aprovado poderá receber até R$ 90 mil, divididos em 19 áreas culturais diferentes, com exigência de produtores experientes na equipe.\n\nPessoas físicas e jurídicas da cidade devem realizar os cadastros diretamente no Portal do Cidadão conforme as regras do novo edital.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T21:00:38.928592+00:00",
-  "com_foto": false,
-  "msg_id": 853
- },
  "c890cd3a7239": {
   "id": "c890cd3a7239",
   "link": "https://www.es.gov.br/primeiro-hospital-publico-veterinario-do-espirito-santo-comeca-a-funcionar-em-cariacica",
@@ -1303,5 +1273,50 @@
   "criado_em": "2026-12-29T20:50:34.960067+00:00",
   "com_foto": true,
   "msg_id": 957
+ },
+ "e23b63dc725f": {
+  "id": "e23b63dc725f",
+  "link": "https://www.folhavitoria.com.br/cotidiano/incendio-em-vegetacao-atinge-cemiterio-e-ameaca-casas-na-serra/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Incêndio em vegetação atinge cemitério e ameaça casas na Serra",
+  "foto": "https://geo.dailymotion.com/player.html?video=xc9jbt2",
+  "quando": "2026-12-29T20:36:52+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Incêndio em vegetação atinge cemitério e ameaça casas na Serra",
+  "legenda": "Um incêndio em vegetação mobilizou equipes de resgate na tarde desta terça-feira (29) no bairro Pitanga, na Serra. As chamas atingiram os fundos do cemitério local e chegaram a ameaçar residências.\n\nPara conter o avanço do fogo, uma aeronave do Notaer realizou oito lançamentos de água sobre os focos de calor. A operação também contou com caminhões-pipa da Prefeitura da Serra e apoio do Corpo de Bombeiros.\n\nA estratégia impediu que as chamas ultrapassassem as barreiras de segurança e alcançassem a área habitada, controlando a situação sem registro de feridos.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T21:00:43.529531+00:00",
+  "com_foto": true,
+  "msg_id": 958
+ },
+ "d2d6ff477dbb": {
+  "id": "d2d6ff477dbb",
+  "link": "https://www.folhavitoria.com.br/policia/esfaqueado-varias-vezes-jovem-denuncia-agressor-antes-de-desmaiar-na-serra/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Esfaqueado várias vezes, jovem denuncia agressor antes de desmaiar na Serra",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Esfaqueado-varias-vezes-jovem-denuncia-agressor-antes-de-desmaiar-na-Serra.jpg",
+  "quando": "2026-12-29T20:29:25+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Jovem é esfaqueado na Serra e aponta suspeito antes de desmaiar",
+  "legenda": "Um jovem foi socorrido após ser esfaqueado várias vezes na madrugada desta terça-feira no bairro Colina da Serra, na Serra.\n\nA vítima conseguiu relatar à Polícia Militar quem era o autor do ataque e indicar onde ele morava antes de desmaiar devido aos ferimentos.\n\nOs policiais foram até o endereço apontado, onde o suspeito de 26 anos se recusou a abrir a porta. A equipe entrou no imóvel à força e encontrou o homem, que confessou a tentativa de homicídio e foi autuado em flagrante.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T21:00:43.529531+00:00",
+  "com_foto": true,
+  "msg_id": 959
+ },
+ "2b5581b88788": {
+  "id": "2b5581b88788",
+  "link": "https://www.folhavitoria.com.br/policia/homem-e-morto-a-tiros-na-varanda-de-casa-apos-ser-chamado-pelo-nome-na-serra/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Homem é morto a tiros na varanda de casa após ser chamado pelo nome na Serra",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Homem-e-morto-a-tiros-na-varanda-de-casa-apos-ser-chamado-pelo-nome-na-Serra.jpg",
+  "quando": "2026-12-29T20:13:32+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Homem é assassinado a tiros na varanda de casa na Serra",
+  "legenda": "Um homem foi morto a tiros na varanda de sua casa na Serra na noite da última segunda-feira (28).\n\nClaydson da Silva Rocha, de 43 anos, foi chamado pelo nome por três suspeitos que chegaram em um carro branco ao bairro Santiago. A vítima foi atingida por quatro disparos e não resistiu.\n\nA Polícia Civil investiga o caso e apura se o homicídio tem relação com um espancamento que ele sofreu há cerca de dois meses. Até o momento, nenhum suspeito foi detido.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T21:00:43.529531+00:00",
+  "com_foto": true,
+  "msg_id": 960
  }
 }
