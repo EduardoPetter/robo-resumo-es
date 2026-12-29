@@ -1,19 +1,4 @@
 {
- "d31add408110": {
-  "id": "d31add408110",
-  "link": "https://www.vitoria.es.gov.br/noticia/banda-da-guarda-celebra-70-apresentacoes-em-noite-de-natal-58072",
-  "veiculo": "Prefeitura de Vitória",
-  "titulo_original": "Banda da Guarda celebra 70 apresentações em noite de Natal",
-  "foto": null,
-  "quando": "2026-12-28T11:50:29.909443+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Banda da Guarda de Vitória realiza septuagésimo show do ano no Natal",
-  "legenda": "A Banda da Guarda Civil Municipal de Vitória encerrou sua agenda de shows de 2026 com uma apresentação especial em Jardim da Penha.\n\nO grupo realizou sua septuagésima apresentação na noite desta quarta-feira (23), integrando a programação natalina promovida pela administração municipal.\n\nFormada por cinco integrantes, a banda apresentou um repertório variado com clássicos nacionais e internacionais na Praça Regina Frigeri Furno.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T11:50:29.909443+00:00",
-  "com_foto": false,
-  "msg_id": 785
- },
  "8a0c6d10bb60": {
   "id": "8a0c6d10bb60",
   "link": "https://www.folhavitoria.com.br/esportes/craque-capixaba-do-futevolei-ganha-tudo-em-2026-e-vira-parca-de-neymar/",
@@ -1393,5 +1378,20 @@
   "criado_em": "2026-12-29T11:20:52.123711+00:00",
   "com_foto": true,
   "msg_id": 893
+ },
+ "25cfada9ed1a": {
+  "id": "25cfada9ed1a",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/29/clientes-do-banestes-relatam-transferencias-de-mais-de-r-100-mil-sem-autorizacao.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Clientes do Banestes relatam transferências de mais de R$ 100 mil sem autorização",
+  "foto": null,
+  "quando": "2026-12-29T11:50:48.263831+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Clientes do Banestes relatam transferências indevidas no estado",
+  "legenda": "Clientes do Banestes enfrentaram prejuízos após transferências não autorizadas em suas contas bancárias.\n\nUma professora de Guarapari e um promotor de Justiça que atua no Norte do estado relataram desvios que somaram mais de R$ 250 mil durante o período em que o sistema da instituição apresentou falhas.\n\nOs episódios coincidiram com a instabilidade e a suspensão temporária do serviço de Pix no banco, que já retomou o funcionamento.\n\nA instituição financeira informou que está investigando as atividades atípicas e que os casos identificados estão sendo analisados individualmente.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T11:50:48.263831+00:00",
+  "com_foto": true,
+  "msg_id": 894
  }
 }
