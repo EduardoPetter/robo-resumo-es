@@ -1,34 +1,4 @@
 {
- "ebcabb346e72": {
-  "id": "ebcabb346e72",
-  "link": "https://www.folhavitoria.com.br/economia/agronegocio/reacao-do-brasil-ao-ataque-dos-eua-a-cuba-pode-prejudicar-o-agro-capixaba/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Reação do Brasil ao ataque dos EUA a Cuba pode prejudicar o agro capixaba?",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Felipe-Storch-economista-chefe-do-Ibef.jpg",
-  "quando": "2026-12-28T21:53:38+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Tensão entre EUA e Cuba gera alerta para exportações do agro capixaba",
-  "legenda": "O agronegócio do Espírito Santo pode enfrentar impactos econômicos caso a crise diplomática entre Estados Unidos e Cuba resulte em retaliações contra o Brasil.\n\nEspecialistas alertam que produtos como café, pimenta-do-reino e celulose correm o risco de perder competitividade ou enfrentar novas barreiras comerciais caso a tensão escale.\n\nOs Estados Unidos representam um mercado relevante para o setor capixaba, respondendo por 22% das exportações do agronegócio estadual entre janeiro e novembro de 2026, o equivalente a US$ 673,2 milhões.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T22:00:48.640318+00:00",
-  "com_foto": true,
-  "msg_id": 864
- },
- "44d6ded28d5c": {
-  "id": "44d6ded28d5c",
-  "link": "https://www.folhavitoria.com.br/economia/mais-caras-do-brasil-maersk-aumenta-tarifas-para-porto-de-vitoria/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Mais caras do Brasil: Maersk aumenta tarifas para Porto de Vitória",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/08/Porto-de-Vitoria.jpeg",
-  "quando": "2026-12-28T22:05:20+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Porto de Vitória terá a tarifa mais cara do país a partir de 2027",
-  "legenda": "O Porto de Vitória terá, a partir de janeiro de 2027, as tarifas mais caras do Brasil para a movimentação de contêineres secos e refrigerados nas operações de importação da Maersk.\n\nA companhia dinamarquesa anunciou que o reajuste de 10,5% é uma resposta à reforma tributária e à nova alíquota da CBS aprovada pelo Senado.\n\nCom a alta, a movimentação de um contêiner seco na Capital capixaba vai custar R$ 1.825, enquanto o modelo refrigerado chegará a R$ 2.155, pressionando a competitividade das empresas locais.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T22:10:33.604330+00:00",
-  "com_foto": true,
-  "msg_id": 865
- },
  "93efc75e05df": {
   "id": "93efc75e05df",
   "link": "https://www.agazeta.com.br/es/cotidiano/hospital-veterinario-estadual-e-inaugurado-em-cariacica-veja-como-sera-atendimento-1226",
@@ -1288,5 +1258,20 @@
   "criado_em": "2026-12-29T22:00:39.379749+00:00",
   "com_foto": true,
   "msg_id": 965
+ },
+ "fe291735ac0a": {
+  "id": "fe291735ac0a",
+  "link": "https://www.agazeta.com.br/agora/acidente-com-quatro-veiculos-causa-transtornos-em-aracruz-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Acidente com quatro veículos causa transtornos em Aracruz",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798580635771_img_7773.jpeg",
+  "quando": "2026-12-29T22:04:37+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Acidente entre quatro veículos complica trânsito na ES 010",
+  "legenda": "Um acidente envolvendo quatro veículos causou transtornos e lentidão na rodovia ES 010, na região de Santa Cruz, em Aracruz, no início da tarde desta terça-feira (29).\n\nA ocorrência envolveu dois caminhões e dois carros de passeio. Segundo a Polícia Militar, a confusão começou quando o motorista de um caminhão passou mal e parou no acostamento com o pisca-alerta ligado, gerando frenagens e colisões na sequência.\n\nApesar dos danos materiais e de uma condutora ter sofrido apenas escoriações leves, nenhum dos envolvidos precisou ser encaminhado para hospitais da região. Todos os motoristas fizeram o teste do bafômetro, que deu negativo.\n\nA pista ficou parcialmente bloqueada durante o atendimento e a remoção dos veículos, mas o tráfego já foi totalmente liberado pelas equipes responsáveis.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T22:10:48.015302+00:00",
+  "com_foto": true,
+  "msg_id": 966
  }
 }
