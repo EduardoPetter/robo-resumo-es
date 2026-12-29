@@ -1,19 +1,4 @@
 {
- "0aea67eeac0a": {
-  "id": "0aea67eeac0a",
-  "link": "https://www.folhavitoria.com.br/policia/apos-ser-confundido-por-criminosos-jovem-e-agredido-e-baleado-em-terminal-do-transcol/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Após ser confundido por criminosos, jovem é agredido e baleado em terminal do Transcol",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/terminais-paralisacao-3-2.jpeg",
-  "quando": "2026-12-28T19:48:11+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Jovem é baleado e agredido após engano em terminal de Vila Velha",
-  "legenda": "Um jovem foi agredido e baleado na manhã deste domingo (27) dentro do Terminal de São Torquato, em Vila Velha.\n\nDe acordo com a Polícia Militar, a vítima aguardava um ônibus quando foi abordada por um grupo de criminosos que a confundiu com outra pessoa.\n\nO rapaz tentou explicar o engano, mas foi espancado com socos e chutes antes de ser atingido por dois tiros nas pernas. Ele foi socorrido e encaminhado ao Hospital Estadual Antônio Bezerra de Faria.\n\nA Polícia Civil informou que o caso é investigado pela DHPP de Vila Velha e nenhum suspeito foi preso até o momento.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T20:00:41.796154+00:00",
-  "com_foto": true,
-  "msg_id": 839
- },
  "a57d413d05b1": {
   "id": "a57d413d05b1",
   "link": "https://www.vitoria.es.gov.br/noticia/arena-de-verao-2027-inscricoes-para-ambulantes-e-food-trucks-abrem-nesta-segunda-feira-28-58079",
@@ -1303,5 +1288,35 @@
   "criado_em": "2026-12-29T19:50:31.585333+00:00",
   "com_foto": true,
   "msg_id": 943
+ },
+ "3268c4a7762a": {
+  "id": "3268c4a7762a",
+  "link": "https://www.folhavitoria.com.br/policia/idoso-chama-a-policia-apos-mae-sair-e-deixar-bebe-de-1-mes-sozinho-em-vila-velha/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Idoso chama a polícia após mãe sair e deixar bebê de 1 mês sozinho em Vila Velha",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Bebe-de-1-mes-e-levado-para-abrigo-apos-mae-deixa-lo-sozinho-em-casa-de-idoso-em-Vila-Velha.jpg",
+  "quando": "2026-12-29T19:55:23+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Bebê de um mês é abandonado sozinho em casa em Vila Velha",
+  "legenda": "Um bebê de apenas um mês foi resgatado e encaminhado para uma casa de acolhimento em Vila Velha após ser encontrado sozinho e com fome.\n\nA situação foi descoberta no último domingo (27) no bairro Santa Mônica, depois que um idoso de 73 anos acionou a Polícia Militar.\n\nSegundo o morador, a mãe da criança saiu durante a tarde e não retornou até a noite. Os policiais alimentaram o recém-nascido e acionaram o Conselho Tutelar.\n\nO caso agora segue em tramitação sob segredo de Justiça para apurar as responsabilidades e o futuro da guarda da criança.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T20:00:44.025754+00:00",
+  "com_foto": true,
+  "msg_id": 944
+ },
+ "0a8d05724f8c": {
+  "id": "0a8d05724f8c",
+  "link": "https://www.agazeta.com.br/es/cotidiano/mpes-vai-a-justica-contra-a-cesan-por-falta-de-agua-na-grande-vitoria-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "MPES vai à Justiça contra a Cesan por falta de água na Grande Vitória",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1797852857842_rio_jucu_carlos_alberto_silva.jpg",
+  "quando": "2026-12-29T19:52:22+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "MPES processa a Cesan por falta de água na Grande Vitória",
+  "legenda": "O Ministério Público do Espírito Santo entrou na Justiça contra a Cesan nesta terça-feira (29) para cobrar o restabelecimento do fornecimento de água na Grande Vitória.\n\nMoradores de Vitória, Vila Velha e Cariacica relataram estar há dias sem água regular, o que afeta atividades básicas como higiene e preparo de alimentos. O MPES pede em caráter de urgência que a companhia disponibilize caminhões-pipa gratuitos.\n\nA ação também solicita multa diária em caso de descumprimento e uma condenação de R$ 1 milhão por danos morais coletivos devido à falha na prestação do serviço essencial. A Cesan atribuiu os problemas recentes à onda de calor e à estiagem que afetam os mananciais.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T20:00:44.025754+00:00",
+  "com_foto": true,
+  "msg_id": 945
  }
 }
