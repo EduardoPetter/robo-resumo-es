@@ -1,34 +1,4 @@
 {
- "04d012ef3e98": {
-  "id": "04d012ef3e98",
-  "link": "https://www.agazeta.com.br/es/policia/com-braco-e-travesseiro-mulher-confessa-ter-matado-companheiro-por-asfixia-em-joao-neiva-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Com braço e travesseiro: mulher confessa ter matado companheiro por asfixia em João Neiva",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798471246674_img_7750.jpeg",
-  "quando": "2026-12-28T16:07:05+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Mulher é presa após matar companheiro por asfixia em João Neiva",
-  "legenda": "Uma mulher foi presa em flagrante após confessar ter assassinado o companheiro na noite deste domingo (27), em João Neiva, no Norte do estado.\n\nDe acordo com a Polícia Militar, o crime aconteceu na residência do casal, localizada no bairro Vila Nova de Cima. A suspeita relatou aos policiais que os dois beberam juntos e discutiram antes do homicídio.\n\nEm depoimento, a mulher afirmou que apertou o pescoço da vítima e utilizou um travesseiro para provocar a asfixia. Ela mesma acionou a polícia e o Samu após o ocorrido.\n\nA suspeita foi encaminhada à Delegacia Regional de Aracruz e posteriormente levada ao sistema prisional, sendo autuada por homicídio qualificado.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T16:10:45.895369+00:00",
-  "com_foto": true,
-  "msg_id": 812
- },
- "ede77facaf26": {
-  "id": "ede77facaf26",
-  "link": "https://www.folhavitoria.com.br/cultura/eventos/festa-com-mais-de-300-anos-comeca-nesta-quarta-no-norte-do-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Festa com mais de 300 anos começa nesta quarta no Norte do ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/festa-sao-benedito.jpg",
-  "quando": "2026-12-28T16:01:59+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Tradição secular inicia programação no Norte do estado",
-  "legenda": "Tradição centenária movimenta o Norte capixaba a partir desta quarta-feira.\n\nA Festa de São Benedito e São Sebastião conta com uma programação que inclui apresentações de Ticumbi, jongo, Reis de Boi e capoeira.\n\nAs atividades acontecem na sede do município, além das comunidades de Barreiras e Itaúnas, com encerramento marcado para 20 de janeiro.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T16:10:45.895369+00:00",
-  "com_foto": true,
-  "msg_id": 813
- },
  "5861a90a6d1d": {
   "id": "5861a90a6d1d",
   "link": "https://www.agazeta.com.br/ta-no-lucro/falha-no-pix-obriga-cliente-do-banestes-a-pegar-dinheiro-emprestado-para-voltar-ao-es-1226",
@@ -1423,5 +1393,20 @@
   "criado_em": "2026-12-29T16:10:30.008228+00:00",
   "com_foto": true,
   "msg_id": 920
+ },
+ "1e488756dd37": {
+  "id": "1e488756dd37",
+  "link": "https://www.agazeta.com.br/futebol/vendas-de-ingressos-para-jogo-do-flamengo-no-kleber-andrade-comecam-nos-pontos-fisicos-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Vendas de ingressos para jogo do Flamengo no Kleber Andrade começam nos pontos físicos",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1796669562857_midias_jpg_2018_02_18_esp180218gz734_5518724.jpg",
+  "quando": "2026-12-29T16:12:07+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Ingressos físicos para Flamengo em Cariacica",
+  "legenda": "Torcedores já podem adquirir os ingressos físicos para o jogo do Flamengo no Espírito Santo.\n\nAs entradas estão disponíveis nas lojas Ademar Cunha em Cariacica, Vila Velha, Serra e Guarapari.\n\nA partida contra o Americano será realizada em 20 de janeiro de 2027, marcando o retorno do clube carioca ao Estado após três anos.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T16:20:28.467035+00:00",
+  "com_foto": true,
+  "msg_id": 921
  }
 }
