@@ -1,19 +1,4 @@
 {
- "c018587cdb30": {
-  "id": "c018587cdb30",
-  "link": "https://www.agazeta.com.br/clima/nova-onda-de-calor-no-es-atravessa-o-reveillon-e-pode-ir-ate-4-de-janeiro-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Nova onda de calor no ES atravessa o réveillon e pode ir até 4 de janeiro",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798471443674_copia_de_template_radar_a_gazeta_38.jpg",
-  "quando": "2026-12-28T15:49:17+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Nova onda de calor atinge o ES e segue até 4 de janeiro",
-  "legenda": "Uma nova onda de calor começou a atingir o Espírito Santo nesta segunda-feira (28) e deve persistir até o dia 4 de janeiro.\n\nA informação foi confirmada pela Defesa Civil e pelo Instituto Nacional de Meteorologia, que também emitiram alertas para baixa umidade em 19 municípios capixabas.\n\nAs autoridades orientam a população a redobrar os cuidados com a hidratação e a evitar a exposição prolongada ao sol nos horários mais quentes do dia.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T15:50:31.120895+00:00",
-  "com_foto": true,
-  "msg_id": 808
- },
  "04d012ef3e98": {
   "id": "04d012ef3e98",
   "link": "https://www.agazeta.com.br/es/policia/com-braco-e-travesseiro-mulher-confessa-ter-matado-companheiro-por-asfixia-em-joao-neiva-1226",
@@ -1378,5 +1363,35 @@
   "criado_em": "2026-12-29T15:50:28.931602+00:00",
   "com_foto": true,
   "msg_id": 916
+ },
+ "0886c40947f2": {
+  "id": "0886c40947f2",
+  "link": "https://www.vitoria.es.gov.br/noticia/reveillon-mais-acolhedor-vitoria-distribui-abafadores-e-amplia-cuidado-com-familias-58089",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Réveillon mais acolhedor: Vitória distribui abafadores e amplia cuidado com famílias",
+  "foto": null,
+  "quando": "2026-12-29T16:00:43.867016+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Prefeitura de Vitória distribui abafadores para o Réveillon",
+  "legenda": "A Prefeitura de Vitória iniciou a entrega gratuita de 1.500 abafadores de ruído nesta terça-feira (29), na Casa do Cidadão, em Itararé.\n\nA iniciativa é voltada para pessoas com Transtorno do Espectro Autista (TEA) e hipersensibilidade auditiva, visando garantir mais conforto durante as festas de fim de ano.\n\nForam disponibilizadas 50% a mais de unidades em relação ao ano passado, com prioridade por ordem de chegada mediante apresentação de documento e laudo médico.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T16:00:43.867016+00:00",
+  "com_foto": false,
+  "msg_id": 917
+ },
+ "e7c848eca8ec": {
+  "id": "e7c848eca8ec",
+  "link": "https://www.vitoria.es.gov.br/noticia/solidariedade-que-chega-a-quem-precisa-cabide-solidario-atende-26-mil-familias-em-vitoria-58085",
+  "veiculo": "Prefeitura de Vitória",
+  "titulo_original": "Solidariedade que chega a quem precisa: Cabide Solidário atende 2,6 mil famílias em Vitória",
+  "foto": null,
+  "quando": "2026-12-29T16:00:43.867016+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cabide Solidário atende 2,6 mil famílias em Vitória",
+  "legenda": "O projeto Cabide Solidário atendeu 2.664 famílias em Vitória ao longo de 2026, com ações realizadas em diferentes bairros da capital.\n\nForam distribuídas gratuitamente 12.692 peças de roupas e 1.814 absorventes pelo projeto Dignidade Menstrual. As ações passaram por locais como Santo Antônio, Andorinhas, São Pedro e Centro.\n\nA iniciativa permite que os moradores escolham as peças de acordo com suas preferências em um ambiente de acolhimento. Criado em 2024 após chuvas fortes no Sul do Estado, o projeto integra as ações da Secretaria Municipal de Cidadania, Direitos Humanos e Trabalho.\n\n📰 Fonte: Prefeitura de Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T16:00:43.867016+00:00",
+  "com_foto": false,
+  "msg_id": 918
  }
 }
