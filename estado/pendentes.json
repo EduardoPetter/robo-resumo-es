@@ -1,34 +1,4 @@
 {
- "35d134e45dad": {
-  "id": "35d134e45dad",
-  "link": "https://www.es.gov.br/iema-combate-incendio-florestal-no-parque-estadual-paulo-cesar-vinha",
-  "veiculo": "Governo do ES",
-  "titulo_original": "Iema combate incêndio florestal no Parque Estadual Paulo César Vinha",
-  "foto": null,
-  "quando": "2026-12-28T20:50:32.519196+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Incêndio atinge o Parque Estadual Paulo César Vinha",
-  "legenda": "Cinco focos de incêndio atingiram o Parque Estadual Paulo César Vinha, localizado em Guarapari, no último domingo (27).\n\nO fogo teve início às margens da Rodovia do Sol, dentro da unidade de conservação. Treze profissionais participaram da operação de combate às chamas, contando com o apoio do Corpo de Bombeiros e da Ceturb-ES.\n\nApesar da ocorrência, o parque continua aberto para visitação pública, pois as áreas afetadas não interferem nos espaços voltados aos turistas. As autoridades seguem monitorando o local para evitar novos focos e investigar as causas do incidente.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T20:50:32.519196+00:00",
-  "com_foto": true,
-  "msg_id": 850
- },
- "dc3a36fc09fb": {
-  "id": "dc3a36fc09fb",
-  "link": "https://www.agazeta.com.br/es/cotidiano/onda-de-calor-faz-es-ativar-pela-1-vez-plano-de-reforco-para-cuidados-da-saude-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Onda de calor faz ES ativar pela 1ª vez plano de reforço para cuidados da saúde",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798390311470_whatsapp_image_2026_12_27_at_13.jpeg",
-  "quando": "2026-12-28T20:43:57+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "ES ativa plano inédito de saúde devido à onda de calor",
-  "legenda": "O Espírito Santo acionou pela primeira vez o estágio de mobilização do plano de contingência contra o calor extremo.\n\nA medida foi adotada pela Secretaria de Estado da Saúde para evitar a sobrecarga nos serviços e proteger os grupos mais vulneráveis.\n\nAs prefeituras receberam recomendações para intensificar o monitoramento, orientar pacientes e garantir a hidratação nas redes de atendimento.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-28T20:50:32.519196+00:00",
-  "com_foto": true,
-  "msg_id": 851
- },
  "2f3c890071f8": {
   "id": "2f3c890071f8",
   "link": "https://www.vitoria.es.gov.br/noticia/pesquisa-arroz-feijao-e-carne-ficam-mais-caros-e-cesta-de-itens-essenciais-sobe-1246-por-cento-em-2026-58082",
@@ -1288,5 +1258,50 @@
   "criado_em": "2026-12-29T20:40:48.658836+00:00",
   "com_foto": false,
   "msg_id": 954
+ },
+ "939fa8210044": {
+  "id": "939fa8210044",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/29/altas-temperaturas-e-chance-de-chuva-confira-a-previsao-do-tempo-para-o-ano-novo-no-es.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Altas temperaturas e chance de chuva: confira a previsão do tempo para o Ano-Novo no ES",
+  "foto": null,
+  "quando": "2026-12-29T20:50:34.960067+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Onda de calor e risco de chuva marcam a virada de ano no ES",
+  "legenda": "O Espírito Santo vai enfrentar temperaturas de até 39°C durante a virada do ano, com a continuidade de uma forte onda de calor que afeta todo o território capixaba.\n\nSegundo a Defesa Civil Estadual e o Inmet, o estado segue sob aviso vermelho de grande perigo devido às marcas até 5°C acima da média histórica. O calor intenso deve persistir pelo menos até o próximo domingo.\n\nPara o primeiro dia de 2027, a previsão indica 60% de chance de chuva apenas na região Norte e em parte do Noroeste, enquanto nas demais regiões a probabilidade de precipitação continua baixa.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T20:50:34.960067+00:00",
+  "com_foto": true,
+  "msg_id": 955
+ },
+ "a56059864faf": {
+  "id": "a56059864faf",
+  "link": "https://www.agazeta.com.br/ta-no-lucro/banestes-recebe-prazo-de-48-horas-para-explicar-apagao-do-pix-ao-mpes-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "Banestes recebe prazo de 48 horas para explicar apagão do Pix ao MPES",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798576311853_ad02fec7_a91b_4824_b0b1_99046ab43598.jpg",
+  "quando": "2026-12-29T20:43:49+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Banestes tem 48 horas para explicar falha no Pix ao MPES",
+  "legenda": "O Ministério Público do Espírito Santo cobrou explicações do Banestes sobre a pane no Pix que afetou clientes durante as festas de fim de ano.\n\nO ofício foi enviado na última segunda-feira e estipula um prazo de 48 horas para a resposta da instituição financeira. Os problemas com transferências, saques e acesso às contas ocorreram entre os dias 20 e 27 de dezembro.\n\nEm comunicado anterior, o banco informou que suspendeu o sistema por segurança após detectar atividades atípicas, confirmando transações indevidas que teriam sido resolvidas sem prejuízos.\n\nQuem continuar enfrentando dificuldades deve procurar uma agência bancária ou entrar em contato pelos canais de atendimento oficiais.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T20:50:34.960067+00:00",
+  "com_foto": true,
+  "msg_id": 956
+ },
+ "a40d802208a8": {
+  "id": "a40d802208a8",
+  "link": "https://www.folhavitoria.com.br/saude/sol-mar-e-piscina-veja-como-proteger-os-olhos-durante-o-verao/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "Sol, mar e piscina: veja como proteger os olhos durante o verão",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Familia-na-praia.jpg",
+  "quando": "2026-12-29T20:43:12+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cuidados com os olhos no verão exigem atenção no ES",
+  "legenda": "O calor intenso do verão no Espírito Santo exige cuidados redobrados com a saúde dos olhos.\n\nA exposição ao sol, o contato com o cloro de piscinas e a água salgada do mar podem provocar irritações, ressecamento e infecções oculares.\n\nEspecialistas recomendam o uso de óculos com proteção UV certificada e atenção redobrada para quem usa lentes de contato, que devem ser retiradas antes de mergulhar.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-29T20:50:34.960067+00:00",
+  "com_foto": true,
+  "msg_id": 957
  }
 }
