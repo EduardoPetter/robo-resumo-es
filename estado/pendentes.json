@@ -1,19 +1,4 @@
 {
- "79c68bcefe27": {
-  "id": "79c68bcefe27",
-  "link": "https://www.folhavitoria.com.br/agenda-de-eventos/peca-inspirada-em-livro-de-saramago-estreia-no-teatro-carlos-gomes-em-janeiro/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Peça inspirada em livro de Saramago estreia no Teatro Carlos Gomes em janeiro",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/peca-eremita.jpg",
-  "quando": "2026-12-29T12:23:16+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Peça Eremita estreia no Teatro Carlos Gomes em janeiro de 2027",
-  "legenda": "O Teatro Carlos Gomes, no Centro de Vitória, vai receber a estreia da peça \"Eremita\" no dia 8 de janeiro de 2027, às 20h.\n\nIdealizado e interpretado pelo ator capixaba Mateus Schimith, o espetáculo tem como base referências do tarot, da mitologia grega e do livro \"O Conto da Ilha Desconhecida\", de José Saramago.\n\nA montagem retrata um viajante solitário em busca de autoconhecimento que percorre mundos e mares imaginários. Os ingressos custam entre R$ 15 e R$ 30 e já estão à venda na plataforma Sympla.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-29T12:30:40.698170+00:00",
-  "com_foto": true,
-  "msg_id": 898
- },
  "82621ff8d5e7": {
   "id": "82621ff8d5e7",
   "link": "https://www.folhavitoria.com.br/cultura/turismo/da-para-ver-o-por-do-sol-ate-mais-tarde-em-mirante-de-vitoria-saiba-onde/",
@@ -1288,5 +1273,35 @@
   "criado_em": "2026-12-30T12:10:34.574230+00:00",
   "com_foto": true,
   "msg_id": 998
+ },
+ "a1a182ce677d": {
+  "id": "a1a182ce677d",
+  "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/30/cantor-jefinho-farao-e-preso-suspeito-de-agredir-e-ameacar-esposa-em-vila-velha.ghtml",
+  "veiculo": "g1 ES",
+  "titulo_original": "Cantor Jefinho Faraó é preso suspeito de agredir e ameaçar esposa em Vila Velha",
+  "foto": null,
+  "quando": "2026-12-30T12:40:28.462803+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Cantor Jefinho Faraó é detido por suspeita de agressão em Vila Velha",
+  "legenda": "O funkeiro Jefinho Faraó foi preso em flagrante no último domingo (27), suspeito de agredir e ameaçar a companheira em Vila Velha.\n\nA Polícia Militar foi até a casa do casal, em Nova Itaparica, após um chamado feito pelo próprio artista, que alegava ter sido impedido de entrar na residência. No local, a vítima conversou com os policiais, relatou episódios recentes de violência e apresentava marcas visíveis de agressão no corpo.\n\nO músico foi autuado por lesão corporal, ameaça e injúria com base na Lei Maria da Penha, tendo sido liberado no dia seguinte. Em nota oficial, os advogados de Jeferson negaram as agressões e declararam que a situação será esclarecida perante a Justiça.\n\n📰 Fonte: g1 ES\n📷 Foto: Reprodução/g1 ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-30T12:40:28.462803+00:00",
+  "com_foto": true,
+  "msg_id": 999
+ },
+ "7624c73e2897": {
+  "id": "7624c73e2897",
+  "link": "https://www.folhavitoria.com.br/economia/gwm-entra-com-pedidos-de-licenca-previa-e-instalacao-da-fabrica-em-aracruz/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "GWM entra com pedidos de licença prévia e instalação da fábrica em Aracruz",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/06/Implantacao-da-futura-fabrica-da-GWM-Great-Wall-Motor-em-Aracruz-41.jpeg",
+  "quando": "2026-12-30T12:21:51+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Montadora GWM pede licença para fábrica em Aracruz",
+  "legenda": "A instalação da nova fábrica de automóveis da GWM no Estado deu um passo importante nesta semana.\n\nA montadora chinesa protocolou no Instituto Estadual de Meio Ambiente e Recursos Hídricos (Iema), nesta terça-feira (29), o pedido conjunto de Licença Prévia e de Instalação para a unidade industrial que será construída no município de Aracruz.\n\nA concessão das licenças pelo órgão ambiental será o próximo passo necessário para autorizar o início das obras. A expectativa do governo estadual é de que a fábrica comece a operar em 2028, com a criação de até 10 mil vagas de emprego direto na região.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-30T12:40:28.462803+00:00",
+  "com_foto": true,
+  "msg_id": 1000
  }
 }
