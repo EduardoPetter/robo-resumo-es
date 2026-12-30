@@ -1,19 +1,4 @@
 {
- "ff945d47292d": {
-  "id": "ff945d47292d",
-  "link": "https://www.folhavitoria.com.br/policia/discussao-e-historico-de-violencia-entenda-o-que-teria-motivado-mulher-a-matar-o-marido-no-es/",
-  "veiculo": "Folha Vitória",
-  "titulo_original": "Discussão e histórico de violência: entenda o que teria motivado mulher a matar o marido no ES",
-  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Homem-morto-pela-esposa-Foto_-Thiago-Soares_-Folha-Vitoria-e-rede-social-.jpg",
-  "quando": "2026-12-29T13:51:54+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Mulher confessa ter matado o marido após discussão em João Neiva",
-  "legenda": "Uma discussão motivada por uma suposta agressão terminou com a morte de um homem de 44 anos em João Neiva, no Norte do Estado.\n\nA suspeita do crime é a companheira da vítima, de 45 anos, que foi presa em flagrante e confessou o homicídio à Polícia Civil.\n\nSegundo o delegado responsável pelo caso, a mulher relatou que o casal havia bebido durante o dia e que ela teria sido agredida pelo sogro. Após o marido tomar o partido do pai, iniciou-se uma briga entre o casal.\n\nA investigada afirmou ter usado um fio de nylon e um travesseiro para cometer o crime. A Polícia Civil informou que o relacionamento era marcado por histórico de violência doméstica e que a hipótese de legítima defesa não foi descartada.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-29T14:10:41.781927+00:00",
-  "com_foto": true,
-  "msg_id": 905
- },
  "ce4db6e052f5": {
   "id": "ce4db6e052f5",
   "link": "https://www.agazeta.com.br/es/cotidiano/rio-bananal-tem-risco-de-falta-de-agua-e-incendio-deixa-moradores-sem-luz-1226",
@@ -1303,5 +1288,20 @@
   "criado_em": "2026-12-30T14:10:35.804178+00:00",
   "com_foto": true,
   "msg_id": 1006
+ },
+ "45cab1f8c26c": {
+  "id": "45cab1f8c26c",
+  "link": "https://www.es.gov.br/novos-transmissores-importados-devem-chegar-ao-estado-em-janeiro",
+  "veiculo": "Governo do ES",
+  "titulo_original": "Novos transmissores importados devem chegar ao Estado em janeiro",
+  "foto": null,
+  "quando": "2026-12-30T14:20:30.235617+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Novos transmissores da TVE chegam em janeiro",
+  "legenda": "O sinal da TVE no Espírito Santo vai passar por uma grande expansão no início do próximo ano.\n\nA Fundação Carmélia confirmou que 12 novos transmissores digitais, fabricados na Itália, desembarcam no Estado em janeiro.\n\nForam investidos cerca de R$ 2,3 milhões na compra dos equipamentos e na modernização da infraestrutura. A iniciativa busca superar barreiras geográficas e levar a programação da TV pública para mais cidades capixabas.\n\nApós a chegada a Vitória, a instalação será feita por técnicos da fabricante com acompanhamento da equipe local, em um processo que deve durar cerca de 20 dias.\n\n📰 Fonte: Governo do ES\n📷 Foto: Reprodução/Governo do ES\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-30T14:20:30.235617+00:00",
+  "com_foto": true,
+  "msg_id": 1007
  }
 }
