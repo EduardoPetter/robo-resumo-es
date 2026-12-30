@@ -1,19 +1,4 @@
 {
- "3551bd033d8d": {
-  "id": "3551bd033d8d",
-  "link": "https://www.agazeta.com.br/imoveis/visitantes-em-condominios-regras-definem-acesso-as-areas-comuns-1226",
-  "veiculo": "A Gazeta",
-  "titulo_original": "Visitantes em condomínios: regras definem acesso às áreas comuns",
-  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1798480567684_shutterstock_2707393991_1.jpg",
-  "quando": "2026-12-29T11:00:00+00:00",
-  "texto": null,
-  "do_instagram": false,
-  "titulo": "Regras definem acesso de visitantes a áreas comuns em condomínios",
-  "legenda": "Moradores de condomínios no Estado precisam ficar atentos às normas que regulam a circulação de visitantes nas áreas comuns.\n\nSegundo o Sindicato Patronal de Condomínios e Empresas de Administração de Condomínios do Espírito Santo, o uso de espaços como piscinas, academias e salões de festas por convidados segue regras específicas definidas pelo regimento interno de cada empreendimento.\n\nO excesso de pessoas e o barulho excessivo estão entre os principais motivos de reclamação e podem gerar penalidades, que vão desde advertências até multas previstas no Código Civil.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
-  "criado_em": "2026-12-29T11:00:42.061108+00:00",
-  "com_foto": true,
-  "msg_id": 892
- },
  "c337c37ae875": {
   "id": "c337c37ae875",
   "link": "https://www.folhavitoria.com.br/policia/homem-e-levado-a-delegacia-suspeito-de-mostrar-partes-intimas-a-menina-de-9-anos-em-cariacica/",
@@ -1303,5 +1288,35 @@
   "criado_em": "2026-12-30T10:10:30.924422+00:00",
   "com_foto": true,
   "msg_id": 988
+ },
+ "d5e54b535dc3": {
+  "id": "d5e54b535dc3",
+  "link": "https://www.folhavitoria.com.br/economia/es-na-rota-do-canada-os-setores-que-podem-atrair-novos-investidores-da-terra-da-folha-de-bordo/",
+  "veiculo": "Folha Vitória",
+  "titulo_original": "ES na rota do Canadá: os setores que podem atrair novos investidores da “Terra da Folha de Bordo”",
+  "foto": "https://uploads.folhavitoria.com.br/imagens/2026/12/Canada_Espirito_Santo_Integrado_1480x768.jpg",
+  "quando": "2026-12-30T11:00:00+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "Espírito Santo busca atrair novos investimentos empresariais do Canadá",
+  "legenda": "O Espírito Santo está na mira de novos parceiros comerciais internacionais.\n\nA Câmara de Comércio Brasil-Canadá planeja missões empresariais para o ano de 2027 com foco em setores como mineração, alimentos e bebidas.\n\nA estratégia pode fortalecer a exportação de café, rochas naturais e pescados capixabas, além de atrair capital estrangeiro para as áreas de energia, logística e infraestrutura portuária.\n\n📰 Fonte: Folha Vitória\n📷 Foto: Reprodução/Folha Vitória\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-30T11:00:44.317143+00:00",
+  "com_foto": true,
+  "msg_id": 992
+ },
+ "42674da79d50": {
+  "id": "42674da79d50",
+  "link": "https://www.agazeta.com.br/es/economia/gwm-pede-licenca-ambiental-para-construir-fabrica-de-carros-em-aracruz-1226",
+  "veiculo": "A Gazeta",
+  "titulo_original": "GWM pede licença ambiental para construir fábrica de carros em Aracruz",
+  "foto": "https://s3.amazonaws.com/producao.spayce.com.br/1782835794700_whatsapp_image_2026_06_30_at_15.jpeg",
+  "quando": "2026-12-30T10:58:19+00:00",
+  "texto": null,
+  "do_instagram": false,
+  "titulo": "GWM pede licença para construir fábrica de carros em Aracruz",
+  "legenda": "A instalação da fábrica de automóveis da GWM em Aracruz deu um passo importante nesta terça-feira.\n\nA montadora chinesa protocolou no Instituto Estadual de Meio Ambiente o pedido conjunto de Licença Prévia e de Instalação.\n\nA unidade deve receber investimentos de cerca de US$ 1 bilhão e tem capacidade projetada para produzir 200 mil veículos, com inauguração prevista para 2029.\n\n📰 Fonte: A Gazeta\n📷 Foto: Reprodução/A Gazeta\n\nSiga @resumo.es para ficar por dentro do ES.\n\n#EspiritoSanto #NoticiasES #Capixaba #ResumoES",
+  "criado_em": "2026-12-30T11:00:44.317143+00:00",
+  "com_foto": true,
+  "msg_id": 993
  }
 }
